@@ -142,6 +142,14 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
   .hero-logo{display:block!important;width:100%!important;max-width:none!important;height:520px!important;object-fit:cover!important;object-position:center 50%!important}
 }
 
+
+/* Logo desktop : conserver l'intégralité du visuel, sans aucun recadrage */
+@media (min-width:901px){
+  .hero{min-height:570px!important;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)!important;gap:12px!important}
+  .hero-visual{width:100%!important;height:520px!important;min-height:520px!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:visible!important}
+  .hero-logo{display:block!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:contain!important;object-position:center!important}
+}
+
 </style></head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#prestations">Prestations</a><a href="#tarifs">Tarifs</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a></nav><a class="btn" href="tel:+33632970692">Prendre rendez-vous</a></div></header>
 <main><section class="wrap hero" id="accueil"><div><span class="eyebrow">Nettoyage automobile · Escales</span><h1>Votre voiture mérite<br><em>un vrai coup d'éclat.</em></h1><p class="lead">ASPIR'AUTO prend soin de votre véhicule avec des formules de nettoyage adaptées à vos besoins. Retrouvez un intérieur propre, soigné et agréable.</p><div class="actions"><a class="btn" href="tel:+33632970692">Appeler pour un rendez-vous</a><a class="btn secondary" href="#tarifs">Découvrir les tarifs</a></div></div><div class="hero-visual"><img class="hero-logo" src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo ASPIR'AUTO, nettoyage automobile"><div class="hero-tag">Un intérieur propre, <strong>ça change tout.</strong></div></div></section>
