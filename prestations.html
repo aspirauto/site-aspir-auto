@@ -74,6 +74,63 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 .review-link{display:flex;justify-content:center;margin-top:24px}
 @media(max-width:560px){.review-card{min-height:0;padding:22px}.review-top{align-items:flex-start;flex-direction:column;gap:2px}.review-summary{flex-wrap:wrap}.review-text{font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){.review-card.active{animation:none}}
+
+/* Ajustements fiche : tout le contenu visible sans défilement */
+.service-modal{padding:12px}
+.service-dialog{width:min(1120px,100%);height:min(790px,94vh);max-height:94vh;overflow:hidden;padding:18px 24px;display:flex;flex-direction:column;justify-content:flex-start}
+.service-dialog-head{margin-bottom:5px;flex:0 0 auto}
+.service-dialog h2{font-size:clamp(1.45rem,2.4vw,2rem)}
+.service-intro{margin:0 0 5px;font-size:.88rem}
+.service-subtitle{margin:9px 0 6px;font-size:.82rem}
+.service-includes{gap:7px}
+.service-includes div{padding:7px 10px;font-size:.82rem}
+.service-price-grid{gap:7px}
+.service-price{padding:6px}
+.service-price b{font-size:.72rem}
+.service-price strong{font-size:1.25rem}
+.service-vehicle-grid{gap:8px}
+.service-vehicle{background:#fff;color:#161616}
+.service-vehicle img{height:clamp(72px,11vh,100px);background:#fff;padding:3px;object-fit:contain}
+.service-vehicle div{padding:6px 8px;background:#fff}
+.service-vehicle b{font-size:.76rem}
+.service-vehicle strong{color:#222;font-size:.75rem;min-height:0}
+.service-vehicle small{color:#555;font-size:.67rem}
+.service-warning{margin-top:9px;padding:9px 13px;font-size:.78rem;line-height:1.45}
+.service-warning h3{font-size:.84rem;margin-bottom:3px}
+.service-warning p{margin:0 0 3px}
+.service-warning ul{columns:2;line-height:1.4}
+.service-dialog-foot{margin-top:auto;padding-top:8px}
+.service-dialog-foot .btn{padding:8px 17px}
+@media(max-height:820px) and (min-width:681px){
+ .service-dialog{height:94vh;padding:12px 20px}
+ .service-vehicle img{height:clamp(60px,9vh,78px)}
+ .service-subtitle{margin:6px 0 4px}
+ .service-warning{padding:7px 11px;margin-top:6px}
+ .service-dialog-foot{padding-top:5px}
+}
+@media(max-width:680px){
+ .service-modal{padding:6px}
+ .service-dialog{height:96vh;max-height:96vh;padding:12px 10px;overflow:hidden}
+ .service-dialog-head{margin-bottom:2px}
+ .service-intro{font-size:.78rem}
+ .service-subtitle{margin:6px 0 4px;font-size:.72rem}
+ .service-includes{grid-template-columns:1fr;gap:4px}
+ .service-includes div{padding:5px 8px;font-size:.72rem}
+ .service-price{padding:5px 2px}
+ .service-price b{font-size:.62rem}
+ .service-price strong{font-size:1.05rem}
+ .service-vehicle-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+ .service-vehicle img{height:clamp(42px,8vh,66px);padding:2px}
+ .service-vehicle div{padding:4px}
+ .service-vehicle b{font-size:.58rem;line-height:1.2}
+ .service-vehicle strong{font-size:.62rem}
+ .service-vehicle small{font-size:.54rem;line-height:1.2}
+ .service-warning{padding:6px 8px;margin-top:6px;font-size:.65rem;line-height:1.3}
+ .service-warning h3{font-size:.72rem}
+ .service-warning ul{columns:2;padding-left:15px}
+ .service-dialog-foot{padding-top:5px}
+ .service-dialog-foot .btn{padding:6px 14px;font-size:.75rem}
+}
 </style><style>nav a[aria-current="page"]{color:#fff;background:#1b2635;border-radius:8px}.page-main{min-height:55vh}@media(max-width:900px){.page-main{padding-bottom:30px}}</style></head><header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html" aria-current="page">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="page-main"><section id="prestations"><div class="wrap"><div class="section-head"><span class="eyebrow">Nos prestations</span><h2>Trois formules, selon vos besoins</h2><p>Du nettoyage d'entretien à la remise en beauté plus complète de votre habitacle.</p></div><div class="cards"><button class="card service-card-trigger" id="open-coup-propre" type="button" aria-haspopup="dialog" aria-controls="coup-propre-modal"><span class="duration">2 heures environ</span><h3>Coup de propre</h3><ul><li>Aspirateur : tapis et moquette</li><li>Coup de propre au tableau de bord</li><li>Coup de propre aux portes</li></ul><span class="open-hint">Voir le détail de la prestation <span aria-hidden="true">→</span></span></button><article class="card"><span class="duration">3 à 4 heures</span><h3>Propre et net</h3><ul><li>Aspirateur complet : tapis, moquette, sièges et coffre</li><li>Nettoyage approfondi du tableau de bord et des portes</li><li>Vitres intérieures et extérieures</li></ul></article><article class="card"><span class="duration">Environ 6 heures</span><h3>Coup d'éclat</h3><ul><li>Tout le contenu de la formule Propre et net</li><li>Lessivage des tapis</li><li>Lessivage des moquettes</li></ul></article></div></div></section>
 <div class="service-modal" id="coup-propre-modal" hidden>
   <section class="service-dialog" role="dialog" aria-modal="true" aria-labelledby="coup-propre-title">
@@ -99,7 +156,7 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
     <div class="service-vehicle-grid">
       <article class="service-vehicle"><img src="https://cdn.bymycar.eu/fr-bo/assets/images/vehicles/vn/906183/200_906183_2908077.jpeg" alt="Renault Clio blanche, exemple de citadine" loading="lazy"><div><b>A · CITADINE</b><strong>Citadine</strong><small>Ex. : Clio, 208, C3, Fiesta…</small></div></article>
       <article class="service-vehicle"><img src="https://cdn.bymycar.eu/fr-bo/assets/images/vehicles/vn/1031929/200_1031929_4074990.jpeg" alt="Peugeot 3008 noir, exemple de SUV cinq places" loading="lazy"><div><b>B · BERLINE / SUV</b><strong>5 places</strong><small>Ex. : 3008, Série 3, Q5, Volvo V60…</small></div></article>
-      <article class="service-vehicle"><img src="https://static.kbb.com.br/Uploads/ResearchTools/Reviews/34/387adf77-4556-458f-b189-c45929135721_1365x1024.jpg" alt="Audi Q7 blanc, exemple de grand SUV sept places" loading="lazy"><div><b>C · SUV / MONOSPACE</b><strong>7 places</strong><small>Ex. : X5, Q7, Espace, Sharan, 5008…</small></div></article>
+      <article class="service-vehicle"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Audi_q7_front_white.jpg/960px-Audi_q7_front_white.jpg" alt="Audi Q7 blanc, exemple de grand SUV sept places" loading="lazy"><div><b>C · SUV / MONOSPACE</b><strong>7 places</strong><small>Ex. : X5, Q7, Espace, Sharan, 5008…</small></div></article>
       <article class="service-vehicle"><img src="https://www.vanplyliningkits.co.uk/cdn/shop/products/801583B8-E527-49E3-AA9B-337949A57C31.jpg?v=1692375893" alt="Renault Trafic blanc, exemple d'utilitaire" loading="lazy"><div><b>D · UTILITAIRE</b><strong>9 places</strong><small>Ex. : Trafic, Expert, Boxer, Jumper…</small></div></article>
     </div>
     <aside class="service-warning">
