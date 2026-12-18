@@ -71,6 +71,49 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 @media(max-width:900px){.nav{height:auto;min-height:78px;flex-wrap:wrap;padding:10px 0}.brand img{width:100px;height:65px}nav{order:3;flex-basis:100%;overflow:auto;justify-content:flex-start;padding:4px 0 8px}.hero{padding:65px 5% 75px;grid-template-columns:1fr;min-height:0;text-align:center}.hero>div:first-child{margin:auto}.hero .eyebrow,.section-head .eyebrow{justify-content:center}.hero .lead{margin:auto}.hero .actions{justify-content:center}.hero-visual{min-height:490px}.hero-logo{width:min(100%,720px);height:580px}.cards{grid-template-columns:1fr}.card{min-height:0}.categories{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.nav{width:92%}.nav>.btn{font-size:10px;padding:10px 12px}.brand img{width:88px;height:58px}nav{gap:5px;font-size:11px}nav a{padding:9px 10px}.hero{padding:48px 5% 55px;gap:4px}.hero h1{font-size:clamp(48px,13vw,68px)}.hero-visual{min-height:350px}.hero-logo{width:110%;height:410px}.section-head{margin-bottom:32px}.section-head h2{font-size:42px}section{padding:70px 0}.categories{grid-template-columns:1fr 1fr}.contact-card{padding:21px}.table-wrap{border-radius:8px}}
 
+
+/* Ajustements finaux accueil desktop + mobile */
+@media (min-width:901px){
+  .hero{
+    width:100%;max-width:none;min-height:570px;
+    padding:48px max(4.5vw,calc((100vw - 1500px)/2)) 52px;
+    grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);
+    gap:1.2vw;align-items:center;
+  }
+  .hero>div:first-child{max-width:660px}
+  .hero h1{font-size:clamp(54px,5.1vw,82px);line-height:.98}
+  .hero-visual{min-height:500px;width:100%;overflow:visible}
+  .hero-logo{width:min(155%,1080px);height:690px;max-width:none}
+}
+@media (max-width:900px){
+  .hero{
+    display:flex;flex-direction:column;
+    min-height:0;padding:34px 5% 52px;gap:12px;
+  }
+  .hero-visual{order:0;width:100%;min-height:0;height:auto}
+  .hero-logo{display:block;width:min(112%,680px);height:auto;max-height:430px;object-fit:contain}
+  .hero>div:first-child{order:1;width:100%;max-width:680px;margin:0 auto}
+  .hero h1{font-size:clamp(42px,8.5vw,64px);line-height:1.02;margin:14px 0 18px}
+  .hero .lead{font-size:1.05rem;line-height:1.65}
+  .hero .actions{justify-content:center;margin-top:22px}
+  .hero:after{right:0;top:0;width:100%;height:100%;opacity:.55}
+  .mobile-cta{bottom:max(10px,env(safe-area-inset-bottom));left:4%;right:4%}
+  main{padding-bottom:82px}
+}
+@media (max-width:560px){
+  .hero{padding:22px 5% 38px;gap:2px}
+  .hero-logo{width:min(116%,560px);max-height:340px}
+  .hero h1{font-size:clamp(40px,10.5vw,56px);line-height:1.03}
+  .hero .lead{font-size:1rem}
+  .hero .actions{gap:10px}
+  .hero .actions .btn{width:100%;justify-content:center}
+  .mobile-cta{bottom:8px}
+  main{padding-bottom:92px}
+}
+/* Neutraliser le point décoratif parasite et garder les halos très discrets */
+.eyebrow:before{content:none!important;display:none!important}
+.hero:before,.hero-visual:before{content:none!important;display:none!important}
+
 </style></head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#prestations">Prestations</a><a href="#tarifs">Tarifs</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a></nav><a class="btn" href="tel:+33632970692">Prendre rendez-vous</a></div></header>
 <main><section class="wrap hero" id="accueil"><div><span class="eyebrow">Nettoyage automobile · Escales</span><h1>Votre voiture mérite<br><em>un vrai coup d'éclat.</em></h1><p class="lead">ASPIR'AUTO prend soin de votre véhicule avec des formules de nettoyage adaptées à vos besoins. Retrouvez un intérieur propre, soigné et agréable.</p><div class="actions"><a class="btn" href="tel:+33632970692">Appeler pour un rendez-vous</a><a class="btn secondary" href="#tarifs">Découvrir les tarifs</a></div></div><div class="hero-visual"><img class="hero-logo" src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo ASPIR'AUTO, nettoyage automobile"><div class="hero-tag">Un intérieur propre, <strong>ça change tout.</strong></div></div></section>
