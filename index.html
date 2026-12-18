@@ -151,11 +151,11 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 }
 
 
-/* Desktop : afficher le logo complet en neutralisant les marges transparentes du fichier source */
+/* Desktop : logo entier, sans agrandissement vertical artificiel ni découpe */
 @media (min-width:901px){
-  .hero{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)!important;gap:12px!important}
-  .hero-visual{width:100%!important;height:520px!important;min-height:520px!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important}
-  .hero-logo{display:block!important;width:auto!important;height:980px!important;max-width:none!important;object-fit:contain!important;object-position:center!important;transform:translateY(-24%)!important}
+  .hero{min-height:570px!important;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)!important;gap:12px!important}
+  .hero-visual{width:100%!important;height:520px!important;min-height:520px!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:visible!important}
+  .hero-logo{display:block!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:contain!important;object-position:center!important;transform:none!important}
 }
 </style></head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#prestations">Prestations</a><a href="#tarifs">Tarifs</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a></nav><a class="btn" href="tel:+33632970692">Prendre rendez-vous</a></div></header>
