@@ -124,7 +124,65 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
   .topbar .btn { font-size:11px!important; padding:10px 10px!important; }
 }
 </style>
-</head><header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="page-main"><section class="wrap hero" id="accueil"><div><span class="eyebrow">Nettoyage automobile · Escales</span><h1>Votre voiture mérite<br><em>un vrai coup d'éclat.</em></h1><p class="lead">ASPIR'AUTO prend soin de votre véhicule avec des formules de nettoyage adaptées à vos besoins. Retrouvez un intérieur propre, soigné et agréable.</p><div class="actions"><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a><a class="btn secondary" href="#tarifs">Découvrir les tarifs</a></div></div><div class="hero-visual"><img class="hero-logo" src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo ASPIR'AUTO, nettoyage automobile"><div class="hero-tag">Un intérieur propre, <strong>ça change tout.</strong></div></div></section>
+<style id="mobile-header-final-fix">
+/* En-tête mobile compact : logo centré indépendamment du bouton, navigation sur une seule ligne. */
+@media (max-width:700px){
+ .topbar .nav{
+  width:94%!important; height:auto!important; min-height:0!important;
+  display:grid!important; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;
+  grid-template-rows:auto auto!important; align-items:center!important;
+  justify-content:stretch!important; column-gap:4px!important; row-gap:9px!important;
+  padding:10px 0 9px!important;
+ }
+ .topbar .brand{
+  position:static!important; grid-column:2!important; grid-row:1!important;
+  justify-self:center!important; align-self:center!important; transform:none!important;
+  margin:0!important; display:flex!important; width:max-content!important;
+ }
+ .topbar .brand img{display:block!important;width:100px!important;height:58px!important;object-fit:contain!important}
+ .topbar .btn{
+  grid-column:3!important;grid-row:1!important;justify-self:end!important;
+  align-self:center!important;position:static!important;margin:0!important;
+  z-index:1!important;font-size:clamp(10px,2.9vw,12px)!important;
+  line-height:1.15!important;padding:10px 11px!important;white-space:nowrap!important;
+ }
+ .topbar nav{
+  grid-column:1/-1!important;grid-row:2!important;order:initial!important;
+  display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  flex:none!important;width:100%!important;min-width:0!important;
+  gap:3px!important;padding:0!important;margin:0!important;
+  overflow:visible!important;overflow-x:visible!important;justify-content:stretch!important;
+ }
+ .topbar nav a{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;min-width:0!important;min-height:43px!important;
+  padding:8px 1px!important;font-size:clamp(9px,3vw,12px)!important;
+  line-height:1.1!important;letter-spacing:-.35px!important;text-align:center!important;
+  white-space:nowrap!important;border-radius:9px!important;
+ }
+}
+@media(max-width:380px){
+ .topbar .brand img{width:88px!important;height:54px!important}
+ .topbar .btn{font-size:10px!important;padding:9px 8px!important}
+ .topbar nav{gap:2px!important}
+ .topbar nav a{font-size:9px!important;letter-spacing:-.45px!important}
+}
+</style><style id="mobile-hero-logo-centering">
+/* Sur téléphone, le visuel principal reste entièrement visible et centré. */
+@media(max-width:700px){
+ .hero{padding:18px 5% 34px!important;gap:0!important;overflow:hidden!important}
+ .hero-visual{width:100%!important;min-height:0!important;height:auto!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  margin:0 auto 8px!important;padding:0!important;overflow:visible!important;
+  background:none!important;border-radius:0!important}
+ .hero-logo{display:block!important;width:100%!important;max-width:470px!important;
+  height:auto!important;max-height:320px!important;object-fit:contain!important;
+  object-position:center center!important;margin:0 auto!important;transform:none!important}
+}
+@media(max-width:380px){
+ .hero-logo{max-width:410px!important;max-height:285px!important}
+}
+</style></head><header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="page-main"><section class="wrap hero" id="accueil"><div><span class="eyebrow">Nettoyage automobile · Escales</span><h1>Votre voiture mérite<br><em>un vrai coup d'éclat.</em></h1><p class="lead">ASPIR'AUTO prend soin de votre véhicule avec des formules de nettoyage adaptées à vos besoins. Retrouvez un intérieur propre, soigné et agréable.</p><div class="actions"><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a><a class="btn secondary" href="#tarifs">Découvrir les tarifs</a></div></div><div class="hero-visual"><img class="hero-logo" src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo ASPIR'AUTO, nettoyage automobile"><div class="hero-tag">Un intérieur propre, <strong>ça change tout.</strong></div></div></section>
 <section class="home-highlights"><div class="wrap"><div class="home-highlight-grid">
 <article class="home-highlight"><span class="home-highlight-icon">✦</span><div><strong>Un nettoyage soigné</strong><p>Chaque détail compte pour retrouver un intérieur propre et agréable.</p></div></article>
 <article class="home-highlight"><span class="home-highlight-icon">◈</span><div><strong>3 formules adaptées</strong><p>Du coup de propre à la remise en beauté complète de votre véhicule.</p></div></article>
