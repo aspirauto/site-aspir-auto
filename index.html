@@ -114,4 +114,27 @@ document.getElementById('year').textContent=new Date().getFullYear();
 @media(max-width:560px){
   .hero-logo{width:min(145%,620px)!important;max-height:460px!important}
 }
-</style></body></html>
+</style>
+<style>
+/* Encadrement coloré et avis plus compacts sur l'accueil */
+#avis{padding:clamp(48px,6vw,82px) 0!important;background:transparent!important;border:0!important}
+#avis>.wrap{width:min(1100px,92%);padding:clamp(22px,3.8vw,46px);border:1px solid transparent;border-radius:20px;background:linear-gradient(145deg,#111923,#17131d) padding-box,linear-gradient(115deg,#16baff 0%,#7762a8 48%,#ed4bad 100%) border-box;box-shadow:0 22px 60px #0005,0 0 34px #ed4bad0a}
+#avis .section-head{margin-bottom:28px}
+#avis .section-head .eyebrow{display:inline-flex;padding:8px 14px;border:1px solid #ed4bad55;border-radius:999px;background:#ed4bad12}
+#avis .section-head h2{font-size:clamp(32px,4vw,54px);margin:14px auto 10px}
+#avis .review-summary{margin:0 auto 22px;gap:10px}
+#avis .review-carousel{max-width:760px}
+#avis .review-card{min-height:0;padding:clamp(20px,2.5vw,28px);border:1px solid #62506a;border-radius:13px;background:linear-gradient(145deg,#202329,#12151b)}
+#avis .review-card .review-text{font-size:.94rem;line-height:1.65;margin:10px 0}
+#avis .owner-reply{margin-top:15px;padding:12px 14px;font-size:.86rem;line-height:1.6}
+#avis .review-controls{margin-top:16px}
+#avis .review-link{margin-top:18px}
+@media(max-width:560px){
+ #avis{padding:42px 0!important}
+ #avis>.wrap{padding:22px 15px;border-radius:15px}
+ #avis .section-head{margin-bottom:22px}
+ #avis .review-card{padding:18px}
+ #avis .review-card .review-text{font-size:.9rem}
+}
+</style>
+</body></html>
