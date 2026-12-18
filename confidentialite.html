@@ -71,6 +71,26 @@ h2.section-title{margin:0 0 15px;color:#f5f3f1;font-size:clamp(25px,3vw,36px);li
 @media(max-width:900px){.topbar nav{font-size:14px!important;gap:10px!important}.topbar nav a{padding:12px 14px!important}}
 @media(max-width:560px){.topbar nav{font-size:13px!important;gap:6px!important}.topbar nav a{padding:10px 11px!important}}
 </style>
+
+<style id="mobile-header-layout-fix">
+/* Mobile uniquement : logo centré et navigation complète sans défilement horizontal. */
+@media (max-width: 700px) {
+  .topbar .nav { position:relative!important; display:flex!important; flex-wrap:wrap!important; align-items:center!important; justify-content:flex-end!important; row-gap:12px!important; padding:14px 14px 12px!important; }
+  .topbar .brand { position:absolute!important; left:50%!important; top:12px!important; transform:translateX(-50%)!important; margin:0!important; display:flex!important; align-items:center!important; justify-content:center!important; }
+  .topbar .brand img { display:block!important; width:112px!important; height:66px!important; object-fit:contain!important; }
+  .topbar .brand span { display:none!important; }
+  .topbar .btn { margin-left:auto!important; position:relative!important; z-index:1!important; font-size:12px!important; padding:11px 13px!important; white-space:nowrap!important; }
+  .topbar nav { order:3!important; flex:0 0 100%!important; width:100%!important; min-width:0!important; display:grid!important; grid-template-columns:repeat(5,minmax(0,1fr))!important; align-items:stretch!important; justify-content:stretch!important; gap:4px!important; overflow:visible!important; overflow-x:visible!important; padding:78px 0 0!important; margin:0!important; }
+  .topbar nav a { min-width:0!important; width:100%!important; display:flex!important; align-items:center!important; justify-content:center!important; padding:10px 2px!important; font-size:clamp(10px,2.7vw,13px)!important; line-height:1.15!important; letter-spacing:-.25px!important; text-align:center!important; white-space:nowrap!important; }
+}
+@media (max-width:380px) {
+  .topbar .nav { padding-left:9px!important; padding-right:9px!important; }
+  .topbar nav { gap:2px!important; }
+  .topbar nav a { font-size:10px!important; padding-left:0!important; padding-right:0!important; }
+  .topbar .brand img { width:100px!important; }
+  .topbar .btn { font-size:11px!important; padding:10px 10px!important; }
+}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="nav"><a class="brand" href="index.html" aria-label="ASPIR'AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
