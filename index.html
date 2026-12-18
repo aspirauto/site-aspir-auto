@@ -97,4 +97,21 @@ Merci beaucoup au plaisir de vous revoir 😉 …</div></article>
 </div><div class="review-controls"><button class="review-control" type="button" id="review-prev" aria-label="Avis précédent">‹</button><div class="review-dots" aria-label="Choisir un avis"><button class="review-dot" type="button" aria-label="Afficher l'avis 1" aria-current="true"></button><button class="review-dot" type="button" aria-label="Afficher l'avis 2" aria-current="false"></button><button class="review-dot" type="button" aria-label="Afficher l'avis 3" aria-current="false"></button><button class="review-dot" type="button" aria-label="Afficher l'avis 4" aria-current="false"></button></div><button class="review-control" type="button" id="review-next" aria-label="Avis suivant">›</button><button class="review-control" type="button" id="review-pause" aria-label="Mettre le défilement en pause">Ⅱ</button></div><div class="review-link"><a class="btn secondary" href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Voir les avis sur Google</a></div></div></section></main><footer><div class="wrap foot"><span>© <span id="year">2026</span> ASPIR'AUTO · Nettoyage automobile</span><span>3 avenue du Minervois, 11200 Escales · <a href="tel:+33632970692">06 32 97 06 92</a></span></div></footer><div class="mobile-cta"><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div><script>
 document.getElementById('year').textContent=new Date().getFullYear();
 (()=>{const cards=[...document.querySelectorAll('.review-card')],dots=[...document.querySelectorAll('.review-dot')],prev=document.getElementById('review-prev'),next=document.getElementById('review-next'),pause=document.getElementById('review-pause');if(!cards.length)return;let index=0,paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches,timer;function show(n){index=(n+cards.length)%cards.length;cards.forEach((card,i)=>{card.classList.toggle('active',i===index);card.setAttribute('aria-hidden',String(i!==index))});dots.forEach((dot,i)=>dot.setAttribute('aria-current',String(i===index)))}function start(){clearInterval(timer);if(!paused)timer=setInterval(()=>show(index+1),6500)}prev.addEventListener('click',()=>{show(index-1);start()});next.addEventListener('click',()=>{show(index+1);start()});dots.forEach((dot,i)=>dot.addEventListener('click',()=>{show(i);start()}));pause.addEventListener('click',()=>{paused=!paused;pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'Reprendre le défilement':'Mettre le défilement en pause');start()});const carousel=document.querySelector('.review-carousel');carousel.addEventListener('mouseenter',()=>clearInterval(timer));carousel.addEventListener('mouseleave',start);carousel.addEventListener('focusin',()=>clearInterval(timer));carousel.addEventListener('focusout',start);start()})();
-</script></body></html>
+</script><style>
+/* Logo d'accueil nettement plus imposant */
+@media(min-width:901px){
+  .hero{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)!important}
+  .hero-visual{min-height:720px!important;overflow:visible!important;display:flex!important;align-items:center!important;justify-content:center!important}
+  .hero-logo{width:205%!important;height:980px!important;max-width:none!important;max-height:none!important;object-fit:contain!important;transform:translateX(-5%) scale(1.08)!important;transform-origin:center!important}
+}
+@media(min-width:901px) and (max-width:1200px){
+  .hero-logo{width:185%!important;height:820px!important;transform:translateX(-4%) scale(1.04)!important}
+}
+@media(max-width:900px){
+  .hero-visual{min-height:0!important;overflow:visible!important}
+  .hero-logo{display:block!important;width:min(155%,900px)!important;height:auto!important;max-height:590px!important;object-fit:contain!important;margin-inline:auto!important;transform:none!important}
+}
+@media(max-width:560px){
+  .hero-logo{width:min(145%,620px)!important;max-height:460px!important}
+}
+</style></body></html>
