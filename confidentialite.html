@@ -63,6 +63,14 @@ h2.section-title{margin:0 0 15px;color:#f5f3f1;font-size:clamp(25px,3vw,36px);li
 @media(max-width:900px){.nav{height:auto;min-height:78px;flex-wrap:wrap;padding:10px 0}.brand img{width:100px;height:65px}nav{order:3;flex-basis:100%;overflow:auto;justify-content:flex-start;padding:4px 0 8px}.privacy-layout{grid-template-columns:1fr}.toc{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}.toc h2{grid-column:1/-1}.footer-grid{grid-template-columns:1fr 1fr;row-gap:30px}.footer-brand{padding-left:22px}.footer-column:nth-child(3){border-left:0;padding-left:22px}}
 @media(max-width:560px){main{margin:22px auto 55px}.privacy-hero{padding:27px 22px;border-radius:13px}.privacy-hero:after{right:5%;top:9%;font-size:44px}h1{font-size:clamp(38px,12vw,56px);max-width:90%}.hero-meta{gap:8px 14px}.toc{grid-template-columns:1fr 1fr;padding:16px 12px}.toc a{font-size:12px;padding:8px}.info-grid{grid-template-columns:1fr}.contact-panel{align-items:flex-start;flex-direction:column}.contact-panel a{width:100%;text-align:center}.site-footer{margin-top:48px}.footer-topline{font-size:.68rem;letter-spacing:.08em;gap:10px;padding-bottom:22px}.footer-grid{grid-template-columns:1fr;gap:24px;padding-bottom:28px}.footer-brand,.footer-column{padding:0 20px;border-left:0}.footer-bottom{padding:15px 20px 20px;flex-direction:column;gap:7px}}
 </style>
+
+<style>
+/* Navigation principale : onglets plus grands et plus lisibles */
+.topbar nav{gap:clamp(12px,1.7vw,26px)!important;font-size:15px!important;font-weight:800!important;letter-spacing:.35px!important}
+.topbar nav a{display:inline-flex;align-items:center;justify-content:center;padding:14px 17px!important;border-radius:9px;white-space:nowrap}
+@media(max-width:900px){.topbar nav{font-size:14px!important;gap:10px!important}.topbar nav a{padding:12px 14px!important}}
+@media(max-width:560px){.topbar nav{font-size:13px!important;gap:6px!important}.topbar nav a{padding:10px 11px!important}}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="nav"><a class="brand" href="index.html" aria-label="ASPIR'AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
