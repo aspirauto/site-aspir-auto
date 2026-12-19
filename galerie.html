@@ -167,6 +167,30 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 @media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr;row-gap:30px}.footer-brand{padding-left:22px}.footer-column:nth-child(3){border-left:0;padding-left:22px}}
 @media(max-width:560px){.site-footer{margin-top:48px}.footer-topline{font-size:.68rem;letter-spacing:.08em;gap:10px;padding-bottom:22px}.footer-grid{grid-template-columns:1fr;gap:24px;padding-bottom:28px}.footer-brand,.footer-column{padding:0 20px;border-left:0}.footer-brand-heading{gap:10px}.footer-logo img{width:58px;height:50px}.footer-brand-name{font-size:1.2rem}.footer-brand p{max-width:100%}.footer-column{gap:10px}.footer-column h3{margin-bottom:3px}.footer-bottom{padding:15px 20px 20px;flex-direction:column;gap:7px}}
 </style>
+<style id="aspirauto-footer-nav-polish">
+/* Pied de page : liens plus lisibles, sans modifier sa structure. */
+.site-footer .footer-column h3{font-size:.92rem;font-weight:850}
+.site-footer .footer-column a{font-size:.96rem;font-weight:650;line-height:1.55}
+.site-footer .footer-brand p{font-size:.94rem;font-weight:500}
+.site-footer .footer-bottom{font-size:.82rem;font-weight:550}
+/* Navigation : mise en évidence premium de la page actuellement ouverte. */
+.topbar nav a[aria-current="page"],
+header nav a[aria-current="page"],
+nav[aria-label="Navigation principale"] a[aria-current="page"]{
+  color:#fff!important;
+  font-weight:900!important;
+  border:1px solid transparent!important;
+  border-radius:12px!important;
+  background:linear-gradient(#111521,#111521) padding-box,
+             linear-gradient(135deg,#16baff 0%,#6574b8 52%,#ed4bad 100%) border-box!important;
+  box-shadow:0 7px 20px rgba(0,0,0,.28),0 0 16px rgba(22,186,255,.12),inset 0 -3px 0 rgba(237,75,173,.22)!important;
+  transform:translateY(-1px);
+}
+@media(max-width:900px){
+ .site-footer .footer-column a{font-size:.98rem}
+ .site-footer .footer-column h3{font-size:.94rem}
+}
+</style>
 </head><header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html" aria-current="page">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="page-main"><section id="galerie"><div class="wrap"><div class="gallery-hero"><div class="section-head"><span class="eyebrow gallery-eyebrow">Galerie</span><h2>Le soin du détail</h2><p>Quelques exemples de transformations réalisées par ASPIR'AUTO.</p><div class="gallery-hero-points"><span>✦ Résultats réels</span><span>✦ Soin du détail</span><span>✦ Avant / après</span></div></div></div><div id="gallery-status" class="gallery-note"><strong>Galerie photos</strong>Les réalisations ASPIR'AUTO seront affichées ici.</div><div id="gallery-grid" class="gallery-grid" aria-live="polite"></div></div></section></main><footer class="site-footer">
   <div class="footer-topline"><span>✦</span><strong>LE SOIN DE VOTRE VÉHICULE, NOTRE PRIORITÉ</strong><span>✦</span></div>
   <div class="wrap footer-grid">
