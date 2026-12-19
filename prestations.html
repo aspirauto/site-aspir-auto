@@ -44,18 +44,22 @@ section{padding:clamp(82px,8vw,130px) 0}section:not(.hero){position:relative}.se
 .service-price b{display:block;color:#f078c3;font-size:.88rem}
 .service-price strong{display:block;margin-top:2px;color:#fff;font-size:1.5rem}
 .service-vehicle-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.service-vehicle{overflow:hidden;border:1px solid #49434e;border-radius:10px;background:#11151d}
-.service-vehicle img{display:block;width:100%;height:150px;object-fit:contain;background:radial-gradient(ellipse at 50% 70%,rgba(22,186,255,.10),transparent 68%),#0b1019;padding:5px}.service-vehicle:nth-child(4n+1){border-color:rgba(22,186,255,.72);box-shadow:0 0 16px rgba(22,186,255,.10)}.service-vehicle:nth-child(4n+2){border-color:rgba(237,75,173,.72);box-shadow:0 0 16px rgba(237,75,173,.10)}.service-vehicle:nth-child(4n+3){border-color:rgba(22,186,255,.72);box-shadow:0 0 16px rgba(22,186,255,.10)}.service-vehicle:nth-child(4n){border-color:rgba(237,75,173,.72);box-shadow:0 0 16px rgba(237,75,173,.10)}.service-vehicle:nth-child(4n+1) b,.service-vehicle:nth-child(4n+3) b{color:#16baff}.service-vehicle:nth-child(4n+2) b,.service-vehicle:nth-child(4n) b{color:#ed4bad}
-.service-vehicle div{padding:10px}
-.service-vehicle b{display:block;color:#f078c3;font-size:.9rem}
-.service-vehicle strong{display:block;color:#f5f3f1;font-size:.82rem;line-height:1.35;min-height:2.2em}
-.service-vehicle small{display:block;margin-top:5px;color:#bdb8c4;font-size:.72rem;line-height:1.45}
+.service-vehicle{display:flex;flex-direction:column;gap:8px;overflow:visible;border:0;background:transparent}
+.service-vehicle-image{height:170px;overflow:hidden;border:1px solid #16baff;border-radius:12px;background:#080d16;box-shadow:0 0 18px rgba(22,186,255,.16)}
+.service-vehicle-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;background:#080d16;padding:0}
+.service-vehicle-info{min-height:92px;padding:11px 12px;border:1px solid #16baff;border-radius:10px;background:linear-gradient(145deg,#171c27,#0b1019)}
+.service-vehicle b{display:block;color:#16baff;font-size:.9rem}
+.service-vehicle strong{display:block;margin-top:3px;color:#f5f3f1;font-size:.86rem;line-height:1.35}
+.service-vehicle small{display:block;margin-top:5px;color:#c7cbd4;font-size:.74rem;line-height:1.45}
+.service-vehicle:nth-child(4n+2) .service-vehicle-image,.service-vehicle:nth-child(4n) .service-vehicle-image{border-color:#ed4bad;box-shadow:0 0 18px rgba(237,75,173,.16)}
+.service-vehicle:nth-child(4n+2) .service-vehicle-info,.service-vehicle:nth-child(4n) .service-vehicle-info{border-color:#ed4bad}
+.service-vehicle:nth-child(4n+2) b,.service-vehicle:nth-child(4n) b{color:#ed4bad}
 .service-warning{margin-top:20px;padding:17px;border:1px solid #8a4c78;border-radius:10px;background:linear-gradient(120deg,#281a29,#17151d);color:#e3dce5}
 .service-warning h3{margin:0 0 7px;color:#ff86ce;font-size:1rem}
 .service-warning p{margin:0 0 8px}
 .service-warning ul{margin:0;padding-left:20px;columns:2}
 .service-dialog-foot{display:flex;justify-content:flex-end;margin-top:22px}
-@media(max-width:680px){.service-modal{padding:10px}.service-dialog{max-height:92vh;padding:19px 15px}.service-includes{grid-template-columns:1fr}.service-vehicle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-vehicle img{height:105px}.service-price-grid{gap:6px}.service-price strong{font-size:1.25rem}.service-warning ul{columns:1}}
+@media(max-width:680px){.service-modal{padding:10px}.service-dialog{max-height:92vh;padding:19px 15px}.service-includes{grid-template-columns:1fr}.service-vehicle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-vehicle-image{height:125px}.service-price-grid{gap:6px}.service-price strong{font-size:1.25rem}.service-warning ul{columns:1}}
 .duration{color:#f078c3;letter-spacing:1px;text-transform:uppercase;font-size:10px}.card h3{font-size:28px;margin:18px 0 12px;color:#f7f3f6}.card ul{color:#c3c4cc;line-height:1.75}.price-section{background:#090b10}.table-wrap{border:1px solid #514554;border-radius:12px;background:linear-gradient(145deg,#1c1e24,#111319);box-shadow:0 18px 45px #0003}th{color:#f078c3;letter-spacing:1px;text-transform:uppercase;font-size:11px}td{color:#e8e5eb}tbody tr:hover{background:#ffffff08}.price{font-size:19px;color:#f5d9ec}.categories{gap:14px}.cat{padding:21px;background:linear-gradient(145deg,#202329,#14161b);border:1px solid #45404b;border-radius:10px}.cat b{color:#f078c3;font-size:17px}.cat small{display:block;margin-top:5px;color:#c0bdc6;line-height:1.6}.supplements{background:linear-gradient(120deg,#281a29,#17151d);border:1px solid #8a4c78;border-radius:10px;color:#e3dce5;line-height:1.8}.supplements strong{color:#ff86ce}#galerie{background:linear-gradient(180deg,#0d121a,#090b10);border-top:1px solid #252b38;border-bottom:1px solid #252b38}.gallery-note{padding:65px 30px;border:1px solid #4b4651;border-radius:12px;background:linear-gradient(145deg,#202329,#12151b);color:#bfc0c8;line-height:1.8}.gallery-note strong{color:#f3eaf1;font-size:22px}#contact{background:#090b10}.contact-grid{gap:18px}.contact-card,.mapbox{padding:28px;background:linear-gradient(145deg,#202329,#12151b);border:1px solid #49434e;border-radius:12px}.contact-item{border-color:#37333d;padding:16px 0}.contact-item small{color:#ee7ac3;letter-spacing:1.5px}.contact-item a,.contact-item span{color:#f4f1f4}.hours{color:#d0ccd5}.hours .closed{color:#f078c3}iframe{filter:grayscale(.25) contrast(1.05);border-radius:8px}
 footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30px 0}
 @media(max-width:900px){.nav{height:auto;min-height:78px;flex-wrap:wrap;padding:10px 0}.brand img{width:100px;height:65px}nav{order:3;flex-basis:100%;overflow:auto;justify-content:flex-start;padding:4px 0 8px}.hero{padding:65px 5% 75px;grid-template-columns:1fr;min-height:0;text-align:center}.hero>div:first-child{margin:auto}.hero .eyebrow,.section-head .eyebrow{justify-content:center}.hero .lead{margin:auto}.hero .actions{justify-content:center}.hero-visual{min-height:490px}.hero-logo{width:min(100%,720px);height:580px}.cards{grid-template-columns:1fr}.card{min-height:0}.categories{grid-template-columns:repeat(2,1fr)}}
@@ -315,10 +319,10 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
     </div>
     <h3 class="service-subtitle">Catégories de véhicules</h3>
     <div class="service-vehicle-grid">
-      <article class="service-vehicle"><img src="assets/categorie-a.png" alt="Renault Clio blanche, exemple de citadine" loading="lazy"><div><b>A · CITADINE</b><strong>Citadine</strong><small>Ex. : Clio, 208, C3, Polo, Fiesta…</small></div></article>
-      <article class="service-vehicle"><img src="assets/categorie-b.png" alt="Peugeot 3008 noir, exemple de SUV cinq places" loading="lazy"><div><b>B · BERLINE / SUV</b><strong>5 places</strong><small>Ex. : 3008, Série 3, Q5, Volvo V60…</small></div></article>
-      <article class="service-vehicle"><img src="assets/categorie-c.png" alt="Audi Q7 blanc, exemple de grand SUV sept places" loading="lazy"><div><b>C · SUV / MONOSPACE</b><strong>7 places</strong><small>Ex. : X5, Q7, Espace, Sharan, 5008…</small></div></article>
-      <article class="service-vehicle"><img src="assets/categorie-d.png" alt="Renault Trafic blanc, exemple d'utilitaire" loading="lazy"><div><b>D · UTILITAIRE</b><strong>9 places</strong><small>Ex. : Trafic, Expert, Boxer, Jumper…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-a.png" alt="Renault Clio blanche, exemple de citadine" loading="lazy"></div><div class="service-vehicle-info"><b>A · CITADINE</b><strong>Citadine</strong><small>Ex. : Clio, 208, C3, Polo, Fiesta…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-b.png" alt="Peugeot 3008 noir, exemple de SUV cinq places" loading="lazy"></div><div class="service-vehicle-info"><b>B · BERLINE / SUV</b><strong>5 places</strong><small>Ex. : 3008, Série 3, Q5, Volvo V60…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-c.png" alt="Audi Q7 blanc, exemple de grand SUV sept places" loading="lazy"></div><div class="service-vehicle-info"><b>C · SUV / MONOSPACE</b><strong>7 places</strong><small>Ex. : X5, Q7, Espace, Sharan, 5008…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-d.png" alt="Renault Trafic blanc, exemple d'utilitaire" loading="lazy"></div><div class="service-vehicle-info"><b>D · UTILITAIRE</b><strong>9 places</strong><small>Ex. : Trafic, Expert, Boxer, Jumper…</small></div></article>
     </div>
     <aside class="service-warning">
       <h3>⚠ Informations importantes</h3>
@@ -352,10 +356,10 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
     </div>
     <h3 class="service-subtitle">Catégories de véhicules</h3>
     <div class="service-vehicle-grid">
-      <article class="service-vehicle"><img src="assets/categorie-a.png" alt="Renault Clio blanche, exemple de citadine" loading="lazy"><div><b>A · CITADINE</b><strong>Citadine</strong><small>Ex. : Clio, 208, C3, Fiesta…</small></div></article>
-      <article class="service-vehicle"><img src="assets/categorie-b.png" alt="Peugeot 3008 noir, exemple de SUV cinq places" loading="lazy"><div><b>B · BERLINE / SUV</b><strong>5 places</strong><small>Ex. : 3008, Série 3, Q5, Volvo V60…</small></div></article>
-      <article class="service-vehicle"><img src="assets/categorie-c.png" alt="Audi Q7 blanc, exemple de grand SUV sept places" loading="lazy"><div><b>C · SUV / MONOSPACE</b><strong>7 places</strong><small>Ex. : X5, Q7, Espace, Sharan, 5008…</small></div></article>
-      <article class="service-vehicle"><img src="assets/categorie-d.png" alt="Renault Trafic blanc, exemple d'utilitaire" loading="lazy"><div><b>D · UTILITAIRE</b><strong>9 places</strong><small>Ex. : Trafic, Expert, Boxer, Jumper…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-a.png" alt="Renault Clio blanche, exemple de citadine" loading="lazy"></div><div class="service-vehicle-info"><b>A · CITADINE</b><strong>Citadine</strong><small>Ex. : Clio, 208, C3, Fiesta…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-b.png" alt="Peugeot 3008 noir, exemple de SUV cinq places" loading="lazy"></div><div class="service-vehicle-info"><b>B · BERLINE / SUV</b><strong>5 places</strong><small>Ex. : 3008, Série 3, Q5, Volvo V60…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-c.png" alt="Audi Q7 blanc, exemple de grand SUV sept places" loading="lazy"></div><div class="service-vehicle-info"><b>C · SUV / MONOSPACE</b><strong>7 places</strong><small>Ex. : X5, Q7, Espace, Sharan, 5008…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-d.png" alt="Renault Trafic blanc, exemple d'utilitaire" loading="lazy"></div><div class="service-vehicle-info"><b>D · UTILITAIRE</b><strong>9 places</strong><small>Ex. : Trafic, Expert, Boxer, Jumper…</small></div></article>
     </div>
     <aside class="service-warning">
       <h3>⚠ Informations importantes</h3>
@@ -389,10 +393,10 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
     </div>
     <h3 class="service-subtitle">Catégories de véhicules</h3>
     <div class="service-vehicle-grid">
-      <article class="service-vehicle"><img src="assets/categorie-a.png" alt="Renault Clio blanche, exemple de citadine" loading="lazy"><div><b>A · CITADINE</b><strong>Citadine</strong><small>Ex. : Clio, 208, C3, Fiesta…</small></div></article>
-      <article class="service-vehicle"><img src="assets/categorie-b.png" alt="Peugeot 3008 noir, exemple de SUV cinq places" loading="lazy"><div><b>B · BERLINE / SUV</b><strong>5 places</strong><small>Ex. : 3008, Série 3, Q5, Volvo V60…</small></div></article>
-      <article class="service-vehicle"><img src="assets/categorie-c.png" alt="Audi Q7 blanc, exemple de grand SUV sept places" loading="lazy"><div><b>C · SUV / MONOSPACE</b><strong>7 places</strong><small>Ex. : X5, Q7, Espace, Sharan, 5008…</small></div></article>
-      <article class="service-vehicle"><img src="assets/categorie-d.png" alt="Renault Trafic blanc, exemple d'utilitaire" loading="lazy"><div><b>D · UTILITAIRE</b><strong>9 places</strong><small>Ex. : Trafic, Expert, Boxer, Jumper…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-a.png" alt="Renault Clio blanche, exemple de citadine" loading="lazy"></div><div class="service-vehicle-info"><b>A · CITADINE</b><strong>Citadine</strong><small>Ex. : Clio, 208, C3, Fiesta…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-b.png" alt="Peugeot 3008 noir, exemple de SUV cinq places" loading="lazy"></div><div class="service-vehicle-info"><b>B · BERLINE / SUV</b><strong>5 places</strong><small>Ex. : 3008, Série 3, Q5, Volvo V60…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-c.png" alt="Audi Q7 blanc, exemple de grand SUV sept places" loading="lazy"></div><div class="service-vehicle-info"><b>C · SUV / MONOSPACE</b><strong>7 places</strong><small>Ex. : X5, Q7, Espace, Sharan, 5008…</small></div></article>
+      <article class="service-vehicle"><div class="service-vehicle-image"><img src="assets/categorie-d.png" alt="Renault Trafic blanc, exemple d'utilitaire" loading="lazy"></div><div class="service-vehicle-info"><b>D · UTILITAIRE</b><strong>9 places</strong><small>Ex. : Trafic, Expert, Boxer, Jumper…</small></div></article>
     </div>
     <aside class="service-warning">
       <h3>⚠ Informations importantes</h3>
