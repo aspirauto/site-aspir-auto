@@ -456,4 +456,11 @@ document.querySelectorAll('.footer-year').forEach(el=>el.textContent=new Date().
 #avis .review-card.expanded .review-copy{display:block!important;-webkit-line-clamp:unset!important;line-clamp:unset!important;max-height:150px!important;overflow-y:auto!important;scrollbar-width:thin!important;scrollbar-color:#526987 transparent!important}
 #avis .review-more{display:none;align-self:flex-start!important;padding:0!important;border:0!important;background:transparent!important;color:#58b3ff!important;font:inherit!important;font-size:12px!important;font-weight:700!important;text-decoration:underline!important;cursor:pointer!important}
 #avis .review-card.long-review .review-more{display:inline-block!important}
-</style></body></html>
+
+<style id="aspirauto-mobile-review-page-scroll">
+/* Laisser le geste vertical remonter à la page même lorsqu'il commence sur une carte d'avis */
+@media (hover:none) and (pointer:coarse){
+  #avis .review-carousel{touch-action:pan-y pinch-zoom!important;-webkit-overflow-scrolling:touch!important}
+  #avis .review-card,#avis .review-top,#avis .review-person{touch-action:pan-y pinch-zoom!important}
+}
+</style></style></body></html>
