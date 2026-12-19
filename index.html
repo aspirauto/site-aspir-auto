@@ -277,7 +277,7 @@ J'y retournerai sans hésiter !
 
 Hautement recommandé !</p><div class="owner-reply"><strong>Réponse de la propriétaire</strong>Thank you very much.
 Merci beaucoup au plaisir de vous revoir 😉 …</div></article>
-</div><div class="review-controls"><button class="review-control" type="button" id="review-prev" aria-label="Avis précédent">‹</button><div class="review-dots" aria-label="Choisir un avis"><button class="review-dot" type="button" aria-label="Afficher l'avis 1" aria-current="true"></button><button class="review-dot" type="button" aria-label="Afficher l'avis 2" aria-current="false"></button><button class="review-dot" type="button" aria-label="Afficher l'avis 3" aria-current="false"></button><button class="review-dot" type="button" aria-label="Afficher l'avis 4" aria-current="false"></button></div><button class="review-control" type="button" id="review-next" aria-label="Avis suivant">›</button></div><div class="review-link"><a class="btn secondary" href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Voir les avis sur Google</a></div></div></section></main><footer class="site-footer">
+</div><div class="review-link"><a class="btn secondary" href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Voir les avis sur Google</a></div></div></section></main><footer class="site-footer">
   <div class="footer-topline"><span>✦</span><strong>LE SOIN DE VOTRE VÉHICULE, NOTRE PRIORITÉ</strong><span>✦</span></div>
   <div class="wrap footer-grid">
     <div class="footer-brand">
@@ -301,10 +301,7 @@ Merci beaucoup au plaisir de vous revoir 😉 …</div></article>
 document.querySelectorAll('.footer-year').forEach(el=>el.textContent=new Date().getFullYear());
 (()=> {
  const car=document.querySelector('.review-carousel');
- const prev=document.getElementById('review-prev');
- const next=document.getElementById('review-next');
- const dotsRoot=document.querySelector('.review-dots');
- if(!car||!prev||!next||!dotsRoot)return;
+ if(!car)return;
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const emojify=s=>{let v=esc(s);for(const [a,b] of [[":-)", "😊"],[":)", "😊"],[":-D","😃"],[":D","😃"],[";-)","😉"],[";)","😉"],[":-(","🙁"],[":(","🙁"],[":-P","😜"],[":P","😜"],[":'(","😢"],["<3","❤️"]])v=v.split(a).join(b);return v};
  const original=[...car.querySelectorAll('.review-card')].map(el=>({
@@ -319,19 +316,17 @@ document.querySelectorAll('.footer-year').forEach(el=>el.textContent=new Date().
   const make=r=>{const n=Math.max(0,Math.min(5,Number(r.rating)||5));return '<article class="review-card"><div class="review-top"><div class="review-person"><span class="review-avatar">'+esc((r.author||'C').trim().charAt(0).toUpperCase())+'</span><div><span class="review-author">'+esc(r.author||'Client')+'</span><span class="review-source">'+esc(r.dateLabel||'Avis client')+'</span></div></div><span class="review-stars" aria-label="'+n+' étoiles">'+('★'.repeat(n))+('☆'.repeat(5-n))+'</span></div><p class="review-text"><span class="review-copy">“'+emojify(r.text).replace(/\\n/g,'<br>')+'”</span><button class="review-more" type="button" aria-expanded="false">Lire la suite</button></p>'+(r.reply?'<div class="owner-reply"><strong>RÉPONSE ASPIR’AUTO</strong>'+emojify(r.reply).replace(/\\n/g,'<br>')+'</div>':'')+'</article>'};
   car.innerHTML='<div class="review-track">'+reviews.map(make).join('')+reviews.map(make).join('')+'</div>';
   car.querySelectorAll('.review-card').forEach(card=>{const copy=card.querySelector('.review-copy');const btn=card.querySelector('.review-more');if(copy&&btn&&copy.scrollHeight>copy.clientHeight+2){card.classList.add('long-review');}else if(btn){btn.remove();}});
-  dotsRoot.innerHTML=reviews.map((r,i)=>'<button class="review-dot" type="button" aria-label="Afficher les avis à partir du '+(i+1)+'" aria-current="'+(i===0)+'"></button>').join('');
-  index=0; car.scrollLeft=0; updateDots();
+  index=0; car.scrollLeft=0;
   if(summary)summary.innerHTML='<span class="review-stars">★★★★★</span><strong>5/5</strong><span>· '+reviews.length+' avis</span>';
  };
  const track=()=>car.querySelector('.review-track');
- const updateDots=()=>{const ds=[...dotsRoot.querySelectorAll('.review-dot')];ds.forEach((d,i)=>d.setAttribute('aria-current',String(i===index)))};
+ const updateDots=()=>{};
  const cardStep=()=>{const first=car.querySelector('.review-card');return first?first.getBoundingClientRect().width+18:300};
  const move=n=>{const width=cardStep();car.scrollTo({left:Math.max(0,Math.min(car.scrollWidth/2,car.scrollLeft+n*width)),behavior:'smooth'});index=(index+n+reviews.length)%reviews.length;updateDots()};
  const tick=()=>{if(paused||!track())return;car.scrollLeft+=.65;if(car.scrollLeft>=track().scrollWidth/2)car.scrollLeft=0;const w=cardStep();index=Math.floor((car.scrollLeft+2)/w)%reviews.length;updateDots()};
  const start=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(tick,16)};
  car.addEventListener('click',e=>{const b=e.target.closest('.review-more');if(!b)return;const card=b.closest('.review-card');const expanded=card.classList.toggle('expanded');b.textContent=expanded?'Réduire':'Lire la suite';b.setAttribute('aria-expanded',String(expanded));});
- prev.onclick=()=>move(-1);next.onclick=()=>move(1);
- dotsRoot.addEventListener('click',e=>{const b=e.target.closest('.review-dot');if(!b)return;const i=[...dotsRoot.children].indexOf(b);car.scrollTo({left:i*cardStep(),behavior:'smooth'});index=i;updateDots()});
+
  car.addEventListener('mouseenter',()=>paused=true);car.addEventListener('mouseleave',()=>paused=false);
  car.addEventListener('focusin',()=>paused=true);car.addEventListener('focusout',()=>paused=false);
  document.addEventListener('visibilitychange',()=>{paused=document.hidden});
