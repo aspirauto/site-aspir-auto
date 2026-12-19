@@ -306,7 +306,7 @@ document.querySelectorAll('.footer-year').forEach(el=>el.textContent=new Date().
  const dotsRoot=document.querySelector('.review-dots');
  if(!car||!prev||!next||!dotsRoot)return;
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const emojify=s=>esc(s).replace(/:'\\(|:-?D|:-?\\)|;\\)|:-?\\(|:-?P|:P|<3/gi,m=>({":'(":"😢",":D":"😃",":-D":"😃",":)":"😊",":-)":"😊",";)":"😉",";-)":"😉",":(":"🙁",":-(":"🙁",":P":"😜",":-P":"😜","<3":"❤️"}[m]||m));
+ const emojify=s=>{let v=esc(s);for(const [a,b] of [[":-)", "😊"],[":)", "😊"],[":-D","😃"],[":D","😃"],[";-)","😉"],[";)","😉"],[":-(","🙁"],[":(","🙁"],[":-P","😜"],[":P","😜"],[":'(","😢"],["<3","❤️"]])v=v.split(a).join(b);return v};
  const original=[...car.querySelectorAll('.review-card')].map(el=>({
   author:el.querySelector('.review-author')?.textContent||'Client',
   rating:5,dateLabel:el.querySelector('.review-source')?.textContent||'Avis Google',
