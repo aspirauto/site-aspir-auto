@@ -287,6 +287,43 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 .service-vehicle:nth-child(4n+2) b,.service-vehicle:nth-child(4n) b{color:#ed4bad!important}
 .service-vehicle strong{color:#f5f3f1!important}
 .service-vehicle small{color:#c7cbd4!important}
+
+/* Priorité finale : les photos doivent remplir entièrement leur propre cadre */
+article.service-vehicle > .service-vehicle-image{
+  display:block!important;
+  width:100%!important;
+  height:210px!important;
+  min-height:210px!important;
+  padding:0!important;
+  overflow:hidden!important;
+  background:#080d16!important;
+}
+article.service-vehicle > .service-vehicle-image > img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:none!important;
+  max-height:none!important;
+  object-fit:cover!important;
+  object-position:center center!important;
+  padding:0!important;
+  margin:0!important;
+  background:transparent!important;
+}
+article.service-vehicle > .service-vehicle-info{
+  display:block!important;
+  width:100%!important;
+  min-height:92px!important;
+  box-sizing:border-box!important;
+  padding:11px 12px!important;
+  background:linear-gradient(145deg,#171c27,#0b1019)!important;
+}
+@media(max-width:700px){
+  article.service-vehicle > .service-vehicle-image{
+    height:clamp(125px,38vw,190px)!important;
+    min-height:clamp(125px,38vw,190px)!important;
+  }
+}
 </style></head><header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html" aria-current="page">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="page-main"><section id="prestations" class="prestations-page"><div class="wrap">
 <div class="presta-hero"><span class="eyebrow hero-eyebrow-pill">Prestations</span><h1>Le soin qu'il faut.<br><em>La formule qu'il vous faut.</em></h1><p>Du nettoyage d'entretien à la remise en beauté complète, choisissez la formule adaptée à votre véhicule.</p><div class="presta-hero-points"><span>✦ Nettoyage intérieur soigné</span><span>✦ 3 niveaux de prestation</span><span>✦ Prix selon votre véhicule</span></div></div>
 <div class="section-head presta-section-head"><span class="eyebrow">Nos trois formules</span><h2>À chaque besoin, son nettoyage</h2><p>Comparez les prestations et consultez le détail de chaque formule en cliquant sur sa carte.</p></div>
