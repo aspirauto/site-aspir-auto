@@ -370,6 +370,91 @@ html body .service-modal .service-vehicle > .service-vehicle-info{
     max-height:clamp(150px,42vw,210px)!important;
   }
 }
+
+/* Refonte propre des cartes véhicules : image entière, proportions cohérentes */
+html body .service-modal .service-vehicle-grid{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  align-items:stretch!important;
+  gap:12px!important;
+}
+html body .service-modal .service-vehicle{
+  display:grid!important;
+  grid-template-rows:auto 1fr!important;
+  align-content:start!important;
+  gap:8px!important;
+  min-width:0!important;
+  overflow:visible!important;
+  border:0!important;
+  background:transparent!important;
+}
+html body .service-modal .service-vehicle > .service-vehicle-image{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  aspect-ratio:16 / 9!important;
+  box-sizing:border-box!important;
+  overflow:hidden!important;
+  padding:0!important;
+  border:1px solid #16baff!important;
+  border-radius:12px!important;
+  background:#080d16!important;
+  box-shadow:0 0 16px rgba(22,186,255,.12)!important;
+}
+html body .service-modal .service-vehicle > .service-vehicle-image > img{
+  position:static!important;
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:0!important;
+  min-height:0!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  transform:none!important;
+  padding:0!important;
+  margin:0!important;
+  border:0!important;
+  background:#080d16!important;
+}
+html body .service-modal .service-vehicle > .service-vehicle-info{
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:flex-start!important;
+  width:100%!important;
+  min-height:92px!important;
+  box-sizing:border-box!important;
+  padding:10px 11px!important;
+  border:1px solid #16baff!important;
+  border-radius:10px!important;
+  background:linear-gradient(145deg,#171c27,#0b1019)!important;
+  color:#f5f3f1!important;
+}
+html body .service-modal .service-vehicle:nth-child(4n+2) > .service-vehicle-image,
+html body .service-modal .service-vehicle:nth-child(4n) > .service-vehicle-image{
+  border-color:#ed4bad!important;
+  box-shadow:0 0 16px rgba(237,75,173,.12)!important;
+}
+html body .service-modal .service-vehicle:nth-child(4n+2) > .service-vehicle-info,
+html body .service-modal .service-vehicle:nth-child(4n) > .service-vehicle-info{
+  border-color:#ed4bad!important;
+}
+html body .service-modal .service-vehicle b{font-size:.82rem!important;line-height:1.3!important}
+html body .service-modal .service-vehicle strong{margin-top:4px!important;font-size:.82rem!important;line-height:1.3!important}
+html body .service-modal .service-vehicle small{margin-top:5px!important;font-size:.68rem!important;line-height:1.35!important}
+@media(max-width:700px){
+  html body .service-modal .service-vehicle-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+  html body .service-modal .service-vehicle > .service-vehicle-info{min-height:88px!important}
+}
+@media(max-width:390px){
+  html body .service-modal .service-vehicle-grid{gap:7px!important}
+  html body .service-modal .service-vehicle small{font-size:.62rem!important}
+}
 </style></head><header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html" aria-current="page">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="page-main"><section id="prestations" class="prestations-page"><div class="wrap">
 <div class="presta-hero"><span class="eyebrow hero-eyebrow-pill">Prestations</span><h1>Le soin qu'il faut.<br><em>La formule qu'il vous faut.</em></h1><p>Du nettoyage d'entretien à la remise en beauté complète, choisissez la formule adaptée à votre véhicule.</p><div class="presta-hero-points"><span>✦ Nettoyage intérieur soigné</span><span>✦ 3 niveaux de prestation</span><span>✦ Prix selon votre véhicule</span></div></div>
 <div class="section-head presta-section-head"><span class="eyebrow">Nos trois formules</span><h2>À chaque besoin, son nettoyage</h2><p>Comparez les prestations et consultez le détail de chaque formule en cliquant sur sa carte.</p></div>
