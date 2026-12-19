@@ -1,0 +1,19 @@
+{
+  "name": "ASPIR’AUTO – Nettoyage automobile",
+  "short_name": "ASPIR’AUTO",
+  "description": "Nettoyage automobile à Escales – prestations, tarifs, avis et réservation.",
+  "lang": "fr-FR",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080a10",
+  "theme_color": "#080a10",
+  "icons": [
+    {
+      "src": "/assets/aspirauto-logo-transparent-final.png",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
