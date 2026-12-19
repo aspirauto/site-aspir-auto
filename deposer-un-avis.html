@@ -173,18 +173,21 @@ body{background-image:radial-gradient(ellipse 82% 58% at 72% -8%,rgba(22,186,255
  .topbar .nav{row-gap:7px!important}
  .topbar nav{
   display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;
-  grid-template-rows:1fr!important;gap:clamp(0px,.45vw,3px)!important;
+  grid-template-rows:1fr!important;gap:0!important;
   width:100%!important;min-width:0!important;
  }
  .topbar nav a{
-  display:flex!important;align-items:center!important;justify-content:center!important;
-  min-width:0!important;min-height:44px!important;padding:7px 0!important;
-  font-size:clamp(10.5px,3.35vw,14px)!important;
-  letter-spacing:-.55px!important;white-space:nowrap!important;
+  box-sizing:border-box!important;display:flex!important;
+  align-items:center!important;justify-content:center!important;
+  width:100%!important;min-width:0!important;min-height:44px!important;
+  margin:0!important;padding:7px 1px!important;
+  font-size:clamp(10px,3.15vw,13px)!important;
+  letter-spacing:-.6px!important;white-space:nowrap!important;
   line-height:1.1!important;
  }
+ .topbar nav a[aria-current="page"]{padding-left:0!important;padding-right:0!important}
 }
-@media(max-width:360px){.topbar nav a{font-size:10.5px!important;letter-spacing:-.65px!important}}
+@media(max-width:360px){.topbar nav a{font-size:10px!important;letter-spacing:-.65px!important}}
 </style></head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html" aria-label="ASPIR'AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html" aria-current="page">Avis</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
 <main><section class="hero"><span class="eyebrow">Votre expérience compte</span><h1>DÉPOSER UN <em>AVIS</em></h1><p class="intro">Vous avez confié votre véhicule à ASPIR’AUTO ? Partagez votre expérience en quelques instants. Votre avis sera vérifié avant d’être publié.</p></section><section class="group review-submit"><span class="kicker">Votre témoignage</span><h2>Racontez-nous votre expérience</h2><form id="customer-review-form"><label for="customer-name">Votre nom ou prénom *</label><input id="customer-name" name="author" maxlength="80" minlength="2" autocomplete="name" required placeholder="Ex. : Sophie M."><label for="customer-rating">Votre note *</label><select id="customer-rating" name="rating" required><option value="">Choisir une note</option><option value="5">★★★★★ — Excellent</option><option value="4">★★★★☆ — Très bien</option><option value="3">★★★☆☆ — Bien</option><option value="2">★★☆☆☆ — Décevant</option><option value="1">★☆☆☆☆ — Mauvaise expérience</option></select><label for="customer-text">Votre avis *</label><textarea id="customer-text" name="text" minlength="10" maxlength="2000" rows="7" required placeholder="Décrivez votre expérience avec ASPIR’AUTO…"></textarea><div class="trap" aria-hidden="true"><label for="website">Ne pas remplir</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div><label class="consent"><input type="checkbox" id="customer-consent" required><span>J’accepte que mon nom ou prénom et mon avis soient traités et, après vérification, publiés sur le site ASPIR’AUTO. *</span></label><p class="hint">Les avis sont soumis à modération. Aucun avis n’est publié automatiquement. Vous pouvez consulter notre <a href="confidentialite.html#avis">politique de confidentialité</a>.</p><button class="btn" type="submit" id="send-review">Envoyer mon avis</button><p id="review-feedback" role="status" aria-live="polite"></p></form></section><div class="contact"><div><strong>Merci pour votre confiance !</strong><p>Votre retour aide ASPIR’AUTO et les futurs clients.</p></div><a class="btn" href="avis.html">Retour aux avis</a></div></main>
