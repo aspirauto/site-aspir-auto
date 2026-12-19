@@ -328,7 +328,7 @@ document.querySelectorAll('.footer-year').forEach(el=>el.textContent=new Date().
  const start=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(tick,16)};
  car.addEventListener('click',e=>{const b=e.target.closest('.review-more');if(!b)return;const card=b.closest('.review-card');const expanded=card.classList.toggle('expanded');b.textContent=expanded?'Réduire':'Lire la suite';b.setAttribute('aria-expanded',String(expanded));});
 
- car.addEventListener('mouseenter',()=>paused=true);car.addEventListener('mouseleave',()=>paused=false);
+ car.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')paused=true});car.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')paused=false});
  car.addEventListener('focusin',()=>paused=true);car.addEventListener('focusout',()=>paused=false);
  document.addEventListener('visibilitychange',()=>{paused=document.hidden});
  
