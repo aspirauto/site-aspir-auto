@@ -157,7 +157,10 @@ body{background-image:radial-gradient(ellipse 82% 58% at 72% -8%,rgba(22,186,255
 @media(max-width:700px){.topbar nav{grid-template-columns:repeat(6,minmax(0,1fr))!important;grid-template-rows:1fr!important;gap:clamp(1px,.7vw,4px)!important;width:100%!important}.topbar nav a{min-width:0!important;min-height:43px!important;padding:7px 0!important;font-size:clamp(9px,2.75vw,12px)!important;letter-spacing:-.45px!important;white-space:nowrap!important;overflow:visible!important}.topbar .nav{row-gap:7px!important}}
 @media(max-width:380px){.topbar nav a{font-size:9px!important;letter-spacing:-.55px!important}}
 </style>
-</head><body>
+<style id="aspirauto-disable-nav-shine">
+/* Suppression du reflet blanc animé sur le bouton de réservation */
+.topbar .btn:after{content:none!important;display:none!important;animation:none!important}
+</style></head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html" aria-label="ASPIR'AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html">Avis</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
 <main><section class="hero"><span class="eyebrow">Aide & informations</span><h1>CENTRE <em>D’AIDE</em></h1><p class="intro">Des réponses simples à vos questions sur les prestations, les tarifs, les véhicules et les rendez-vous ASPIR’AUTO.</p><div class="search"><label for="faq-search">Une question ?</label><input id="faq-search" type="search" placeholder="Rechercher dans la FAQ…" autocomplete="off"><p class="hint">Recherche instantanée dans les questions et les réponses.</p></div><nav class="pills" aria-label="Accès aux catégories"><a href="#prestations">Prestations & nettoyage</a><a href="#tarifs">Tarifs & véhicules</a><a href="#rendez-vous">Rendez-vous</a><a href="#pratique">Informations pratiques</a></nav></section>
 <div class="grid" id="faq-list">
