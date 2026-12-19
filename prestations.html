@@ -455,6 +455,50 @@ html body .service-modal .service-vehicle small{margin-top:5px!important;font-si
   html body .service-modal .service-vehicle-grid{gap:7px!important}
   html body .service-modal .service-vehicle small{font-size:.62rem!important}
 }
+
+/* Mobile : la fiche prestation devient une vraie zone défilante */
+@media (max-width:680px){
+  html body .service-modal{
+    position:fixed!important;
+    inset:0!important;
+    display:block!important;
+    box-sizing:border-box!important;
+    width:100%!important;
+    height:100vh!important;
+    height:100dvh!important;
+    padding:12px 10px calc(18px + env(safe-area-inset-bottom))!important;
+    overflow-y:auto!important;
+    overflow-x:hidden!important;
+    -webkit-overflow-scrolling:touch!important;
+    overscroll-behavior:contain!important;
+    touch-action:pan-y!important;
+  }
+  html body .service-modal .service-dialog{
+    display:block!important;
+    position:relative!important;
+    width:100%!important;
+    max-width:100%!important;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    margin:0 auto!important;
+    box-sizing:border-box!important;
+    overflow:visible!important;
+    padding:20px 14px 24px!important;
+  }
+  html body .service-modal .service-dialog-head{gap:12px!important}
+  html body .service-modal .service-vehicle-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    align-items:start!important;
+  }
+  html body .service-modal .service-vehicle > .service-vehicle-image{
+    aspect-ratio:4 / 3!important;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+  }
+  html body .service-modal .service-warning{margin-bottom:8px!important}
+}
 </style></head><header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html" aria-current="page">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="page-main"><section id="prestations" class="prestations-page"><div class="wrap">
 <div class="presta-hero"><span class="eyebrow hero-eyebrow-pill">Prestations</span><h1>Le soin qu'il faut.<br><em>La formule qu'il vous faut.</em></h1><p>Du nettoyage d'entretien à la remise en beauté complète, choisissez la formule adaptée à votre véhicule.</p><div class="presta-hero-points"><span>✦ Nettoyage intérieur soigné</span><span>✦ 3 niveaux de prestation</span><span>✦ Prix selon votre véhicule</span></div></div>
 <div class="section-head presta-section-head"><span class="eyebrow">Nos trois formules</span><h2>À chaque besoin, son nettoyage</h2><p>Comparez les prestations et consultez le détail de chaque formule en cliquant sur sa carte.</p></div>
