@@ -244,7 +244,54 @@ body.review-modal-open{overflow:hidden}
 </style><style id="aspirauto-disable-nav-shine">
 /* Suppression du reflet blanc animé sur le bouton de réservation */
 .topbar .btn:after{content:none!important;display:none!important;animation:none!important}
-</style></head><body>
+</style><style id="aspirauto-avis-hero-unifie">
+/* Hero Avis : même langage visuel que le bloc « Votre formule. Votre tarif. » */
+main>section.hero:first-child{
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;text-align:center!important;
+  min-height:0!important;margin:0 0 28px!important;
+  padding:clamp(42px,6vw,72px) clamp(22px,5vw,68px)!important;
+  border:1px solid #49414f!important;border-radius:18px!important;
+  background:linear-gradient(110deg,#141923 0%,#111722 52%,#211624 100%)!important;
+  box-shadow:0 24px 70px #0005!important;
+}
+main>section.hero:first-child:before{
+  content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;
+  pointer-events:none!important;
+  background:radial-gradient(ellipse at 18% 100%,#16baff20,transparent 42%),radial-gradient(ellipse at 85% 0%,#ed4bad25,transparent 40%)!important;
+}
+main>section.hero:first-child>*{position:relative!important}
+main>section.hero:first-child>.eyebrow{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  padding:8px 16px!important;margin:0 auto!important;
+  border:1px solid rgba(237,75,173,.38)!important;border-radius:999px!important;
+  background:rgba(237,75,173,.055)!important;color:#f078c3!important;
+  font-size:.72rem!important;letter-spacing:.16em!important;
+}
+main>section.hero:first-child>.eyebrow:before{display:none!important}
+main>section.hero:first-child h1{
+  margin:20px 0 15px!important;font-size:clamp(2.6rem,6vw,5rem)!important;
+  line-height:.98!important;letter-spacing:-.045em!important;
+}
+main>section.hero:first-child h1 em{color:#ed4bad!important;text-shadow:0 0 30px #ed4bad55!important}
+main>section.hero:first-child>.intro{max-width:760px!important;margin:0 auto!important;font-size:clamp(.95rem,1.4vw,1.12rem)!important}
+main>section.hero:first-child .search{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  width:100%!important;max-width:760px!important;margin:25px auto 0!important;text-align:center!important;
+}
+main>section.hero:first-child .search>strong{font-size:clamp(1rem,1.5vw,1.12rem)!important}
+main>section.hero:first-child .search .hint{margin:8px 0 0!important}
+main>section.hero:first-child .search>.btn{margin-top:15px!important}
+main>section.hero:first-child .pills{justify-content:center!important;margin-top:22px!important}
+@media(max-width:600px){
+ main>section.hero:first-child{padding:34px 20px!important;margin-bottom:22px!important}
+ main>section.hero:first-child h1{font-size:clamp(2.15rem,10vw,3rem)!important}
+ main>section.hero:first-child .search{margin-top:20px!important}
+ main>section.hero:first-child .pills{gap:8px!important}
+}
+</style>
+</head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html" aria-label="ASPIR'AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html" aria-current="page">Avis</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
 <main><section class="hero"><span class="eyebrow">Votre expérience compte</span><h1>LES AVIS <em>CLIENTS</em></h1><p class="intro">Découvrez les retours des clients ASPIR’AUTO et partagez à votre tour votre expérience.</p><div class="search"><strong>Votre avis aide les autres automobilistes à choisir en toute confiance.</strong><p class="hint">Les avis déposés directement sur le site sont vérifiés avant publication. Consultez nos règles de publication et de modération.</p><a class="btn" href="#deposer-un-avis" data-open-review>Déposer un avis</a></div><nav class="pills" aria-label="Plateformes d’avis"><a href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Avis Google</a><a href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Avis CarnetWash</a><a href="#publication">Règles de publication</a></nav></section><div class="grid"><section class="group" id="publication"><span class="kicker">Transparence</span><h2>Comment sont publiés les avis ?</h2><p class="group-desc">Les avis sont contrôlés avant publication, classés par date lorsque celle-ci est disponible et affichés sans privilégier les commentaires positifs. Aucun avantage n’est accordé en échange d’un avis.</p><p>Un avis peut être refusé ou retiré s’il est manifestement faux, frauduleux, hors sujet, injurieux, publicitaire ou s’il divulgue des données personnelles injustifiées. Une appréciation négative n’est jamais, à elle seule, un motif de refus.</p><p>Pour connaître l’ensemble des modalités, consultez les <a href="mentions-legales.html#avis">règles de fonctionnement et de modération des avis</a> ainsi que la <a href="confidentialite.html#avis">politique de confidentialité</a>.</p></section><section class="group"><span class="kicker">Plateformes externes</span><h2>Retrouvez les avis existants</h2><p class="group-desc">Consultez les témoignages publiés sur les plateformes utilisées par les clients d’ASPIR’AUTO.</p><div class="actions"><a class="btn" href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Voir les avis sur Google</a><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Voir les avis CarnetWash</a></div></section></div><section class="contact"><div><strong>Vous avez fait appel à ASPIR’AUTO ?</strong><p>Votre retour d’expérience est précieux. Merci de prendre un instant pour le partager.</p></div><a class="btn" href="#deposer-un-avis" data-open-review>Déposer un avis</a></section><div class="review-modal" id="review-modal" hidden aria-hidden="true">
 <div class="review-modal-backdrop" data-close-review></div>
