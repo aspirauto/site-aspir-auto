@@ -233,6 +233,30 @@ nav[aria-label="Navigation principale"] a[aria-current="page"]{
 .site-footer .footer-social>a svg{display:block!important;width:21px!important;height:21px!important}
 .site-footer .footer-social .footer-carnetwash svg{width:29px!important;height:29px!important}
 </style>
+
+<style id="aspirauto-reviews-horizontal">
+#avis .review-carousel{max-width:100%;overflow:hidden;position:relative;margin:0 auto;scrollbar-width:none;mask-image:linear-gradient(90deg,transparent 0,#000 2%,#000 98%,transparent 100%)}
+#avis .review-carousel::-webkit-scrollbar{display:none}
+#avis .review-track{display:flex;align-items:stretch;gap:18px;width:max-content;padding:4px 2px}
+#avis .review-card,#avis .review-card.active{display:flex!important;flex:0 0 clamp(280px,31vw,400px);flex-direction:column;min-height:342px;padding:22px 18px;animation:none!important;border:1px solid #494b60;border-radius:20px;background:linear-gradient(145deg,#20232b,#151821);box-shadow:0 14px 35px #0003}
+#avis .review-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:15px;border-bottom:1px solid #3b3e4c;margin-bottom:12px}
+#avis .review-person{display:flex;align-items:center;gap:12px;min-width:0}
+#avis .review-avatar{display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;border:2px solid #239fff;border-radius:50%;background:#172b42;color:#f5f7fb;font-weight:800;font-size:1.05rem}
+#avis .review-author{display:block;font-size:.98rem;line-height:1.3}
+#avis .review-source{display:block;margin-top:3px;font-size:.73rem}
+#avis .review-card .review-stars{flex:0 0 auto;margin:0;font-size:1rem;letter-spacing:1px;white-space:nowrap}
+#avis .review-text{flex:1;margin:8px 0 18px;font-size:.91rem;line-height:1.7;color:#e1e4eb}
+#avis .owner-reply{margin-top:auto;padding:14px 15px;border:1px solid #3b526c;border-radius:14px;background:#101725;color:#c9d0dc;font-size:.82rem;line-height:1.6}
+#avis .owner-reply strong{color:#55aef5;font-size:.7rem;letter-spacing:.35px}
+#avis .review-controls{gap:20px;margin-top:22px}
+#avis .review-control{width:46px;height:46px;border-color:#58749c;background:#171d2a;font-size:1.55rem}
+#avis .review-control:hover{border-color:#16baff;color:#fff;box-shadow:0 0 16px #16baff30}
+#avis .review-dot[aria-current=true]{background:#16baff;box-shadow:0 0 10px #16baff}
+#avis .review-link{margin-top:20px}
+@media(max-width:900px){#avis .review-card{flex-basis:clamp(280px,44vw,380px)}}
+@media(max-width:560px){#avis .review-card{flex-basis:84vw;min-height:330px;padding:19px 16px}#avis .review-track{gap:14px}#avis .review-top{flex-direction:row;align-items:center}#avis .review-summary{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){#avis .review-track{scroll-behavior:auto}}
+</style>
 </head><header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="page-main"><section class="wrap hero" id="accueil"><div><span class="eyebrow">Nettoyage automobile · Escales</span><h1>Votre voiture mérite<br><em>un vrai coup d'éclat.</em></h1><p class="lead">ASPIR'AUTO prend soin de votre véhicule avec des formules de nettoyage adaptées à vos besoins. Retrouvez un intérieur propre, soigné et agréable.</p><div class="actions"><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a><a class="btn secondary" href="tarifs.html">Découvrir les tarifs</a></div></div><div class="hero-visual"><img class="hero-logo" src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo ASPIR'AUTO, nettoyage automobile"><div class="hero-tag">Un intérieur propre, <strong>ça change tout.</strong></div></div></section>
 <section class="home-highlights"><div class="wrap"><div class="home-highlight-grid">
 <article class="home-highlight"><span class="home-highlight-icon">✦</span><div><strong>Un nettoyage soigné</strong><p>Chaque détail compte pour retrouver un intérieur propre et agréable.</p></div></article>
@@ -275,9 +299,43 @@ Merci beaucoup au plaisir de vous revoir 😉 …</div></article>
   <div class="wrap footer-bottom"><span>© <span class="footer-year">2026</span> ASPIR'AUTO · Tous droits réservés.</span><span>3 avenue du Minervois, 11200 Escales</span></div>
 </footer><div class="mobile-cta"><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div><script>
 document.querySelectorAll('.footer-year').forEach(el=>el.textContent=new Date().getFullYear());
-(()=>{let cards=[...document.querySelectorAll('.review-card')],dots=[...document.querySelectorAll('.review-dot')],prev=document.getElementById('review-prev'),next=document.getElementById('review-next'),index=0,timer;const show=n=>{if(!cards.length)return;index=(n+cards.length)%cards.length;cards.forEach((c,i)=>{c.classList.toggle('active',i===index);c.setAttribute('aria-hidden',String(i!==index))});dots.forEach((d,i)=>d.setAttribute('aria-current',String(i===index)))};const start=()=>{clearInterval(timer);if(cards.length>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(index+1),6500)};const bind=()=>{prev.onclick=()=>{show(index-1);start()};next.onclick=()=>{show(index+1);start()};dots.forEach((d,i)=>d.onclick=()=>{show(i);start()});const car=document.querySelector('.review-carousel');car.onmouseenter=()=>clearInterval(timer);car.onmouseleave=start;car.onfocusin=()=>clearInterval(timer);car.onfocusout=start;start()};bind();const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const emojify=s=>esc(s).replace(/:'\\(|:-?D|:-?\\)|;\\)|:-?\\(|:-?P|:P|<3/gi,m=>({":'(":"😢",":D":"😃",":-D":"😃",":)":"😊",":-)":"😊",";)":"😉",";-)":"😉",":(":"🙁",":-(":"🙁",":P":"😜",":-P":"😜","<3":"❤️"}[m]||m));fetch('https://aspirauto-gallery-public.aspirauto11.workers.dev/api/reviews').then(r=>{if(!r.ok)throw Error();return r.json()}).then(({reviews})=>{if(!Array.isArray(reviews)||!reviews.length)return;const existing=cards.map(c=>({author:c.querySelector('.review-author')?.textContent||'Client',rating:5,dateLabel:c.querySelector('.review-source')?.textContent||'Avis Google',text:c.querySelector('.review-text')?.textContent||'',reply:c.querySelector('.owner-reply')?.textContent?.replace(/^Réponse de la propriétaire/,'').trim()||''}));const all=[...existing,...reviews];const car=document.querySelector('.review-carousel'),root=document.querySelector('.review-dots');car.innerHTML=all.map((r,i)=>{const n=Math.max(0,Math.min(5,Number(r.rating)||5));return '<article class="review-card'+(i===0?' active':'')+'" aria-hidden="'+(i!==0)+'"><div class="review-top"><span class="review-author">'+esc(r.author)+'</span><span class="review-source">'+esc(r.dateLabel||'Avis client')+'</span></div><div class="review-stars" aria-label="'+n+' étoiles">'+('★'.repeat(n))+('☆'.repeat(5-n))+'</div><p class="review-text">'+emojify(r.text).replace(/\n/g,'<br>')+'</p>'+(r.reply?'<div class="owner-reply"><strong>Réponse de la propriétaire</strong>'+emojify(r.reply).replace(/\n/g,'<br>')+'</div>':'')+'</article>'}).join('');root.innerHTML=all.map((r,i)=>'<button class="review-dot" type="button" aria-label="Afficher l’avis '+(i+1)+'" aria-current="'+(i===0)+'"></button>').join('');cards=[...car.querySelectorAll('.review-card')];dots=[...root.querySelectorAll('.review-dot')];index=0;bind();const avg=all.reduce((s,r)=>s+(Number(r.rating)||5),0)/all.length;document.querySelector('#review-summary').innerHTML='<span class="review-stars">★★★★★</span><strong>'+avg.toFixed(1).replace('.',',')+'/5</strong><span>· '+all.length+' avis</span>'}).catch(()=>{});})();
-</script><style>
+(()=> {
+ const car=document.querySelector('.review-carousel');
+ const prev=document.getElementById('review-prev');
+ const next=document.getElementById('review-next');
+ const dotsRoot=document.querySelector('.review-dots');
+ if(!car||!prev||!next||!dotsRoot)return;
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const emojify=s=>esc(s).replace(/:'\\(|:-?D|:-?\\)|;\\)|:-?\\(|:-?P|:P|<3/gi,m=>({":'(":"😢",":D":"😃",":-D":"😃",":)":"😊",":-)":"😊",";)":"😉",";-)":"😉",":(":"🙁",":-(":"🙁",":P":"😜",":-P":"😜","<3":"❤️"}[m]||m));
+ const original=[...car.querySelectorAll('.review-card')].map(el=>({
+  author:el.querySelector('.review-author')?.textContent||'Client',
+  rating:5,dateLabel:el.querySelector('.review-source')?.textContent||'Avis Google',
+  text:el.querySelector('.review-text')?.textContent||'',
+  reply:el.querySelector('.owner-reply')?.textContent?.replace(/^Réponse de la propriétaire/,'').trim()||''
+ }));
+ let reviews=original, timer=null, paused=false, index=0, step=1;
+ const summary=document.querySelector('.review-summary');
+ const render=()=>{
+  const make=r=>{const n=Math.max(0,Math.min(5,Number(r.rating)||5));return '<article class="review-card"><div class="review-top"><div class="review-person"><span class="review-avatar">'+esc((r.author||'C').trim().charAt(0).toUpperCase())+'</span><div><span class="review-author">'+esc(r.author||'Client')+'</span><span class="review-source">'+esc(r.dateLabel||'Avis client')+'</span></div></div><span class="review-stars" aria-label="'+n+' étoiles">'+('★'.repeat(n))+('☆'.repeat(5-n))+'</span></div><p class="review-text">“'+emojify(r.text).replace(/\\n/g,'<br>')+'”</p>'+(r.reply?'<div class="owner-reply"><strong>RÉPONSE ASPIR’AUTO</strong>'+emojify(r.reply).replace(/\\n/g,'<br>')+'</div>':'')+'</article>'};
+  car.innerHTML='<div class="review-track">'+reviews.map(make).join('')+reviews.map(make).join('')+'</div>';
+  dotsRoot.innerHTML=reviews.map((r,i)=>'<button class="review-dot" type="button" aria-label="Afficher les avis à partir du '+(i+1)+'" aria-current="'+(i===0)+'"></button>').join('');
+  index=0; car.scrollLeft=0; updateDots();
+  if(summary)summary.innerHTML='<span class="review-stars">★★★★★</span><strong>5/5</strong><span>· '+reviews.length+' avis</span>';
+ };
+ const track=()=>car.querySelector('.review-track');
+ const updateDots=()=>{const ds=[...dotsRoot.querySelectorAll('.review-dot')];ds.forEach((d,i)=>d.setAttribute('aria-current',String(i===index)))};
+ const cardStep=()=>{const first=car.querySelector('.review-card');return first?first.getBoundingClientRect().width+18:300};
+ const move=n=>{const width=cardStep();car.scrollTo({left:Math.max(0,Math.min(car.scrollWidth/2,car.scrollLeft+n*width)),behavior:'smooth'});index=(index+n+reviews.length)%reviews.length;updateDots()};
+ const tick=()=>{if(paused||!track())return;car.scrollLeft+=.65;if(car.scrollLeft>=track().scrollWidth/2)car.scrollLeft=0;const w=cardStep();index=Math.floor((car.scrollLeft+2)/w)%reviews.length;updateDots()};
+ const start=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(tick,16)};
+ prev.onclick=()=>move(-1);next.onclick=()=>move(1);
+ dotsRoot.addEventListener('click',e=>{const b=e.target.closest('.review-dot');if(!b)return;const i=[...dotsRoot.children].indexOf(b);car.scrollTo({left:i*cardStep(),behavior:'smooth'});index=i;updateDots()});
+ car.addEventListener('mouseenter',()=>paused=true);car.addEventListener('mouseleave',()=>paused=false);
+ car.addEventListener('focusin',()=>paused=true);car.addEventListener('focusout',()=>paused=false);
+ document.addEventListener('visibilitychange',()=>{paused=document.hidden});
+ render();start();
+ fetch('https://aspirauto-gallery-public.aspirauto11.workers.dev/api/reviews').then(r=>{if(!r.ok)throw Error('API avis indisponible');return r.json()}).then(data=>{if(Array.isArray(data.reviews)&&data.reviews.length){reviews=data.reviews;render();}}).catch(()=>{});
+})();</script><style>
 /* Logo d'accueil nettement plus imposant */
 @media(min-width:901px){
   .hero{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)!important}
