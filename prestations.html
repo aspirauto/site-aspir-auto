@@ -456,6 +456,9 @@ html body .service-modal .service-vehicle small{margin-top:5px!important;font-si
   html body .service-modal .service-vehicle small{font-size:.62rem!important}
 }
 
+/* Le masquage natif des fenêtres doit rester prioritaire, y compris sur mobile */
+.service-modal[hidden]{display:none!important}
+
 /* Mobile : la fiche prestation devient une vraie zone défilante */
 @media (max-width:680px){
   html body .service-modal{
