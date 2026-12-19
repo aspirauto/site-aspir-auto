@@ -318,6 +318,7 @@ document.querySelectorAll('.footer-year').forEach(el=>el.textContent=new Date().
  const render=()=>{
   const make=r=>{const n=Math.max(0,Math.min(5,Number(r.rating)||5));return '<article class="review-card"><div class="review-top"><div class="review-person"><span class="review-avatar">'+esc((r.author||'C').trim().charAt(0).toUpperCase())+'</span><div><span class="review-author">'+esc(r.author||'Client')+'</span><span class="review-source">'+esc(r.dateLabel||'Avis client')+'</span></div></div><span class="review-stars" aria-label="'+n+' étoiles">'+('★'.repeat(n))+('☆'.repeat(5-n))+'</span></div><p class="review-text"><span class="review-copy">“'+emojify(r.text).replace(/\\n/g,'<br>')+'”</span><button class="review-more" type="button" aria-expanded="false">Lire la suite</button></p>'+(r.reply?'<div class="owner-reply"><strong>RÉPONSE ASPIR’AUTO</strong>'+emojify(r.reply).replace(/\\n/g,'<br>')+'</div>':'')+'</article>'};
   car.innerHTML='<div class="review-track">'+reviews.map(make).join('')+reviews.map(make).join('')+'</div>';
+  car.querySelectorAll('.review-card').forEach(card=>{const copy=card.querySelector('.review-copy');const btn=card.querySelector('.review-more');if(copy&&btn&&copy.scrollHeight>copy.clientHeight+2){card.classList.add('long-review');}else if(btn){btn.remove();}});
   dotsRoot.innerHTML=reviews.map((r,i)=>'<button class="review-dot" type="button" aria-label="Afficher les avis à partir du '+(i+1)+'" aria-current="'+(i===0)+'"></button>').join('');
   index=0; car.scrollLeft=0; updateDots();
   if(summary)summary.innerHTML='<span class="review-stars">★★★★★</span><strong>5/5</strong><span>· '+reviews.length+' avis</span>';
@@ -334,7 +335,7 @@ document.querySelectorAll('.footer-year').forEach(el=>el.textContent=new Date().
  car.addEventListener('mouseenter',()=>paused=true);car.addEventListener('mouseleave',()=>paused=false);
  car.addEventListener('focusin',()=>paused=true);car.addEventListener('focusout',()=>paused=false);
  document.addEventListener('visibilitychange',()=>{paused=document.hidden});
- car.querySelectorAll('.review-card').forEach(card=>{const copy=card.querySelector('.review-copy');const btn=card.querySelector('.review-more');if(copy&&btn&&copy.scrollHeight>copy.clientHeight+2){card.classList.add('long-review');}else if(btn){btn.remove();}});
+ 
  render();start();
  fetch('https://aspirauto-gallery-public.aspirauto11.workers.dev/api/reviews').then(r=>{if(!r.ok)throw Error('API avis indisponible');return r.json()}).then(data=>{if(Array.isArray(data.reviews)&&data.reviews.length){reviews=data.reviews;render();}}).catch(()=>{});
 })();</script><style>
