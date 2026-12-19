@@ -196,6 +196,51 @@ body.review-modal-open{overflow:hidden}
 .review-modal-panel .review-modal-thanks{margin-top:0}
 .review-modal-panel .review-submit .btn{position:relative;z-index:1}
 @media(max-width:600px){.review-modal-panel{max-height:94vh}.review-modal-panel .hero{padding:26px 20px}.review-modal-panel .review-submit{padding:22px 17px}.review-modal-panel .review-modal-thanks{padding:20px}.review-modal-panel .review-modal-thanks .btn{width:100%}}
+</style><style id="aspirauto-review-modal-single-card">
+/* Une seule etiquette compacte, sans panneaux imbriques ni defilement interne sur ordinateur */
+.review-modal{padding:18px;overflow:hidden}
+.review-modal-panel{box-sizing:border-box;width:min(760px,calc(100vw - 36px));max-height:calc(100vh - 36px);max-height:calc(100dvh - 36px);overflow:visible;padding:clamp(20px,2.5vw,30px);border:1px solid rgba(105,173,225,.55);border-radius:18px;background:#080b13;box-shadow:0 24px 80px rgba(0,0,0,.62),0 0 28px rgba(35,174,255,.09)}
+.review-modal-panel>main{width:100%;margin:0;padding:0}
+.review-modal-panel .hero{margin:0 0 16px!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.review-modal-panel .hero .eyebrow{font-size:10px;letter-spacing:1.6px}
+.review-modal-panel .hero h1{margin:5px 48px 5px 0;font-size:clamp(28px,4vw,42px);line-height:1.04}
+.review-modal-panel .hero .intro{margin:0;font-size:13px;line-height:1.45}
+.review-modal-panel .review-submit{box-sizing:border-box;width:100%;max-width:none;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.review-modal-panel .review-submit .kicker{font-size:10px}
+.review-modal-panel .review-submit h2{margin:3px 0 10px;font-size:21px;line-height:1.15}
+.review-modal-panel #customer-review-form{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+.review-modal-panel #customer-review-form>label:not(.consent){align-self:end;margin:0;font-size:12px}
+.review-modal-panel #customer-name,.review-modal-panel #customer-rating{min-width:0;height:42px;padding:9px 12px;font-size:13px}
+.review-modal-panel #customer-text{grid-column:1/-1;min-height:88px;height:88px;padding:10px 12px;font-size:13px;resize:vertical}
+.review-modal-panel #customer-review-form>label[for="customer-text"]{grid-column:1/-1}
+.review-modal-panel .trap{display:none!important}
+.review-modal-panel .consent{grid-column:1/-1;display:flex;gap:9px;margin:2px 0 0;font-size:11px;line-height:1.4}
+.review-modal-panel .hint{grid-column:1/-1;margin:0;font-size:10px;line-height:1.4}
+.review-modal-panel #send-review{grid-column:1;justify-self:start;margin-top:2px;padding:11px 20px}
+.review-modal-panel #review-feedback{grid-column:2;align-self:center;margin:0;font-size:11px}
+.review-modal-panel .review-modal-thanks{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:14px 0 0!important;padding:12px 14px!important;border:1px solid rgba(115,130,160,.25)!important;border-radius:12px!important;background:rgba(255,255,255,.035)!important;box-shadow:none!important}
+.review-modal-panel .review-modal-thanks strong{font-size:13px}
+.review-modal-panel .review-modal-thanks p{margin:3px 0 0;font-size:10px}
+.review-modal-panel .review-modal-thanks .btn{padding:9px 13px;font-size:11px;white-space:nowrap}
+.review-modal-panel .review-modal-close{position:absolute;top:12px;right:12px;width:34px;height:34px;background:#121925;border:1px solid #536173;color:#fff}
+@media(max-width:620px){
+.review-modal{padding:9px;overflow-y:auto}
+.review-modal-panel{width:calc(100vw - 18px);max-height:none;padding:22px 17px}
+.review-modal-panel .hero h1{font-size:30px}
+.review-modal-panel #customer-review-form{grid-template-columns:1fr;gap:7px}
+.review-modal-panel #customer-text,.review-modal-panel #customer-review-form>label[for="customer-text"],.review-modal-panel .consent,.review-modal-panel .hint,.review-modal-panel #send-review,.review-modal-panel #review-feedback{grid-column:1}
+.review-modal-panel #customer-text{height:92px;min-height:92px}
+.review-modal-panel .review-modal-thanks{align-items:flex-start;flex-direction:column}
+.review-modal-panel .review-modal-thanks .btn{width:auto}
+}
+@media(max-height:760px) and (min-width:621px){
+.review-modal-panel{padding:18px 24px}
+.review-modal-panel .hero{margin-bottom:10px!important}
+.review-modal-panel .hero h1{font-size:32px}
+.review-modal-panel .review-submit h2{font-size:18px;margin-bottom:7px}
+.review-modal-panel #customer-text{height:65px;min-height:65px}
+.review-modal-panel .review-modal-thanks{margin-top:9px!important;padding:8px 12px!important}
+}
 </style></head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html" aria-label="ASPIR'AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html" aria-current="page">Avis</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
 <main><section class="hero"><span class="eyebrow">Votre expérience compte</span><h1>LES AVIS <em>CLIENTS</em></h1><p class="intro">Découvrez les retours des clients ASPIR’AUTO et partagez à votre tour votre expérience.</p><div class="search"><strong>Votre avis aide les autres automobilistes à choisir en toute confiance.</strong><p class="hint">Les avis déposés directement sur le site sont vérifiés avant publication. Consultez nos règles de publication et de modération.</p><a class="btn" href="#deposer-un-avis" data-open-review>Déposer un avis</a></div><nav class="pills" aria-label="Plateformes d’avis"><a href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Avis Google</a><a href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Avis CarnetWash</a><a href="#publication">Règles de publication</a></nav></section><div class="grid"><section class="group" id="publication"><span class="kicker">Transparence</span><h2>Comment sont publiés les avis ?</h2><p class="group-desc">Les avis sont contrôlés avant publication, classés par date lorsque celle-ci est disponible et affichés sans privilégier les commentaires positifs. Aucun avantage n’est accordé en échange d’un avis.</p><p>Un avis peut être refusé ou retiré s’il est manifestement faux, frauduleux, hors sujet, injurieux, publicitaire ou s’il divulgue des données personnelles injustifiées. Une appréciation négative n’est jamais, à elle seule, un motif de refus.</p><p>Pour connaître l’ensemble des modalités, consultez les <a href="mentions-legales.html#avis">règles de fonctionnement et de modération des avis</a> ainsi que la <a href="confidentialite.html#avis">politique de confidentialité</a>.</p></section><section class="group"><span class="kicker">Plateformes externes</span><h2>Retrouvez les avis existants</h2><p class="group-desc">Consultez les témoignages publiés sur les plateformes utilisées par les clients d’ASPIR’AUTO.</p><div class="actions"><a class="btn" href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Voir les avis sur Google</a><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Voir les avis CarnetWash</a></div></section></div><section class="contact"><div><strong>Vous avez fait appel à ASPIR’AUTO ?</strong><p>Votre retour d’expérience est précieux. Merci de prendre un instant pour le partager.</p></div><a class="btn" href="#deposer-un-avis" data-open-review>Déposer un avis</a></section><div class="review-modal" id="review-modal" hidden aria-hidden="true">
