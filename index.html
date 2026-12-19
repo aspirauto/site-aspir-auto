@@ -406,4 +406,48 @@ document.querySelectorAll('.footer-year').forEach(el=>el.textContent=new Date().
 #avis .review-link{text-align:center!important;margin:22px 0 0!important}
 @media(max-width:900px){#avis>.wrap{width:94%!important}#avis .review-carousel .review-card,#avis .review-carousel .review-card.active{flex-basis:min(400px,calc(50vw - 28px))!important;width:min(400px,calc(50vw - 28px))!important;min-width:min(400px,calc(50vw - 28px))!important}}
 @media(max-width:600px){#avis{padding:48px 0!important}#avis .section-head{margin-bottom:30px!important}#avis .section-head h2{font-size:32px!important}#avis .section-head p{font-size:14px!important}#avis .review-track{gap:14px!important}#avis .review-carousel .review-card,#avis .review-carousel .review-card.active{flex-basis:84vw!important;width:84vw!important;min-width:84vw!important;min-height:340px!important}#avis .review-controls{gap:16px!important}}
+</style>
+<style id="aspirauto-reviews-uniform-height">
+/* Cartes compactes et strictement identiques en hauteur */
+#avis .review-carousel .review-card,
+#avis .review-carousel .review-card.active{
+  height:390px!important;
+  min-height:390px!important;
+  max-height:390px!important;
+  box-sizing:border-box!important;
+  overflow:hidden!important;
+}
+#avis .review-top{flex:0 0 68px!important;min-height:68px!important;box-sizing:border-box!important}
+#avis .review-text{
+  flex:1 1 auto!important;
+  min-height:0!important;
+  overflow-y:auto!important;
+  overscroll-behavior:contain!important;
+  scrollbar-width:thin!important;
+  scrollbar-color:#526987 transparent!important;
+  padding-right:5px!important;
+  margin-bottom:12px!important;
+}
+#avis .review-text::-webkit-scrollbar{width:4px}
+#avis .review-text::-webkit-scrollbar-thumb{background:#526987;border-radius:8px}
+#avis .owner-reply{
+  flex:0 0 78px!important;
+  height:78px!important;
+  min-height:78px!important;
+  max-height:78px!important;
+  box-sizing:border-box!important;
+  overflow-y:auto!important;
+  overscroll-behavior:contain!important;
+  scrollbar-width:thin!important;
+  scrollbar-color:#526987 transparent!important;
+  margin-top:auto!important;
+  padding:10px 13px!important;
+}
+#avis .owner-reply::-webkit-scrollbar{width:4px}
+#avis .owner-reply::-webkit-scrollbar-thumb{background:#526987;border-radius:8px}
+@media(max-width:600px){
+ #avis .review-carousel .review-card,#avis .review-carousel .review-card.active{
+  height:390px!important;min-height:390px!important;max-height:390px!important
+ }
+}
 </style></body></html>
