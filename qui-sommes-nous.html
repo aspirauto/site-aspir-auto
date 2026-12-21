@@ -92,6 +92,28 @@ nav[aria-label="Navigation principale"] a[aria-current="page"]{
 .site-footer .footer-social>a svg{display:block!important;width:21px!important;height:21px!important}
 .site-footer .footer-social .footer-carnetwash svg{width:29px!important;height:29px!important}
 </style>
+
+<style id="aspirauto-about-header-match-home">
+/* En-tête Qui sommes-nous : mêmes dimensions et interactions que l'accueil */
+.topbar nav{gap:clamp(12px,1.7vw,26px)!important;font-size:15px!important;font-weight:800!important;letter-spacing:.35px!important}
+.topbar nav a{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:14px 17px!important;border-radius:9px!important;white-space:nowrap!important}
+/* Navigation ASPIR'AUTO — accents dégradés */
+.topbar nav a{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;padding:11px 13px;border-radius:10px;text-decoration:none;transition:color .22s ease,background .22s ease,box-shadow .22s ease,transform .22s ease}
+.topbar nav a:before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(115deg,#28c5ff,#8b78ff,#f16dbd);opacity:0;z-index:-1;transition:opacity .22s ease}
+.topbar nav a:hover,.topbar nav a:focus-visible{color:#fff!important;background:linear-gradient(115deg,rgba(40,197,255,.13),rgba(139,120,255,.14),rgba(241,109,189,.13));box-shadow:0 5px 22px rgba(111,111,255,.13);transform:translateY(-1px);outline:none}
+.topbar nav a:hover:before,.topbar nav a:focus-visible:before{opacity:1}
+.topbar nav a[aria-current="page"]{color:#fff!important;background:linear-gradient(115deg,rgba(40,197,255,.16),rgba(139,120,255,.17),rgba(241,109,189,.16));box-shadow:inset 0 0 0 1px rgba(153,151,255,.26),0 0 20px rgba(105,125,255,.10)}
+.topbar nav a[aria-current="page"]:after{content:"";position:absolute;left:20%;right:20%;bottom:4px;height:2px;border-radius:3px;background:linear-gradient(90deg,#28c5ff,#9a79ff,#f16dbd);box-shadow:0 0 10px rgba(142,126,255,.7)}
+.topbar .btn{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(105deg,#24c5ff,#7778ff,#ed68b8,#24c5ff)!important;background-size:260% 100%!important;color:#07111d!important;box-shadow:0 8px 26px rgba(73,132,255,.22),0 0 20px rgba(226,94,187,.12)!important;animation:aspir-nav-gradient 7s ease infinite;border:1px solid rgba(255,255,255,.2)}
+.topbar .btn:after{content:"";position:absolute;top:-80%;bottom:-80%;left:-35%;width:24%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.48),transparent);animation:aspir-nav-shine 5.5s ease-in-out infinite;pointer-events:none}
+.topbar .btn:hover{transform:translateY(-2px);box-shadow:0 11px 32px rgba(73,132,255,.32),0 0 25px rgba(226,94,187,.2)!important}
+@keyframes aspir-nav-gradient{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes aspir-nav-shine{0%,55%{left:-35%;opacity:0}65%{opacity:.9}88%,100%{left:130%;opacity:0}}
+
+@media(max-width:900px){.topbar nav{font-size:14px!important;gap:10px!important}.topbar nav a{padding:12px 14px!important}}
+@media(max-width:560px){.topbar nav{font-size:13px!important;gap:6px!important}.topbar nav a{padding:10px 11px!important}}
+</style>
+
 </head>
 <body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html">Avis</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
