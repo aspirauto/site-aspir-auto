@@ -19,9 +19,29 @@
 .closing{padding:clamp(30px,4vw,48px);margin-bottom:40px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.closing p{color:#c6c3cc;margin-bottom:0}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;background:linear-gradient(110deg,#16baff,#2874ff);color:#06101a;font-weight:850;box-shadow:0 0 25px #16baff24}.btn.secondary{background:#171b25;border:1px solid #55515e;color:#f4f1f5;box-shadow:none}
 @media(max-width:850px){.story,.profile,.origin,.values{grid-template-columns:1fr}.story-copy{border-left:0;border-top:2px solid var(--pink);padding:20px 0 0}.cards{grid-template-columns:1fr}.card{min-height:0}.profile{gap:20px}.origin{gap:20px}.closing{grid-template-columns:1fr}.actions .btn{flex:1}}
 @media(max-width:560px){.intro{padding:48px 0 22px}h1{font-size:clamp(43px,12vw,62px)}.section{padding-bottom:42px}.profile{padding-bottom:48px}.values{margin-bottom:45px}.closing{margin-bottom:25px}.actions{flex-direction:column}.actions .btn{width:100%}}
+
+/* En-tête et pied de page communs au site ASPIR'AUTO */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(7,10,16,.96);border-bottom:1px solid rgba(115,119,145,.28);box-shadow:0 12px 30px #03050c55;backdrop-filter:blur(20px)}
+.nav{height:84px;width:min(1440px,94%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,30px)}
+.brand{display:flex;align-items:center;flex:0 0 auto}.brand img{display:block;width:128px;height:76px;object-fit:contain}.brand span{display:none}
+nav{display:flex;flex:1;align-items:center;justify-content:center;gap:clamp(6px,1vw,16px);font-size:12px;font-weight:800;letter-spacing:.3px;white-space:nowrap}
+nav a{display:inline-flex;padding:11px 10px;border-radius:8px;color:#c9cbd4}nav a:hover,nav a:focus-visible,nav a[aria-current=page]{background:#1b2635;color:#fff}
+.topbar .btn{flex:0 0 auto;border-radius:8px;background:linear-gradient(135deg,#f36abd,#d83b9d);color:#160d17;box-shadow:0 8px 26px #e54ba51c}
+.site-footer{position:relative;background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:46px 0 22px;overflow:hidden}
+.footer-topline{display:flex;align-items:center;justify-content:center;gap:16px;padding:0 15px 32px;color:#f2eaf0;font-size:11px;font-weight:850;letter-spacing:1.8px;text-align:center}
+.footer-topline span{color:#ed78bf}
+.footer-grid{width:min(1240px,92%);margin:auto;display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:32px}
+.footer-brand-heading{display:flex;align-items:center;gap:14px}.footer-logo img{display:block;width:125px;height:100px;object-fit:contain}
+.footer-brand-name{font-weight:900;color:#f5f3f1;letter-spacing:.5px}.footer-brand p{max-width:350px;color:#b7b3bd;font-size:13px;line-height:1.8;margin:14px 0}
+.footer-social{display:flex;gap:10px}.footer-social-icon{width:38px;height:38px;border:1px solid #49434e;border-radius:9px;display:grid;place-items:center;color:#f5f3f1}.footer-social-icon svg{width:21px;height:21px;display:block}
+.footer-column{display:flex;flex-direction:column;gap:11px}.footer-column h3{display:flex;align-items:center;gap:9px;color:#f1eaf1;font-size:13px;margin:6px 0 8px}.footer-column h3 svg{width:18px;height:18px;fill:none;stroke:#ed78bf;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.footer-column>a{color:#b7b3bd;font-size:13px}.footer-column>a:hover{color:#ed78bf}
+.footer-bottom{width:min(1240px,92%);margin:30px auto 0;padding-top:18px;border-top:1px solid #37313d;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11px;color:#8f8a96}
+@media(max-width:900px){.nav{height:auto;min-height:78px;flex-wrap:wrap;padding:9px 0}.brand img{width:100px;height:65px}nav{order:3;flex-basis:100%;justify-content:flex-start;overflow-x:auto;gap:5px;padding:3px 0 8px}.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.nav{width:92%}.brand img{width:88px;height:58px}.nav>.btn{font-size:10px;padding:10px 12px}nav{font-size:11px}.footer-grid{grid-template-columns:1fr;gap:25px}.footer-topline{font-size:9px;letter-spacing:1px}.footer-logo img{width:105px;height:82px}.footer-bottom{font-size:10px}}
 </style>
 </head>
-<header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html">Avis</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
+<body>
+<header class="topbar"><div class="wrap nav"><a class="brand" href="index.html"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="qui-sommes-nous.html" aria-current="page">Qui sommes-nous ?</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html">Avis</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
 <main class="page-main">
 <section class="intro"><div class="wrap">
 <span class="eyebrow">L’univers ASPIR’AUTO</span>
