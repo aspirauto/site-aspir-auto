@@ -200,6 +200,46 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 @keyframes aspir-nav-shine{0%,55%{left:-35%;opacity:0}65%{opacity:.9}88%,100%{left:130%;opacity:0}}
 @media(prefers-reduced-motion:reduce){.topbar nav a,.topbar .btn{transition:none;animation:none!important}.topbar .btn:after{display:none}}
 
+
+/* Mise en page dédiée Avis : contenu uniquement, en-tête et pied de page intacts */
+main .avis-page-layout{width:min(1160px,92%);margin:24px auto 0}
+main .avis-page-layout .avis-hero-card{width:min(840px,100%);min-height:0;margin:0 auto 18px;padding:46px clamp(22px,4vw,58px);display:block;text-align:center;border:1px solid #49414f;border-radius:14px;background:linear-gradient(110deg,#141923 0%,#111722 52%,#211624 100%);box-shadow:0 24px 70px #0005;position:relative;overflow:hidden}
+main .avis-page-layout .avis-hero-card:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 18% 100%,#16baff20,transparent 42%),radial-gradient(ellipse at 85% 0%,#ed4bad25,transparent 40%)}
+main .avis-page-layout .avis-hero-inner{position:relative;max-width:900px;margin:0 auto}
+main .avis-page-layout .avis-hero-card h1{font-size:clamp(2.4rem,4vw,3.5rem);line-height:1.04;letter-spacing:-.04em;margin:16px 0 10px}
+main .avis-page-layout .avis-hero-card .lead{max-width:720px;margin:0 auto;font-size:1rem;line-height:1.7}
+main .avis-page-layout .avis-hero-card .actions{margin-top:22px;gap:10px}
+main .avis-page-layout .avis-hero-card .actions:last-child{margin-top:14px}
+main .avis-page-layout .avis-hero-card .btn{font-size:.88rem;padding:11px 18px}
+main .avis-page-layout .avis-details-section{padding:0 0 18px}
+main .avis-page-layout .avis-details-section .section-head{max-width:850px;margin:0 auto 24px}
+main .avis-page-layout .avis-details-section .section-head h2{font-size:clamp(2rem,3.5vw,3rem);line-height:1.08;margin:12px 0}
+main .avis-page-layout .avis-info-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+main .avis-page-layout .avis-info-grid>.card{min-height:0;padding:24px 26px}
+main .avis-page-layout .avis-info-grid>.card h3{font-size:1.25rem;line-height:1.25;margin:8px 0}
+main .avis-page-layout .avis-info-grid>.card p{font-size:.9rem;line-height:1.65;margin:10px 0;color:#c3c4cc}
+main .avis-page-layout .avis-info-grid>.card .actions{margin-top:16px;gap:10px}
+main .avis-page-layout .avis-info-grid>.card .btn{font-size:.84rem;padding:11px 16px}
+main .avis-page-layout .avis-cta-section{padding:0 0 30px}
+main .avis-page-layout .avis-cta-card{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 22px;border:1px solid transparent;border-radius:12px;background:linear-gradient(#17191d,#17191d) padding-box,linear-gradient(100deg,#16baff,#ed4bad) border-box;box-shadow:0 16px 38px #0003}
+main .avis-page-layout .avis-cta-card strong{display:block;color:#f5f3f1;font-size:1.05rem}
+main .avis-page-layout .avis-cta-card p{margin:4px 0 0;color:#b9bbc4;font-size:.86rem}
+main .avis-page-layout .avis-cta-card .btn{flex:0 0 auto;font-size:.86rem;padding:11px 18px}
+@media(max-width:760px){
+ main .avis-page-layout{width:92%;margin:18px auto 0}
+ main .avis-page-layout .avis-hero-card{padding:32px 18px;margin-bottom:16px;border-radius:12px}
+ main .avis-page-layout .avis-hero-card h1{font-size:clamp(2rem,8vw,2.7rem)}
+ main .avis-page-layout .avis-hero-card .lead{font-size:.96rem}
+ main .avis-page-layout .avis-hero-card .actions{gap:8px}
+ main .avis-page-layout .avis-hero-card .actions .btn{width:auto;max-width:100%;font-size:.78rem;padding:10px 13px}
+ main .avis-page-layout .avis-info-grid{grid-template-columns:1fr;gap:14px}
+ main .avis-page-layout .avis-info-grid>.card{padding:22px}
+ main .avis-page-layout .avis-details-section .section-head{margin-bottom:20px}
+ main .avis-page-layout .avis-details-section .section-head h2{font-size:clamp(1.8rem,7vw,2.4rem)}
+ main .avis-page-layout .avis-cta-card{align-items:flex-start;flex-direction:column;padding:20px}
+ main .avis-page-layout .avis-cta-card .btn{width:100%}
+}
+
 </style><style>nav a[aria-current="page"]{color:#fff;background:#1b2635;border-radius:8px}.page-main{min-height:55vh}@media(max-width:900px){.page-main{padding-bottom:30px}}</style><style>
 .site-footer{position:relative;margin-top:70px;padding:26px 0 0;background:#080b10;border-top:1px solid #25313d;color:#e8edf4;overflow:hidden}
 .site-footer:before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,#16baff,#5968a5 50%,#ed4bad)}
@@ -884,9 +924,8 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 </head>
 <body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html" aria-current="page">Avis</a><a href="galerie.html">Galerie</a><a href="cartes-cadeaux-fidelite.html">Cartes cadeaux &amp; Fidélité</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
-<main>
-<section class="hero" style="min-height:0;grid-template-columns:1fr;padding-top:68px;padding-bottom:68px;text-align:center">
-<div style="max-width:900px;margin:0 auto">
+<main><div class="avis-page-layout"><section class="avis-hero-card">
+<div class="avis-hero-inner">
 <span class="eyebrow">Votre expérience compte</span>
 <h1>LES AVIS <em>CLIENTS</em></h1>
 <p class="lead" style="margin:0 auto">Découvrez les retours des clients ASPIR’AUTO et partagez à votre tour votre expérience.</p>
@@ -895,12 +934,13 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 <div class="actions" style="justify-content:center"><a class="btn" href="#deposer-un-avis" data-open-review>Déposer un avis</a></div>
 <div class="actions" style="justify-content:center;margin-top:18px"><a class="btn secondary" href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Avis Google</a><a class="btn secondary" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Avis CarnetWash</a><a class="btn secondary" href="#publication">Règles de publication</a></div>
 </div></section>
-<section style="padding-top:24px"><div class="section-head"><span class="eyebrow">Transparence</span><h2>Des avis vérifiés et publiés avec transparence</h2><p>Les retours clients sont modérés selon des règles identiques, sans favoriser les commentaires positifs.</p></div>
-<div class="cards" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+<section class="avis-details-section"><div class="section-head"><span class="eyebrow">Transparence</span><h2>Des avis vérifiés et publiés avec transparence</h2><p>Les retours clients sont modérés selon des règles identiques, sans favoriser les commentaires positifs.</p></div>
+<div class="cards avis-info-grid">
 <article class="card" id="publication"><span class="duration">Transparence</span><h3>Comment sont publiés les avis ?</h3><p style="color:#c3c4cc">Les avis sont contrôlés avant publication, classés par date lorsque celle-ci est disponible et affichés sans privilégier les commentaires positifs. Aucun avantage n’est accordé en échange d’un avis.</p><p style="color:#c3c4cc">Un avis peut être refusé ou retiré s’il est manifestement faux, frauduleux, hors sujet, injurieux, publicitaire ou s’il divulgue des données personnelles injustifiées. Une appréciation négative n’est jamais, à elle seule, un motif de refus.</p><p style="color:#c3c4cc">Pour connaître l’ensemble des modalités, consultez les <a href="mentions-legales.html#avis" style="color:#75d8ff;text-decoration:underline">règles de fonctionnement et de modération des avis</a> ainsi que la <a href="confidentialite.html#avis" style="color:#75d8ff;text-decoration:underline">politique de confidentialité</a>.</p></article>
 <article class="card"><span class="duration">Plateformes externes</span><h3>Retrouvez les avis existants</h3><p style="color:#c3c4cc">Consultez les témoignages publiés sur les plateformes utilisées par les clients d’ASPIR’AUTO.</p><div class="actions"><a class="btn" href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Voir les avis sur Google</a><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Voir les avis CarnetWash</a></div></article>
 </div></section>
-<section style="padding-top:0"><div class="contact"><div><strong>Vous avez fait appel à ASPIR’AUTO ?</strong><p>Votre retour d’expérience est précieux. Merci de prendre un instant pour le partager.</p></div><a class="btn" href="#deposer-un-avis" data-open-review>Déposer un avis</a></div></section>
+<section class="avis-cta-section"><div class="avis-cta-card"><div><strong>Vous avez fait appel à ASPIR’AUTO ?</strong><p>Votre retour d’expérience est précieux. Merci de prendre un instant pour le partager.</p></div><a class="btn" href="#deposer-un-avis" data-open-review>Déposer un avis</a></div></section>
+</div>
 <div class="review-modal" id="review-modal" hidden aria-hidden="true">
 <div class="review-modal-backdrop" data-close-review></div>
 <div class="review-modal-panel" role="dialog" aria-modal="true" aria-label="Déposer un avis">
