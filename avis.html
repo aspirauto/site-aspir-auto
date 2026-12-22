@@ -390,10 +390,17 @@ main>section.hero:first-child .pills{justify-content:center!important;margin-top
 </style>
 
 <style id="aspirauto-avis-header-brand-fix">
-/* Harmonisation ciblée de l'identité dans l'en-tête de la page Avis. */
-.topbar .brand{ text-decoration:none!important; }
-.topbar .brand span{ display:none!important; }
-.topbar .brand b{ color:#ff36b7!important; }
+/* PC : le logo seul, sans le libellé redondant sous le logo. */
+@media (min-width:901px){
+  .topbar .brand{ text-decoration:none!important; }
+  .topbar .brand span{ display:none!important; }
+}
+/* Mobile : réafficher le nom comme sur les autres pages. */
+@media (max-width:900px){
+  .topbar .brand{ text-decoration:none!important; }
+  .topbar .brand span{ display:inline!important; color:#f5f7fb!important; }
+  .topbar .brand span b{ color:#ff36b7!important; }
+}
 </style>
 </head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html" aria-label="ASPIR'AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html" aria-current="page">Avis</a><a href="galerie.html">Galerie</a><a href="cartes-cadeaux-fidelite.html">Cartes cadeaux &amp; Fidélité</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
