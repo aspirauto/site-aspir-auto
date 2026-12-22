@@ -115,6 +115,16 @@ nav[aria-label="Navigation principale"] a[aria-current="page"]{
 </style>
 
 <style id="aspirauto-profile-label-size">.profile-card small{font-size:15px!important;letter-spacing:1.6px!important}</style>
+
+<style id="aspirauto-mobile-nav-refinement">
+/* Navigation mobile : libellés lisibles sur une seule ligne et onglet actif ajusté au texte. */
+@media (max-width:700px){
+  .topbar nav{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;grid-template-columns:none!important;grid-template-rows:none!important;align-items:center!important;justify-content:space-between!important;gap:2px!important;width:100%!important;min-width:0!important;padding:0 0 4px!important;margin:0!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none!important;-webkit-overflow-scrolling:touch!important}
+  .topbar nav::-webkit-scrollbar{display:none!important}
+  .topbar nav a{box-sizing:border-box!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;width:auto!important;min-width:max-content!important;min-height:44px!important;margin:0!important;padding:8px clamp(4px,1.1vw,7px)!important;font-size:clamp(12px,3.2vw,14px)!important;font-weight:700!important;letter-spacing:-.25px!important;line-height:1!important;white-space:nowrap!important;border-radius:10px!important}
+  .topbar nav a[aria-current="page"]{width:auto!important;min-width:max-content!important;padding:8px clamp(4px,1.1vw,7px)!important}
+}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html">Avis</a><a href="galerie.html">Galerie</a><a href="cartes-cadeaux-fidelite.html">Fidélité</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
