@@ -367,4 +367,18 @@ const l=d.querySelector('.aspir-mobile-drawer-links');[...s.querySelectorAll('a'
 const cb=d.querySelector('.aspir-mobile-drawer-close'),close=()=>{d.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Ouvrir le menu');document.body.classList.remove('aspir-menu-open')},open=()=>{d.classList.add('is-open');t.setAttribute('aria-expanded','true');t.setAttribute('aria-label','Fermer le menu');document.body.classList.add('aspir-menu-open');cb.focus()};
 t.addEventListener('click',()=>d.classList.contains('is-open')?close():open());cb.addEventListener('click',close);d.querySelector('.aspir-mobile-drawer-backdrop').addEventListener('click',close);l.addEventListener('click',e=>{if(e.target.closest('a'))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.classList.contains('is-open')){close();t.focus()}});
 };if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
-</script></body></html>
+</script>
+<style id="faq-brand-header-final-fix">
+/* FAQ : masquer le nom sous le logo sur ordinateur ; conserver le nom coloré dans l'en-tête mobile. */
+@media (min-width:701px){
+  .topbar .brand > span{display:none!important}
+}
+@media (max-width:700px){
+  .topbar .brand > span{
+    display:inline!important;
+    color:#f5f3f1!important;
+  }
+  .topbar .brand > span b{color:#ed4bad!important}
+}
+</style>
+</body></html>
