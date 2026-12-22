@@ -389,19 +389,111 @@ main>section.hero:first-child .pills{justify-content:center!important;margin-top
 }
 </style>
 
-<style id="aspirauto-avis-header-brand-fix">
-/* PC : le logo seul, sans le libellé redondant sous le logo. */
-@media (min-width:901px){
-  .topbar .brand{ text-decoration:none!important; }
-  .topbar .brand span{ display:none!important; }
+
+
+<style id="aspirauto-avis-header-full-alignment">
+/* En-tête Avis : alignement sur les règles communes des autres pages ASPIR'AUTO. */
+.topbar .nav{
+  height:84px!important;
+  width:min(1440px,94%)!important;
+  margin:0 auto!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:clamp(12px,2vw,30px)!important;
 }
-/* Mobile : réafficher le nom comme sur les autres pages. */
-@media (max-width:900px){
-  .topbar .brand{ text-decoration:none!important; }
-  .topbar .brand span{ display:inline!important; color:#f5f7fb!important; }
-  .topbar .brand span b{ color:#ff36b7!important; }
+.topbar .brand{
+  display:flex!important;
+  align-items:center!important;
+  gap:12px!important;
+  flex:0 0 auto!important;
+  color:#f5f7fb!important;
+  font-weight:900!important;
+  letter-spacing:.08em!important;
+  text-decoration:none!important;
+}
+.topbar .brand img{
+  width:128px!important;height:76px!important;
+  object-fit:contain!important;object-position:center!important;
+  display:block!important;
+}
+.topbar .brand span{
+  display:none!important;
+  color:#f5f7fb!important;
+  font-weight:900!important;
+  letter-spacing:.08em!important;
+}
+.topbar .brand span b{color:#ff36b7!important;font-weight:900!important}
+.topbar nav[aria-label="Navigation principale"]{
+  flex:1 1 auto!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:clamp(8px,1.35vw,22px)!important;
+  font-size:18px!important;
+  font-weight:800!important;
+  letter-spacing:.3px!important;
+}
+.topbar nav[aria-label="Navigation principale"] a{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  padding:12px 13px!important;border-radius:10px!important;
+  color:#c9cbd4!important;text-decoration:none!important;
+  font-size:18px!important;font-weight:800!important;
+}
+.topbar nav[aria-label="Navigation principale"] a:hover,
+.topbar nav[aria-label="Navigation principale"] a:focus-visible{
+  color:#fff!important;
+  background:linear-gradient(115deg,rgba(40,197,255,.13),rgba(139,120,255,.14),rgba(241,109,189,.13))!important;
+  box-shadow:0 5px 22px rgba(111,111,255,.13)!important;
+  transform:translateY(-1px);
+}
+.topbar nav[aria-label="Navigation principale"] a[aria-current="page"]{
+  color:#fff!important;font-weight:900!important;
+  border:1px solid transparent!important;border-radius:12px!important;
+  background:linear-gradient(#111521,#111521) padding-box,linear-gradient(135deg,#16baff 0%,#6574b8 52%,#ed4bad 100%) border-box!important;
+  box-shadow:0 7px 20px rgba(0,0,0,.28),0 0 16px rgba(22,186,255,.12),inset 0 -3px 0 rgba(237,75,173,.22)!important;
+}
+.topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{
+  flex:0 1 150px!important;width:150px!important;max-width:150px!important;
+  padding:9px 6px!important;line-height:1.15!important;text-align:center!important;
+  white-space:normal!important;text-wrap:balance;
+}
+.topbar .btn{
+  flex:0 0 auto!important;
+}
+@media(min-width:1200px){
+  .topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{
+    flex-basis:150px!important;width:150px!important;max-width:150px!important;
+  }
+}
+@media(max-width:900px){
+  .topbar .nav{
+    height:auto!important;min-height:82px!important;
+    width:min(1160px,92%)!important;margin:0 auto!important;
+    display:flex!important;flex-wrap:nowrap!important;
+    align-items:center!important;justify-content:space-between!important;
+    gap:10px!important;padding:9px 0!important;
+  }
+  .topbar .brand{
+    display:flex!important;align-items:center!important;gap:8px!important;
+    min-width:0!important;flex:1 1 auto!important;
+    font-weight:900!important;letter-spacing:.08em!important;
+  }
+  .topbar .brand img{
+    width:62px!important;height:54px!important;object-fit:contain!important;
+    flex:0 0 auto!important;
+  }
+  .topbar .brand span{
+    display:inline!important;color:#f5f7fb!important;
+    font-size:clamp(15px,4.2vw,19px)!important;
+    font-weight:900!important;letter-spacing:-.4px!important;white-space:nowrap!important;
+  }
+  .topbar .brand span b{color:#ff36b7!important;font-weight:900!important}
+  .topbar .nav>nav,.topbar .nav>.btn{display:none!important}
+  .aspir-mobile-menu-trigger{display:inline-flex!important}
 }
 </style>
+
 </head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html" aria-label="ASPIR'AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html" aria-current="page">Avis</a><a href="galerie.html">Galerie</a><a href="cartes-cadeaux-fidelite.html">Cartes cadeaux &amp; Fidélité</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
 <main><section class="hero"><span class="eyebrow">Votre expérience compte</span><h1>LES AVIS <em>CLIENTS</em></h1><p class="intro">Découvrez les retours des clients ASPIR’AUTO et partagez à votre tour votre expérience.</p><div class="search"><strong>Votre avis aide les autres automobilistes à choisir en toute confiance.</strong><p class="hint">Les avis déposés directement sur le site sont vérifiés avant publication. Consultez nos règles de publication et de modération.</p><a class="btn" href="#deposer-un-avis" data-open-review>Déposer un avis</a></div><nav class="pills" aria-label="Plateformes d’avis"><a href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Avis Google</a><a href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Avis CarnetWash</a><a href="#publication">Règles de publication</a></nav></section><div class="grid"><section class="group" id="publication"><span class="kicker">Transparence</span><h2>Comment sont publiés les avis ?</h2><p class="group-desc">Les avis sont contrôlés avant publication, classés par date lorsque celle-ci est disponible et affichés sans privilégier les commentaires positifs. Aucun avantage n’est accordé en échange d’un avis.</p><p>Un avis peut être refusé ou retiré s’il est manifestement faux, frauduleux, hors sujet, injurieux, publicitaire ou s’il divulgue des données personnelles injustifiées. Une appréciation négative n’est jamais, à elle seule, un motif de refus.</p><p>Pour connaître l’ensemble des modalités, consultez les <a href="mentions-legales.html#avis">règles de fonctionnement et de modération des avis</a> ainsi que la <a href="confidentialite.html#avis">politique de confidentialité</a>.</p></section><section class="group"><span class="kicker">Plateformes externes</span><h2>Retrouvez les avis existants</h2><p class="group-desc">Consultez les témoignages publiés sur les plateformes utilisées par les clients d’ASPIR’AUTO.</p><div class="actions"><a class="btn" href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7" target="_blank" rel="noopener noreferrer">Voir les avis sur Google</a><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Voir les avis CarnetWash</a></div></section></div><section class="contact"><div><strong>Vous avez fait appel à ASPIR’AUTO ?</strong><p>Votre retour d’expérience est précieux. Merci de prendre un instant pour le partager.</p></div><a class="btn" href="#deposer-un-avis" data-open-review>Déposer un avis</a></section><div class="review-modal" id="review-modal" hidden aria-hidden="true">
