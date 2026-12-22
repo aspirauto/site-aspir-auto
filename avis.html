@@ -868,6 +868,24 @@ ef="/assets/aspirauto-logo-transparent-final.png">
  .aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:first-child{transform:translateY(7px) rotate(45deg)}.aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:nth-child(2){opacity:0}.aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:last-child{transform:translateY(-7px) rotate(-45deg)}
  .aspir-mobile-drawer{position:fixed!important;inset:0!important;z-index:99999!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important;transition:opacity .22s ease!important}
  .aspir-mob
+<script id="aspirauto-mobile-drawer-script">
+(()=>{const icons={
+'Accueil':'<svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>',
+'Prestations':'<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',
+'Tarifs':'<svg viewBox="0 0 24 24"><path d="M12 2v20M17 5.5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>',
+'Avis':'<svg viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/></svg>',
+'Galerie':'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>',
+'Cartes cadeaux & Fidélité':'<svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8H8.5a2.5 2.5 0 1 1 2.5-2.5V8Zm0 0h3.5a2.5 2.5 0 1 0-2.5-2.5V8Z"/></svg>',
+'Contact':'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'
+};
+const init=()=>{const h=document.querySelector('.topbar'),n=h?.querySelector('.nav'),s=h?.querySelector('nav[aria-label="Navigation principale"]');if(!h||!n||!s||document.querySelector('.aspir-mobile-drawer'))return;
+const t=document.createElement('button');t.type='button';t.className='aspir-mobile-menu-trigger';t.setAttribute('aria-label','Ouvrir le menu');t.setAttribute('aria-expanded','false');t.setAttribute('aria-controls','aspir-mobile-drawer');t.innerHTML='<span>MENU</span><span class="aspir-menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>';n.appendChild(t);
+const d=document.createElement('div');d.className='aspir-mobile-drawer';d.id='aspir-mobile-drawer';d.innerHTML='<div class="aspir-mobile-drawer-backdrop"></div><aside class="aspir-mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu de navigation"><div class="aspir-mobile-drawer-heading"><span>ASPIR’AUTO</span><button class="aspir-mobile-drawer-close" type="button" aria-label="Fermer le menu">×</button></div><nav class="aspir-mobile-drawer-links" aria-label="Navigation mobile"></nav><a class="aspir-mobile-drawer-cta" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></aside>';document.body.appendChild(d);
+const l=d.querySelector('.aspir-mobile-drawer-links');[...s.querySelectorAll('a')].forEach(a=>{const label=a.textContent.trim();const icon=document.createElement('span');icon.className='aspir-nav-icon';icon.setAttribute('aria-hidden','true');icon.innerHTML=icons[label]||'';a.prepend(icon);l.appendChild(a.cloneNode(true))});
+const cb=d.querySelector('.aspir-mobile-drawer-close'),close=()=>{d.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Ouvrir le menu');document.body.classList.remove('aspir-menu-open')},open=()=>{d.classList.add('is-open');t.setAttribute('aria-expanded','true');t.setAttribute('aria-label','Fermer le menu');document.body.classList.add('aspir-menu-open');cb.focus()};
+t.addEventListener('click',()=>d.classList.contains('is-open')?close():open());cb.addEventListener('click',close);d.querySelector('.aspir-mobile-drawer-backdrop').addEventListener('click',close);l.addEventListener('click',e=>{if(e.target.closest('a'))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.classList.contains('is-open')){close();t.focus()}});
+};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
+</script>
 </body></html<main>
 <section class="hero" style="min-height:0;grid-template-columns:1fr;padding-top:68px;padding-bottom:68px;text-align:center">
 <div style="max-width:900px;margin:0 auto">
