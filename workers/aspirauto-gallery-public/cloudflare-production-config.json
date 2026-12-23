@@ -1,0 +1,108 @@
+{
+  "name": "aspirauto-gallery-public",
+  "settings": {
+    "placement": {},
+    "compatibility_date": "2026-12-22",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/triggered_by": "upload"
+    },
+    "bindings": [
+      {
+        "bucket_name": "aspirauto-galerie",
+        "name": "GALLERY_BUCKET",
+        "type": "r2_bucket"
+      }
+    ]
+  },
+  "deployments": [
+    {
+      "id": "1919d873-b960-44e2-9af5-c8e8ab745c8c",
+      "created_on": "2026-12-23T14:09:10.375601Z",
+      "source": "api",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "4e161a8b-86ce-46e9-8763-58129eb7c398",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "4e6d91de-1ed0-4e6b-b98e-41964214ee45",
+      "created_on": "2026-12-23T14:00:32.419698Z",
+      "source": "api",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "8ea25982-63f2-4321-9db9-67b46a276209",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "9ce59ead-130d-493a-8493-a1f82493e987",
+      "created_on": "2026-12-23T13:08:20.589147Z",
+      "source": "api",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "cc71699b-6a19-495e-ac77-84c174954bf6",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "4a7c6f5f-bd4c-41cc-8d39-6ff010529b1e",
+      "created_on": "2026-12-19T16:24:03.527756Z",
+      "source": "api",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "b374264a-0b86-41bd-9dfa-1ebdbb5f3e5f",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "e09a8274-5cdc-43fc-b4c1-d8f11b7a8c2f",
+      "created_on": "2026-12-19T13:42:37.346576Z",
+      "source": "api",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "a4438e21-d8d2-4091-99a3-7f0a07302a07",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "cca5366f-1dba-4f5a-9b5f-16d7a9db100d",
+      "created_on": "2026-12-18T17:55:45.390476Z",
+      "source": "api",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "b2f15e2f-58cf-411a-99ab-dfe005b10db4",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "934491ab-da79-4c04-a10a-59a25a727f9d",
+      "created_on": "2026-12-18T17:54:05.28813Z",
+      "source": "api",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "6d92e142-25f0-433c-b61e-be5653792056",
+          "percentage": 100
+        }
+      ]
+    }
+  ]
+}
