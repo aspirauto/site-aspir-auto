@@ -232,3 +232,44 @@ Elle contient uniquement de la documentation et des archives ; elle n'est pas fu
 - Les diagrammes Cloudflare confirment que les Workers admin et public de production utilisent tous deux le bucket R2 de production. Les deux Workers preview utilisent le bucket preview.
 - Les journaux et traces sont désactivés sur les quatre Workers de galerie observés. Cela limite le diagnostic post-incident ; activer l'observabilité en production nécessiterait une décision séparée sur la collecte, la rétention et les coûts. Aucun réglage n'a été changé.
 - Le script admin capturé expose les routes applicatives `/api/photos`, `/api/comparisons`, `/api/reviews` et `/api/review-submissions`. Il écrit des données de comparateur, d'avis et de soumissions dans R2. Tout test doit donc être fait avec le bucket preview et des données de test, jamais contre la production.
+
+
+## Mise à jour — rapprochement avec le compte rendu d'incident fourni par l'utilisateur
+
+Le fichier de référence `probleme-pages-admin.txt` fourni le 23/12/2026 apporte une précision fonctionnelle qui doit primer sur les formulations plus prudentes de l'audit initial : après le retour à la version 20, l'utilisateur a confirmé le fonctionnement réel des éléments suivants :
+- 10 photos de galerie affichées ;
+- 5 avis clients affichés ;
+- compteurs et note moyenne présents ;
+- comparateur Avant / Après présent ;
+- réglages de recadrage du comparateur présents ;
+- commandes de gestion des photos et des avis présentes.
+
+La version 20 est donc le dernier état fonctionnel confirmé par l'utilisateur, et pas un état à reconstruire en retirant d'office le comparateur. La stratégie correcte est de préserver toutes ces fonctions et de diagnostiquer la différence exacte entre les versions, sans présumer que le comparateur est la cause racine. Toute nouvelle implémentation du comparateur doit être isolée et testée séparément, mais la fonctionnalité existante ne doit pas être supprimée du périmètre de référence.
+
+## Mise à jour — cartographie Cloudflare relue le 23/12/2026 à 19:38 UTC
+
+Lecture directe des architectures déployées :
+- `aspirauto-gallery-admin` : version 20 à 100 %, binding R2 `GALLERY_BUCKET` vers `aspirauto-galerie` ; logs et traces désactivés.
+- `aspirauto-gallery-public` : version active identifiée par Cloudflare, binding `GALLERY_BUCKET` vers `aspirauto-galerie` ; logs et traces désactivés.
+- `aspirauto-gallery-admin-preview` et `aspirauto-gallery-public-preview` : tous deux liés à `aspirauto-galerie-preview`, et non au bucket de production.
+- `site-aspir-auto` : domaine racine et www actifs ; journaux activés, previews activés.
+
+Cette cartographie confirme que les deux Workers de prévisualisation galerie partagent le même bucket preview. Le contenu de ce bucket n'est pas un clone des données de production ; il ne permet donc pas, en l'état, une recette complète de l'administration.
+
+## Mise à jour — contrat API public observé dans la source archivée
+
+La source archivée du Worker public expose en lecture les routes `/api/reviews`, `/api/comparisons/active`, `/api/photos`, `/comparison/{nom-fichier}` et `/photo/{nom-fichier}`. Elle accepte également les dépôts d'avis clients via `POST /api/review-submissions`. Les réponses publiques utilisent CORS `Access-Control-Allow-Origin: *` ; cela est cohérent avec une API destinée au site public, mais le formulaire d'avis doit être protégé contre l'abus (honeypot observé, pas de limitation de débit démontrée dans cette source).
+
+La source archivée de l'administration contient les opérations d'écriture galerie, comparateur et avis. Toutefois, la capture Cloudflare disponible n'est pas certifiée comme le bundle exact de la version 20 : elle sert à l'analyse statique uniquement et ne doit pas être redéployée. Le code public archivé ne prouve pas non plus à lui seul que le front-end actuellement servi appelle exactement les mêmes routes.
+
+## Mise à jour — sécurité du répertoire d'assets
+
+Le fichier `.assetsignore` de la branche de maintenance contient désormais les exclusions `.git`, `.wrangler`, `/backups/**`, `/documentation/**` et `/workers/**`. Ces règles visent à empêcher l'inclusion des archives internes dans le répertoire d'assets configuré à la racine. La modification reste non déployée ; il reste impératif de vérifier le contenu exact du build Workers Builds avant toute fusion ou publication.
+
+## Décisions de sécurité maintenues
+
+- Ne pas supprimer les versions historiques Cloudflare : elles constituent des références de diagnostic et de rollback ; aucune opération de suppression de versions individuelles n'est prévue dans l'API utilisée pendant cet audit.
+- Ne pas fusionner la PR #24 tant que le build et l'exclusion effective des répertoires internes n'ont pas été vérifiés.
+- Ne pas supprimer les Workers preview avant d'avoir établi les dépendances Access, les URLs consommées par les pages et les éventuels usages manuels.
+- Ne pas activer les logs sans examiner au préalable les données personnelles susceptibles d'être journalisées, la rétention et les coûts éventuels.
+- Ne pas modifier le Worker admin de production dans le cadre de cet audit.
