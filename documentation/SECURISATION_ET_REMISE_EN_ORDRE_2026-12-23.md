@@ -223,3 +223,12 @@ Elle contient uniquement de la documentation et des archives ; elle n'est pas fu
 - Une première archive avait été nommée `index-v20-live-capture.js`, puis immédiatement retirée de la branche pour éviter cette ambiguïté. Le nom de l'archive conservée a été corrigé.
 - Le script capturé contient bien l'interface et les contrôles du comparateur (cadrage, zoom, rotation), mais la présence de ces éléments ne prouve pas qu'ils sont responsables de l'incident.
 - Le SHA-256 calculé sur le seul corps JavaScript ne correspond pas à l'ETag de version exposé par Cloudflare ; aucune équivalence de bundle n'est donc revendiquée.
+
+
+## Mise à jour — vérification des environnements et de Cloudflare Access
+- Les Workers de prévisualisation existent déjà : `aspirauto-gallery-admin-preview` et `aspirauto-gallery-public-preview`.
+- Leur binding `GALLERY_BUCKET` pointe vers `aspirauto-galerie-preview`, et non vers le bucket de production `aspirauto-galerie`. C'est une séparation utile pour les essais, sous réserve de contrôler le contenu du bucket preview avant toute écriture.
+- Une application Cloudflare Access dédiée protège l'URL de prévisualisation de l'administration. Une autre application Access protège l'URL de l'administration de production. Les deux politiques observées sont des règles Allow limitées à deux adresses explicitement autorisées ; ne pas modifier ces règles pendant les travaux de réparation.
+- Les diagrammes Cloudflare confirment que les Workers admin et public de production utilisent tous deux le bucket R2 de production. Les deux Workers preview utilisent le bucket preview.
+- Les journaux et traces sont désactivés sur les quatre Workers de galerie observés. Cela limite le diagnostic post-incident ; activer l'observabilité en production nécessiterait une décision séparée sur la collecte, la rétention et les coûts. Aucun réglage n'a été changé.
+- Le script admin capturé expose les routes applicatives `/api/photos`, `/api/comparisons`, `/api/reviews` et `/api/review-submissions`. Il écrit des données de comparateur, d'avis et de soumissions dans R2. Tout test doit donc être fait avec le bucket preview et des données de test, jamais contre la production.
