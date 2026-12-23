@@ -294,3 +294,14 @@ Cette cohérence de contrat est un bon signe, mais ce n'est pas un test d'exécu
 ## Nettoyage de l'archive source admin
 
 La copie `workers/aspirauto-gallery-admin/src/index.js` était incomplète (troncature constatée à la lecture GitHub) et son nom pouvait laisser croire à tort qu'il s'agissait du point d'entrée de référence. Elle a été retirée de la branche de maintenance. La capture complète `index-live-content-snapshot-2026-12-23.js` est conservée uniquement comme pièce d'analyse, avec sa réserve explicite : bundle exact de la version 20 non certifié. Aucun de ces fichiers d'archive n'est un candidat au déploiement.
+
+
+## Contrôles structurels ajoutés — 23/12/2026
+
+Ajout sur la branche de maintenance de `tests/validate_site.py` et du workflow GitHub Actions `.github/workflows/site-validation.yml`. Le script contrôle la présence des 12 pages de référence, leurs balises title et meta description, la structure du sitemap et les exclusions `.assetsignore` des répertoires internes. Il ne fait aucun déploiement et n'appelle aucune API d'écriture.
+
+Contrôle manuel indépendant effectué sur les 12 fichiers HTML de la branche : les 12 pages existent et chacune possède une balise title et une meta description. Le sitemap contient 12 URL et les 12 fichiers HTML correspondants existent dans la branche. Le script automatisé n'a pas encore eu son premier run GitHub Actions : le workflow vient d'être ajouté dans la branche de PR, et l'exécution PR ne sera effective qu'après activation du workflow sur la branche de base. Le preview Cloudflare associé à la PR a été signalé comme déployé par le bot Workers Builds ; l'URL de preview n'a pas pu être ouverte par l'outil de consultation disponible, donc son rendu visuel n'est pas certifié.
+
+## Limites d'accès aux protections GitHub
+
+Le dépôt autorise le compte connecté à administrer le dépôt, mais l'API GitHub de lecture des protections de branche a répondu 404 via la connexion disponible, et aucun outil d'écriture de règles de protection n'est exposé par cette connexion. La protection de `main` n'a donc pas été modifiée. À mettre en place depuis les paramètres GitHub du dépôt ou via une connexion disposant des droits d'administration API : exiger une PR pour modifier `main`, empêcher les force-push et suppressions, et exiger le succès du workflow de validation après son premier run.
