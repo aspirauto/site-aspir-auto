@@ -273,3 +273,8 @@ Le fichier `.assetsignore` de la branche de maintenance contient désormais les 
 - Ne pas supprimer les Workers preview avant d'avoir établi les dépendances Access, les URLs consommées par les pages et les éventuels usages manuels.
 - Ne pas activer les logs sans examiner au préalable les données personnelles susceptibles d'être journalisées, la rétention et les coûts éventuels.
 - Ne pas modifier le Worker admin de production dans le cadre de cet audit.
+
+
+## Correction SEO mineure identifiée pendant la revue des pages
+
+La page `deposer-un-avis.html` portait une meta description copiée de la FAQ. Elle a été corrigée sur la branche de maintenance avec une description correspondant à la demande de dépôt d'avis. Aucun déploiement en production n'a été effectué. La vérification SEO des autres pages reste une revue de cohérence textuelle, pas un audit complet des données structurées ou de l'indexation.
