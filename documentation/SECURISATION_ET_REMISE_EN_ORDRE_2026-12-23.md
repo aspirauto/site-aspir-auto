@@ -168,3 +168,10 @@ Le stockage contient huit entrées de comparateur et plusieurs paires historique
 - [ ] Test de restauration des objets sur un stockage isolé.
 - [ ] Vérification de l'archive du code correspondant exactement à la version admin 20 (comparer l'upload actuel et les métadonnées de version).
 - [ ] Archive vérifiée de la source/configuration du Worker statique principal.
+
+
+### Précision importante — version déployée vs source récupérée
+L'API Cloudflare confirme que la version 20 (ID `74394c45-3d01-43c6-a599-05f8766b0ac3`) est déployée à 100 % sur `aspirauto-gallery-admin`.
+L'endpoint de lecture du Worker a livré le contenu de la version courante téléversée, sans permettre de prouver que ce contenu est strictement identique au bundle de la version 20. L'endpoint de détail de version fournit les métadonnées et bindings, pas le contenu source.
+Par conséquent, le fichier `workers/aspirauto-gallery-admin/src/index.js` est une archive du code actuellement récupérable auprès du Worker, PAS une copie certifiée du bundle exact de la version 20. Il ne doit pas être utilisé pour redéployer ou restaurer la production avant comparaison.
+La source exacte de la version 20 reste à obtenir via une archive antérieure fiable ou un export adapté de Cloudflare. La sauvegarde des données R2 reste également incomplète.
