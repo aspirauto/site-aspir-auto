@@ -289,3 +289,8 @@ La lecture croisée du HTML d'accueil de `main`, de la source publique archivée
 - La capture admin comprend les opérations de lecture/écriture/suppression du comparateur et les paramètres de recadrage `x`, `y`, `z`, `r` ; le Worker public restitue les valeurs par défaut si les paramètres sont absents.
 
 Cette cohérence de contrat est un bon signe, mais ce n'est pas un test d'exécution ni une preuve que la capture admin correspond exactement au bundle version 20. Aucun POST/DELETE n'a été exécuté contre la production. Les tests HTTP et navigateur restent non réalisés : l'environnement d'exécution de cet audit ne parvient pas à résoudre les domaines publics (échec DNS local) et l'outil de consultation web ne peut pas ouvrir ces endpoints Workers. Ne pas interpréter cette limitation d'accès de l'audit comme une panne du site.
+
+
+## Nettoyage de l'archive source admin
+
+La copie `workers/aspirauto-gallery-admin/src/index.js` était incomplète (troncature constatée à la lecture GitHub) et son nom pouvait laisser croire à tort qu'il s'agissait du point d'entrée de référence. Elle a été retirée de la branche de maintenance. La capture complète `index-live-content-snapshot-2026-12-23.js` est conservée uniquement comme pièce d'analyse, avec sa réserve explicite : bundle exact de la version 20 non certifié. Aucun de ces fichiers d'archive n'est un candidat au déploiement.
