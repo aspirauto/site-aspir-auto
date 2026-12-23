@@ -278,3 +278,14 @@ Le fichier `.assetsignore` de la branche de maintenance contient désormais les 
 ## Correction SEO mineure identifiée pendant la revue des pages
 
 La page `deposer-un-avis.html` portait une meta description copiée de la FAQ. Elle a été corrigée sur la branche de maintenance avec une description correspondant à la demande de dépôt d'avis. Aucun déploiement en production n'a été effectué. La vérification SEO des autres pages reste une revue de cohérence textuelle, pas un audit complet des données structurées ou de l'indexation.
+
+
+## Vérification statique du contrat du comparateur — 23/12/2026
+
+La lecture croisée du HTML d'accueil de `main`, de la source publique archivée et de la capture admin a permis de confirmer la cohérence statique suivante :
+- L'accueil consomme `GET /api/comparisons/active` sur le Worker public et attend `comparison.beforeUrl`, `comparison.afterUrl`, `beforeCrop` et `afterCrop`.
+- Le Worker public renvoie ces champs depuis `comparisons/index.json` et sert les images sous `/comparison/{nom-fichier}`.
+- L'administration charge ses API sur son propre Worker (chemins relatifs `/api/...`) et charge les images via le Worker public.
+- La capture admin comprend les opérations de lecture/écriture/suppression du comparateur et les paramètres de recadrage `x`, `y`, `z`, `r` ; le Worker public restitue les valeurs par défaut si les paramètres sont absents.
+
+Cette cohérence de contrat est un bon signe, mais ce n'est pas un test d'exécution ni une preuve que la capture admin correspond exactement au bundle version 20. Aucun POST/DELETE n'a été exécuté contre la production. Les tests HTTP et navigateur restent non réalisés : l'environnement d'exécution de cet audit ne parvient pas à résoudre les domaines publics (échec DNS local) et l'outil de consultation web ne peut pas ouvrir ces endpoints Workers. Ne pas interpréter cette limitation d'accès de l'audit comme une panne du site.
