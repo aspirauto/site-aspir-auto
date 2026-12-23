@@ -201,3 +201,8 @@ Cette sauvegarde est une copie séparée, mais reste dans le même compte Cloudf
 - [ ] Copie hors compte Cloudflare.
 - [ ] Test de restauration applicative depuis le bucket de sauvegarde vers un bucket temporaire isolé.
 - [ ] Vérification certifiée du bundle exact de la version 20 de l'administration.
+
+
+## Revue GitHub
+Une Pull Request brouillon #24 a été ouverte vers `main` : https://github.com/aspirauto/site-aspir-auto/pull/24
+Elle contient uniquement de la documentation et des archives ; elle n'est pas fusionnée. Le pipeline de production ne doit pas être déclenché depuis cette branche.
