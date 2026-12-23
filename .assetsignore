@@ -1,2 +1,5 @@
 .git
 .wrangler
+/backups/**
+/documentation/**
+/workers/**
