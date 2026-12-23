@@ -1,0 +1,154 @@
+{
+  "name": "site-aspir-auto",
+  "settings": {
+    "placement": {},
+    "compatibility_date": "2026-12-17",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "observability": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "redact_query_string": false,
+      "logs": {
+        "enabled": true,
+        "head_sampling_rate": 1,
+        "persist": true,
+        "invocation_logs": true
+      },
+      "traces": {
+        "enabled": false,
+        "persist": true,
+        "head_sampling_rate": 1
+      }
+    },
+    "annotations": {
+      "workers/triggered_by": "version_upload"
+    },
+    "bindings": []
+  },
+  "deployments": [
+    {
+      "id": "a3a4a849-71dc-4450-a8b6-a8b03bcb321c",
+      "created_on": "2026-12-23T14:22:59.089442Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "54f0e3c8-3d5d-4c9a-b7ab-0ce8174007e9",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "78607b40-08eb-4def-845f-d0654e5a6dea",
+      "created_on": "2026-12-23T14:18:26.614203Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "ec0ee7e6-620f-4388-a5ac-d620b467068c",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "e66b6e13-1ef4-45ce-bf32-343569f4b00f",
+      "created_on": "2026-12-23T14:09:49.576026Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "92b816fe-8331-4f2c-8a3e-6963f0bfed63",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "a0bafac6-b5ac-42ce-9795-a369c554277c",
+      "created_on": "2026-12-23T14:01:26.214936Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "a27ba4e2-0f0b-47cf-b35d-7057e9027e23",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "3233e84f-89e5-4821-90b8-5b530a520de8",
+      "created_on": "2026-12-23T13:49:44.581892Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "77a463fe-539b-429b-b3f2-4b7badbb5b6a",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "314e6524-34e6-45a1-bffa-0be68a99032d",
+      "created_on": "2026-12-23T13:43:46.578816Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "d8e3eed3-6cab-4f7e-adff-4e6f88a8ef34",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "515f0277-75e4-4653-bb45-513cb53fa18d",
+      "created_on": "2026-12-23T13:31:19.095929Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "a81abd44-7ef8-4c08-977e-79296f7c6f72",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "cccdad30-fd0b-4e60-ab21-2f86a9b8c3f5",
+      "created_on": "2026-12-23T13:26:55.62173Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "1a7edfb2-4b9e-4bda-bae7-3fb6b6e1f0b6",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "b94f16d0-33a9-4597-9822-0ba45c8c1bf8",
+      "created_on": "2026-12-23T13:18:38.283551Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "dd79e240-8281-4183-a357-2f95f15d77c8",
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "id": "f516e4d3-5447-43a2-a5fc-a613023669d0",
+      "created_on": "2026-12-23T13:10:11.397191Z",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "versions": [
+        {
+          "version_id": "2b8f2d0d-0e73-4161-a70d-47ff39409705",
+          "percentage": 100
+        }
+      ]
+    }
+  ]
+}
