@@ -175,3 +175,29 @@ L'API Cloudflare confirme que la version 20 (ID `74394c45-3d01-43c6-a599-05f8766
 L'endpoint de lecture du Worker a livré le contenu de la version courante téléversée, sans permettre de prouver que ce contenu est strictement identique au bundle de la version 20. L'endpoint de détail de version fournit les métadonnées et bindings, pas le contenu source.
 Par conséquent, le fichier `workers/aspirauto-gallery-admin/src/index.js` est une archive du code actuellement récupérable auprès du Worker, PAS une copie certifiée du bundle exact de la version 20. Il ne doit pas être utilisé pour redéployer ou restaurer la production avant comparaison.
 La source exacte de la version 20 reste à obtenir via une archive antérieure fiable ou un export adapté de Cloudflare. La sauvegarde des données R2 reste également incomplète.
+
+
+## Mise à jour opérationnelle — sauvegarde R2 effectuée
+Le 23/12/2026, un bucket de sauvegarde distinct a été créé dans Cloudflare R2 :
+`aspirauto-galerie-backup-20261223` (localisation WEUR, classe Standard, juridiction default).
+Aucune donnée du bucket source n'a été modifiée ni supprimée.
+
+Les 29 objets du bucket de production `aspirauto-galerie` ont été copiés vers le bucket de sauvegarde :
+- volume source : 5 414 927 octets ;
+- volume sauvegarde : 5 414 927 octets ;
+- 26 objets binaires (images) vérifiés par SHA-256 après relecture depuis le bucket de destination ;
+- 3 objets JSON relus et comparés sémantiquement, car l'API Cloudflare restitue ces objets sous forme JSON parsée ;
+- manifeste enregistré dans le bucket de sauvegarde sous `_backup-manifest-2026-12-23.json` et dans GitHub sous `backups/r2-backup-manifest-2026-12-23.json`.
+
+Le bucket preview n'a pas été modifié.
+Cette sauvegarde est une copie séparée, mais reste dans le même compte Cloudflare : elle protège contre une suppression ou corruption logique du bucket de production, mais pas contre la perte ou compromission du compte Cloudflare entier. Prévoir ensuite une copie hors compte (ou export chiffré externe) et une politique de sauvegardes récurrentes.
+
+### Statut révisé
+- [x] Copie des 29 objets R2 de production dans un bucket de sauvegarde distinct.
+- [x] Vérification de lecture après écriture pour chaque objet.
+- [x] Comparaison SHA-256 des images binaires.
+- [x] Comparaison sémantique des trois JSON.
+- [x] Manifeste détaillé archivé dans R2 et GitHub.
+- [ ] Copie hors compte Cloudflare.
+- [ ] Test de restauration applicative depuis le bucket de sauvegarde vers un bucket temporaire isolé.
+- [ ] Vérification certifiée du bundle exact de la version 20 de l'administration.
