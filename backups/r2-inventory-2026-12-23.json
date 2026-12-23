@@ -1,0 +1,259 @@
+{
+  "captured_at": "2026-12-23",
+  "buckets": [
+    {
+      "bucket": "aspirauto-galerie",
+      "count": 29,
+      "total_bytes": 5414927,
+      "objects": [
+        {
+          "key": "comparisons/1bb7dd8f-070a-491e-a98d-4e2fa5d0d8af-after.jpg",
+          "size": 197901,
+          "etag": "e45abad5cdf92d632d83b5500dfc8632",
+          "last_modified": "2026-12-23T13:58:55.114Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "comparisons/1bb7dd8f-070a-491e-a98d-4e2fa5d0d8af-before.jpg",
+          "size": 226162,
+          "etag": "21e5ea46ef8d8f0a1ab67475d596aac1",
+          "last_modified": "2026-12-23T13:58:54.962Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "comparisons/6d6235ea-9f81-4159-824d-5606b274a0ee-after.png",
+          "size": 138812,
+          "etag": "590c9aa430d7129326b9bed4086d0d99",
+          "last_modified": "2026-12-23T14:58:14.525Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/6d6235ea-9f81-4159-824d-5606b274a0ee-before.png",
+          "size": 143410,
+          "etag": "f4e3b251b894426b1de57f6f65ff1112",
+          "last_modified": "2026-12-23T14:58:14.376Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/9a7bf14f-dd7e-42b5-b9c5-65a7e1221f0d-after.png",
+          "size": 117183,
+          "etag": "8b98f08c9c6f8838f65cfeb0c1ab61c7",
+          "last_modified": "2026-12-23T13:27:43.310Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/9a7bf14f-dd7e-42b5-b9c5-65a7e1221f0d-before.png",
+          "size": 146528,
+          "etag": "143b27c72f460259921972dcd3955154",
+          "last_modified": "2026-12-23T13:27:43.135Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/c8c3fa47-29f7-4948-9780-062bfae3c96e-after.png",
+          "size": 169632,
+          "etag": "78c593d22f47c5027889e4bcfe67f067",
+          "last_modified": "2026-12-23T13:41:17.373Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/c8c3fa47-29f7-4948-9780-062bfae3c96e-before.png",
+          "size": 143300,
+          "etag": "6f0c4ca599cfb9d314ef21b6ba45bd28",
+          "last_modified": "2026-12-23T13:41:17.278Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/cb445053-a417-4580-9951-8efb6abbc3a5-after.png",
+          "size": 143300,
+          "etag": "6f0c4ca599cfb9d314ef21b6ba45bd28",
+          "last_modified": "2026-12-23T13:38:16.296Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/cb445053-a417-4580-9951-8efb6abbc3a5-before.png",
+          "size": 169632,
+          "etag": "78c593d22f47c5027889e4bcfe67f067",
+          "last_modified": "2026-12-23T13:38:16.187Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/ceef081c-e548-44fc-8441-e65a7c418dd2-after.png",
+          "size": 143300,
+          "etag": "6f0c4ca599cfb9d314ef21b6ba45bd28",
+          "last_modified": "2026-12-23T18:12:41.875Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/ceef081c-e548-44fc-8441-e65a7c418dd2-before.png",
+          "size": 169632,
+          "etag": "78c593d22f47c5027889e4bcfe67f067",
+          "last_modified": "2026-12-23T18:12:41.758Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/da4a926e-d360-41b5-ab23-408531ff5efa-after.png",
+          "size": 141347,
+          "etag": "0d155959299439edcfd7c0c61e8f3a0c",
+          "last_modified": "2026-12-23T13:07:48.209Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/da4a926e-d360-41b5-ab23-408531ff5efa-before.png",
+          "size": 158810,
+          "etag": "0a55109b25cade9161facbe9b5c25044",
+          "last_modified": "2026-12-23T13:07:45.904Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/e10cdff4-6fc0-4dc3-a983-edb27c96f313-after.jpg",
+          "size": 197901,
+          "etag": "e45abad5cdf92d632d83b5500dfc8632",
+          "last_modified": "2026-12-23T14:09:24.195Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "comparisons/e10cdff4-6fc0-4dc3-a983-edb27c96f313-before.jpg",
+          "size": 226162,
+          "etag": "21e5ea46ef8d8f0a1ab67475d596aac1",
+          "last_modified": "2026-12-23T14:09:24.005Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "comparisons/index.json",
+          "size": 2503,
+          "etag": "3971cad9f70882d90af765d56966f687",
+          "last_modified": "2026-12-23T18:12:41.996Z",
+          "content_type": "application/json"
+        },
+        {
+          "key": "gallery/0610a7d1-6fbe-45e5-910f-3dcaa7d6026a.jpg",
+          "size": 272946,
+          "etag": "7818eab2fba7a45cbd6015812ab0ccb3",
+          "last_modified": "2026-12-18T18:02:30.242Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "gallery/2a44f502-69ca-48eb-98f2-1615314f3cf0.jpg",
+          "size": 273695,
+          "etag": "7cc5557916e5d1564b73df5dcf59031f",
+          "last_modified": "2026-12-18T18:02:31.063Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "gallery/32d8913d-f1bb-4c2b-ab33-960a7c1012f4.jpg",
+          "size": 287935,
+          "etag": "113d56326073c4286ec8785800594be8",
+          "last_modified": "2026-12-18T18:02:30.069Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "gallery/4f285767-3445-48ee-a3ac-c7cbcb592a64.jpg",
+          "size": 301660,
+          "etag": "1729cfcabf4d3c0e321a2b2a46155cfb",
+          "last_modified": "2026-12-18T18:02:30.541Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "gallery/55673896-b226-4f95-b612-780e08168db4.jpg",
+          "size": 253592,
+          "etag": "372a30419c0207dbcd86906eba7fd41a",
+          "last_modified": "2026-12-18T18:02:31.364Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "gallery/7ba90f62-9d20-446e-9daa-9035b9d4939a.jpg",
+          "size": 241351,
+          "etag": "2bcb10c449849c3ff9af9c56c7a9db48",
+          "last_modified": "2026-12-18T18:02:29.786Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "gallery/7d9afffa-2657-444f-ba47-a88f443d7f24.jpg",
+          "size": 271886,
+          "etag": "be04f6739cee895116cebe1548028597",
+          "last_modified": "2026-12-18T18:02:29.634Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "gallery/a10f9677-a15c-4227-ab09-fbd514575c82.jpg",
+          "size": 327649,
+          "etag": "c3fe8c5ba0637d671e8a499fec7219a2",
+          "last_modified": "2026-12-18T18:02:30.804Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "gallery/cb129a86-d701-4482-bb34-16c476fc87fd.jpg",
+          "size": 222991,
+          "etag": "ce8541c966dda781b0f787e6168332bb",
+          "last_modified": "2026-12-18T18:02:30.927Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "gallery/ea486c1c-59c7-4f61-8c9c-afc0439e9730.jpg",
+          "size": 323172,
+          "etag": "15fcc1c1de469b19f7594bbeca0f9740",
+          "last_modified": "2026-12-18T18:02:30.387Z",
+          "content_type": "image/jpeg"
+        },
+        {
+          "key": "reviews/pending-submissions.json",
+          "size": 2,
+          "etag": "d751713988987e9331980363e24189ce",
+          "last_modified": "2026-12-19T16:37:17.740Z",
+          "content_type": "application/json"
+        },
+        {
+          "key": "reviews/reviews.json",
+          "size": 2533,
+          "etag": "503cf479720f9333c7cf31968377c6a2",
+          "last_modified": "2026-12-19T16:37:31.301Z",
+          "content_type": "application/json"
+        }
+      ]
+    },
+    {
+      "bucket": "aspirauto-galerie-preview",
+      "count": 3,
+      "total_bytes": 300503,
+      "objects": [
+        {
+          "key": "comparisons/da4a926e-d360-41b5-ab23-408531ff5efa-after.png",
+          "size": 141347,
+          "etag": "0d155959299439edcfd7c0c61e8f3a0c",
+          "last_modified": "2026-12-23T13:03:05.102Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/da4a926e-d360-41b5-ab23-408531ff5efa-before.png",
+          "size": 158810,
+          "etag": "0a55109b25cade9161facbe9b5c25044",
+          "last_modified": "2026-12-23T13:03:04.800Z",
+          "content_type": "image/png"
+        },
+        {
+          "key": "comparisons/index.json",
+          "size": 346,
+          "etag": "2ed567cc050aeddd66cc4c54cd49fb59",
+          "last_modified": "2026-12-23T13:03:10.106Z",
+          "content_type": "application/json"
+        }
+      ]
+    }
+  ],
+  "content_summary": {
+    "comparison_index": {
+      "valid_json": true,
+      "active_id": "ceef081c-e548-44fc-8441-e65a7c418dd2",
+      "item_count": 8,
+      "active_item": "ceef081c-e548-44fc-8441-e65a7c418dd2"
+    },
+    "reviews": {
+      "valid_json": true,
+      "count": 5
+    },
+    "pending_reviews": {
+      "valid_json": true,
+      "count": 0
+    }
+  }
+}
