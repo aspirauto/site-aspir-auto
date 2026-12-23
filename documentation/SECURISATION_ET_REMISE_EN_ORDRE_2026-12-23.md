@@ -206,3 +206,12 @@ Cette sauvegarde est une copie séparée, mais reste dans le même compte Cloudf
 ## Revue GitHub
 Une Pull Request brouillon #24 a été ouverte vers `main` : https://github.com/aspirauto/site-aspir-auto/pull/24
 Elle contient uniquement de la documentation et des archives ; elle n'est pas fusionnée. Le pipeline de production ne doit pas être déclenché depuis cette branche.
+
+
+## Mise à jour — revue de la branche de maintenance
+- La configuration Wrangler du site indique `assets.directory: "."`. Les archives `backups/`, `documentation/` et `workers/` se trouvent donc sous la racine du répertoire d'assets.
+- Le fichier `.assetsignore` a été complété sur la branche de maintenance pour exclure explicitement ces trois répertoires, en plus de `.git` et `.wrangler`. Cette correction n'a pas été déployée.
+- La récupération GitHub du fichier `workers/aspirauto-gallery-admin/src/index.js` renvoie un contenu contenant une marque de troncature. Cette copie ne peut pas être considérée comme un fichier source complet ni être utilisée pour un déploiement.
+- La comparaison GitHub entre le commit `3480cf1fc8d05541f90a47f181358199f2f0077c` et `a9326840e471a1c8d959cf08263b2087566cd778` montre dix commits et un seul fichier du site modifié : `index.html`. Les changements du Worker admin (versions Cloudflare 20 à 29) ne sont pas représentés par cette comparaison GitHub.
+- Conclusion : l'historique GitHub du comparateur permet d'étudier l'intégration sur l'accueil, mais ne permet pas à lui seul d'identifier la régression de l'administration. Il faut obtenir le bundle exact de la version 20 et les bundles des versions intermédiaires/défaillantes, ou reconstruire un diff fiable à partir de sources complètes.
+- La PR #24 reste brouillon et non fusionnée. Avant toute fusion, vérifier que les exclusions d'assets sont bien prises en compte par le pipeline et contrôler l'absence de fichiers sensibles dans le diff.
