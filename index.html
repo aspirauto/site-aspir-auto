@@ -387,7 +387,7 @@ body{background-image:radial-gradient(ellipse 82% 58% at 72% -8%,rgba(22,186,255
 #comparateur .compare-shell{max-width:980px;margin:auto}
 #comparateur .compare-frame{--split:50%;position:relative;overflow:hidden;aspect-ratio:16/9;min-height:260px;border-radius:22px;border:1px solid rgba(22,186,255,.28);background:#111521;box-shadow:0 18px 55px rgba(0,0,0,.32),0 0 35px rgba(22,186,255,.08);touch-action:pan-y;user-select:none}
 #comparateur .compare-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#comparateur .compare-after{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#comparateur .compare-after{clip-path:inset(0 0 0 var(--split))}
 #comparateur .compare-divider{position:absolute;z-index:2;top:0;bottom:0;left:var(--split);width:3px;transform:translateX(-50%);background:#fff;box-shadow:0 0 12px rgba(0,0,0,.6);pointer-events:none}
 #comparateur .compare-handle{position:absolute;z-index:3;left:var(--split);top:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#16baff,#a34cff);border:3px solid white;color:white;font-size:23px;font-weight:900;box-shadow:0 4px 18px #0008;pointer-events:none}
 #comparateur .compare-label{position:absolute;z-index:2;top:16px;padding:7px 12px;border-radius:999px;background:rgba(8,10,16,.78);border:1px solid rgba(255,255,255,.22);font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;pointer-events:none}
