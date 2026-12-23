@@ -134,3 +134,37 @@ Un changement du comparateur ne doit pas modifier le contrat API ou le format de
 - Ne jamais déclarer une sauvegarde valide sans test de restauration.
 - Ne jamais affirmer qu'une cause est établie sans preuve.
 - La stabilité et l'intégrité des données priment sur la simplification visuelle de la console Cloudflare.
+
+
+## Mise à jour opérationnelle — 23 décembre 2026, étape 2
+### Sources et configurations archivées
+Les sources courantes récupérées depuis Cloudflare pour :
+- `aspirauto-gallery-admin` → `workers/aspirauto-gallery-admin/src/index.js`
+- `aspirauto-gallery-public` → `workers/aspirauto-gallery-public/src/index.js`
+
+Les configurations non secrètes et les dix derniers déploiements disponibles ont été archivés dans les fichiers `cloudflare-production-config.json` correspondants.
+Le Worker principal `site-aspir-auto` est un Worker statique/asset : l'endpoint de téléchargement du script ne renvoie pas de source JS exploitable. Sa source est le dépôt GitHub et sa configuration Wrangler ; il reste à archiver et vérifier ces fichiers comme référence de déploiement.
+
+### Inventaire R2 constaté en lecture seule
+Inventaire des objets et métadonnées archivé dans `backups/r2-inventory-2026-12-23.json`.
+- Production `aspirauto-galerie` : 29 objets, 5 414 927 octets.
+- Prévisualisation `aspirauto-galerie-preview` : 3 objets, 300 503 octets.
+- Le JSON du comparateur est valide et contient 8 entrées ; une entrée est active.
+- `reviews/reviews.json` est valide et contient 5 avis.
+- `reviews/pending-submissions.json` est valide et contient 0 soumission.
+- Les objets de production comprennent 11 photos de galerie et 16 fichiers d'images de comparateur, plus les trois JSON. Le nombre historique de photos ne doit pas être considéré comme un invariant.
+
+Attention : cet inventaire ne contient que les clés, tailles, ETags, dates et types MIME. Il ne constitue PAS une sauvegarde des octets des images ou des JSON. Les contenus des avis et les photos clients ne sont pas copiés dans le dépôt GitHub.
+
+### Point de vigilance sur les comparaisons
+Le stockage contient huit entrées de comparateur et plusieurs paires historiques. Ne supprimer aucune paire inactive sans confirmation métier et sans sauvegarde binaire complète. La comparaison active observée est identifiée dans l'inventaire ; conserver ses deux images et ses paramètres de cadrage.
+
+### Statut révisé
+- [x] Sources actuelles des deux Workers galerie archivées dans la branche de maintenance.
+- [x] Configurations non secrètes et historique récent des déploiements archivés.
+- [x] Inventaire R2 production et preview archivé.
+- [x] Intégrité JSON des index/avis contrôlée et compteurs relevés sans exposer les avis.
+- [ ] Sauvegarde binaire indépendante des 29 objets R2 de production.
+- [ ] Test de restauration des objets sur un stockage isolé.
+- [ ] Vérification de l'archive du code correspondant exactement à la version admin 20 (comparer l'upload actuel et les métadonnées de version).
+- [ ] Archive vérifiée de la source/configuration du Worker statique principal.
