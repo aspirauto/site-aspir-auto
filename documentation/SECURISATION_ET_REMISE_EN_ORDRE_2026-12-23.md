@@ -305,3 +305,20 @@ Contrôle manuel indépendant effectué sur les 12 fichiers HTML de la branche :
 ## Limites d'accès aux protections GitHub
 
 Le dépôt autorise le compte connecté à administrer le dépôt, mais l'API GitHub de lecture des protections de branche a répondu 404 via la connexion disponible, et aucun outil d'écriture de règles de protection n'est exposé par cette connexion. La protection de `main` n'a donc pas été modifiée. À mettre en place depuis les paramètres GitHub du dépôt ou via une connexion disposant des droits d'administration API : exiger une PR pour modifier `main`, empêcher les force-push et suppressions, et exiger le succès du workflow de validation après son premier run.
+
+
+## Vérification approfondie de la version 20 — 23/12/2026, 19:46 UTC
+
+Lecture directe de l'API Cloudflare : la version `74394c45-3d01-43c6-a599-05f8766b0ac3` est bien identifiée comme la version numéro 20 du Worker `aspirauto-gallery-admin`, créée le 23/12/2026 à 14:09:03 UTC. Sa métadonnée de version indique un script avec gestionnaire `fetch`, compatibilité `2026-12-22`, et un binding R2 `GALLERY_BUCKET` vers `aspirauto-galerie`. Le diagramme d'architecture consulté à 19:46 UTC confirme que cette version 20 reçoit 100 % du trafic.
+
+La liste des versions conserve également les versions 21 à 29, créées après la version 20, mais elles ne sont pas affectées au trafic actif selon le déploiement observé. Cela confirme qu'il faut distinguer les versions téléversées et la version réellement active.
+
+**Limite déterminante :** l'endpoint Cloudflare de lecture des métadonnées d'une version précise retourne son identifiant, son numéro, ses métadonnées, ses ressources et son ETag, mais pas le contenu du code. L'endpoint de téléchargement du script retourne le contenu courant du Worker, sans paramètre permettant de sélectionner un `version_id`. Il ne permet donc pas de certifier que le fichier téléchargé correspond au bundle de la version 20. La capture actuelle de 48 403 caractères reste une photographie du contenu courant non attribuable avec certitude à la version 20. Son ETag calculé précédemment ne correspondait pas à l'ETag de script de la version 20. Elle est conservée à titre d'analyse uniquement et ne doit pas être redéployée.
+
+**Décision :** ne pas tenter de reconstituer ou de redéployer la version 20 à partir de cette capture. Poursuivre la recherche d'une copie originale issue de l'environnement ayant produit la version 20 (ordinateur/projet de développement, historique de déploiement, archive Wrangler ou export conservé). En attendant, la version 20 reste l'état de production à préserver.
+
+## Revue des fichiers de la PR — 23/12/2026
+
+La comparaison GitHub entre `main` et la branche de maintenance montre 12 fichiers modifiés/ajoutés. Les trois fichiers de configuration Cloudflare, le manifeste R2 et la capture du Worker ont été inspectés pour les motifs usuels de clés privées, jetons, mots de passe et secrets en clair : aucun motif suspect n'a été détecté par le contrôle textuel. Ce contrôle n'est pas un audit exhaustif de secrets et ne remplace pas un scanner spécialisé. Les configurations contiennent des métadonnées de déploiement et des identifiants de ressources ; elles restent des documents internes et doivent rester exclues des assets publics.
+
+Le contrôle GitHub Actions de validation structurelle a terminé avec succès sur la PR. Le commit de documentation ajouté après ce premier run n'a pas encore été testé par un nouveau run au moment de cette note ; un nouveau run est attendu automatiquement après le push.
