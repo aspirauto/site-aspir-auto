@@ -215,3 +215,11 @@ Elle contient uniquement de la documentation et des archives ; elle n'est pas fu
 - La comparaison GitHub entre le commit `3480cf1fc8d05541f90a47f181358199f2f0077c` et `a9326840e471a1c8d959cf08263b2087566cd778` montre dix commits et un seul fichier du site modifié : `index.html`. Les changements du Worker admin (versions Cloudflare 20 à 29) ne sont pas représentés par cette comparaison GitHub.
 - Conclusion : l'historique GitHub du comparateur permet d'étudier l'intégration sur l'accueil, mais ne permet pas à lui seul d'identifier la régression de l'administration. Il faut obtenir le bundle exact de la version 20 et les bundles des versions intermédiaires/défaillantes, ou reconstruire un diff fiable à partir de sources complètes.
 - La PR #24 reste brouillon et non fusionnée. Avant toute fusion, vérifier que les exclusions d'assets sont bien prises en compte par le pipeline et contrôler l'absence de fichiers sensibles dans le diff.
+
+
+## Mise à jour — capture du contenu Worker admin
+- Le point d'accès Cloudflare de contenu du Worker admin a permis de récupérer un script complet de 48 403 caractères, sans marque de troncature. Le contenu a été archivé dans `workers/aspirauto-gallery-admin/src/index-live-content-snapshot-2026-12-23.js`.
+- Attention : cet endpoint renvoie le contenu courant du script et ne permet pas de demander explicitement le bundle d'un `version_id`. La capture a été faite alors que le déploiement v20 était observé à 100 %, mais cela ne suffit pas à prouver que le contenu retourné correspond exactement au bundle immuable v20 (des versions 21 à 29 avaient été uploadées avant la restauration). Le fichier est donc un instantané de contenu utile à l'analyse, **pas une source certifiée v20 et jamais un artefact à redéployer en production**.
+- Une première archive avait été nommée `index-v20-live-capture.js`, puis immédiatement retirée de la branche pour éviter cette ambiguïté. Le nom de l'archive conservée a été corrigé.
+- Le script capturé contient bien l'interface et les contrôles du comparateur (cadrage, zoom, rotation), mais la présence de ces éléments ne prouve pas qu'ils sont responsables de l'incident.
+- Le SHA-256 calculé sur le seul corps JavaScript ne correspond pas à l'ETag de version exposé par Cloudflare ; aucune équivalence de bundle n'est donc revendiquée.
