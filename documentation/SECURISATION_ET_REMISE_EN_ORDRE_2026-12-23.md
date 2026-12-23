@@ -1,0 +1,136 @@
+# ASPIR’AUTO — plan de sécurisation et remise en ordre
+Date de l’audit : 23 décembre 2026
+Branche de travail : maintenance/securisation-audit-2026-12-23
+Base : branche main au moment de la création.
+
+> Document de travail uniquement. Cette branche n’est pas main : elle ne doit pas déclencher la publication du site public. Aucune modification Cloudflare, DNS, Worker de production ou donnée R2 n’est autorisée par ce document.
+
+## Objectif
+Stabiliser le site public et l’administration, préserver les données, rendre les futures modifications reproductibles et réduire les environnements de test sans supprimer de dépendance active.
+
+## Architecture observée
+Workers permanents :
+- `site-aspir-auto` : site public, domaine aspirauto11.fr et www.aspirauto11.fr.
+- `aspirauto-gallery-admin` : interface d’administration.
+- `aspirauto-gallery-public` : API publique des photos, avis et comparateur.
+
+Environnements de prévisualisation observés :
+- `aspirauto-gallery-admin-preview`
+- `aspirauto-gallery-public-preview`
+- `aspirauto-fidelite-preview`
+
+Stockage observé :
+- R2 production : `aspirauto-galerie`
+- R2 preview : `aspirauto-galerie-preview`
+
+Ne supprimer aucun environnement avant cartographie des appels, domaines, bindings, données et journaux.
+
+## Historique des incidents à conserver
+### Incident administration antérieur
+- Interface admin devenue vide / fonctions indisponibles.
+- Plusieurs tentatives de restauration n'ont pas rendu le fonctionnement attendu.
+- La version 20 a constitué le dernier état confirmé comme fonctionnel au moment de l'audit du 23/12/2026.
+- Les cinq avis originaux et les photos de galerie faisaient partie des éléments à préserver.
+- Cause racine exacte non démontrée : ne pas transformer les hypothèses en faits.
+
+### Incident après ajout du comparateur Avant/Après
+Chronologie reconstituée à partir des informations utilisateur et de l'historique GitHub :
+- comparateur interactif ajouté sur l'accueil ;
+- chargement dynamique des photos depuis l'administration ;
+- application des paramètres de recadrage côté accueil ;
+- ajout du réglage de rotation ;
+- améliorations visuelles ultérieures ;
+- après les modifications de cadrage (zoom, rotation, position), l'administration est devenue vide.
+Cette proximité temporelle ne prouve pas à elle seule la cause. Il faut comparer les versions fonctionnelles et défaillantes et examiner les logs, réponses API, schémas JSON, bindings et erreurs JavaScript.
+
+## État technique constaté pendant l'audit
+- Le Worker d'administration était déployé sur la version 20 à la date de l'audit.
+- Les Workers admin et public utilisent le bucket R2 de production.
+- La règle de cycle de vie R2 constatée concerne uniquement l'abandon des multipart uploads après sept jours ; ce n'est pas une sauvegarde.
+- La journalisation observabilité était désactivée sur les Workers galerie observés.
+- Le dépôt principal contient le site et sa configuration Wrangler ; les sources complètes des Workers galerie doivent être centralisées et reliées à leurs versions actives.
+- La branche main était indiquée non protégée lors du contrôle.
+- `.assetsignore` ne contenait que `.git` et `.wrangler` ; vérifier l'exposition potentielle des archives avant tout changement.
+- Le domaine et la zone Cloudflare étaient actifs ; ne pas modifier DNS/OVH sans inventaire complet et tests mail.
+- Aucun test HTTP/navigateur exhaustif de toutes les pages n'a été validé dans cet audit.
+
+## Plan obligatoire — ordre de réalisation
+### P0 — sauvegarder et prouver la restauration
+1. Télécharger le code exact de chaque Worker de production et conserver les métadonnées/version IDs, bindings, routes, domaines et paramètres non secrets.
+2. Exporter le contenu complet de R2 production, y compris les index JSON, photos, comparaisons, avis, soumissions en attente et métadonnées.
+3. Vérifier les volumes, nombres d'objets, tailles, clés et checksums lorsque possible.
+4. Stocker une copie indépendante hors du bucket de production et hors du déploiement public.
+5. Tester une restauration sur un environnement isolé sans toucher aux données de production.
+6. Ne jamais committer de secrets, tokens, clés API, credentials ou variables sensibles dans Git.
+
+### P1 — sources versionnées
+1. Centraliser les sources des trois Workers de production dans des répertoires dédiés et documenter leur mode de déploiement.
+2. Conserver un mapping explicite entre source Git, commit, version Cloudflare et Worker.
+3. Distinguer les secrets des variables de configuration et documenter les bindings.
+4. Ne pas faire dépendre le déploiement du site statique du déploiement des Workers galerie.
+
+### P2 — non-régression
+Créer des tests automatiques et une checklist de validation :
+- accueil, navigation, responsive, toutes les pages publiques ;
+- comparateur : lecture des données, images avant/après, zoom, rotation, positionnement ;
+- admin : authentification Access, chargement, liste galerie, avis, compteurs, ajout/modification/suppression ;
+- opérations de comparaison effectuées uniquement sur données de test ;
+- API publiques : statuts HTTP, JSON, CORS, absence de fuite d'informations ;
+- vérification des cinq avis originaux sans altération ;
+- vérification des liens CarnetWash, contact et SEO/sitemap.
+
+Un changement du comparateur ne doit pas modifier le contrat API ou le format de stockage sans migration rétrocompatible et tests.
+
+### P3 — GitHub et déploiement
+- Protéger main contre les pushes directs.
+- Utiliser des branches de préparation et Pull Requests.
+- Ajouter lint/tests et contrôles de build avant déploiement.
+- Confirmer que seuls les changements attendus déclenchent Workers Builds.
+- Vérifier le HTML réellement servi après publication.
+- Documenter le rollback et tester la procédure hors production.
+
+### P4 — simplification Cloudflare
+- Conserver les trois Workers de production tant que leurs rôles et dépendances existent.
+- Cartographier les trois environnements preview.
+- Après sauvegarde et vérification, décider lesquels conserver, mutualiser ou supprimer.
+- Cible : un environnement de test partagé et temporaire si compatible avec les dépendances ; pas de suppression sur la seule base du nom.
+- Vérifier Access, routes, domaines, bindings, R2 et appels inter-Workers avant toute suppression.
+
+### P5 — DNS et messagerie
+- Exporter l'inventaire DNS actuel.
+- Vérifier A/AAAA/CNAME, MX, SPF, DKIM, DMARC, proxy Cloudflare et DNSSEC.
+- Ne pas supprimer d'enregistrement ancien sans preuve d'inutilité.
+- Tester réception et émission du mail professionnel après toute modification.
+
+## Procédure obligatoire pour toute future modification
+1. Lire la documentation et identifier le composant exact.
+2. Relever le commit/version de référence et vérifier la sauvegarde.
+3. Modifier uniquement le composant nécessaire.
+4. Lancer les tests automatiques et les tests fonctionnels concernés.
+5. Valider sur environnement isolé pour toute modification Worker, API, stockage ou authentification.
+6. Faire relire le diff et vérifier l'absence de fichiers/données/secrets indésirables.
+7. Publier uniquement après validation.
+8. Contrôler le site réellement servi, l'administration et les APIs.
+9. Consigner commit, version Cloudflare, tests et résultat.
+10. En cas d'échec, arrêter les changements et revenir à la version connue, sans écraser les données R2.
+
+## État d'avancement
+- [x] Audit initial des noms de Workers, buckets et rôles principaux.
+- [x] Identification des deux incidents et de la chronologie du comparateur.
+- [ ] Export complet des sources des Workers production.
+- [ ] Sauvegarde indépendante vérifiée de R2 production.
+- [ ] Test de restauration isolé.
+- [ ] Cartographie complète des bindings, routes et variables.
+- [ ] Protection de main.
+- [ ] Tests automatisés et checklist navigateur.
+- [ ] Audit DNS/mail complet et validation.
+- [ ] Décision documentée sur les previews.
+- [ ] Documentation technique et prompt de référence consolidés.
+
+## Règles non négociables
+- Aucune suppression de Worker, bucket, objet R2, DNS ou accès sans inventaire, sauvegarde et test de restauration.
+- Aucune publication directe depuis une branche de travail.
+- Aucune refonte simultanée de plusieurs composants interdépendants.
+- Ne jamais déclarer une sauvegarde valide sans test de restauration.
+- Ne jamais affirmer qu'une cause est établie sans preuve.
+- La stabilité et l'intégrité des données priment sur la simplification visuelle de la console Cloudflare.
