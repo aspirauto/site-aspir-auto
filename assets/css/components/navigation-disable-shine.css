@@ -1,0 +1,2 @@
+/* Suppression du reflet blanc animé sur le bouton de réservation */
+.topbar .btn:after{content:none!important;display:none!important;animation:none!important}

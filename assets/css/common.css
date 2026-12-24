@@ -1,0 +1,23 @@
+/* ASPIR’AUTO — base commune
+   Source de référence graphique : index.html
+   Les pages peuvent surcharger les variables dans leur CSS local.
+*/
+:root {
+  --aspir-bg: #080a10;
+  --aspir-panel: #111521;
+  --aspir-panel-2: #171d2b;
+  --aspir-blue: #16baff;
+  --aspir-pink: #ff36b7;
+  --aspir-white: #f5f7fb;
+  --aspir-muted: #aab3c3;
+  --aspir-line: rgba(255,255,255,.11);
+}
+
+/* Base neutre : ne remplace pas les styles propres à chaque page. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; min-width: 320px; }
+img, picture, video, canvas, svg { max-width: 100%; }
+img { height: auto; }
+button, input, select, textarea { font: inherit; }
+a { -webkit-tap-highlight-color: transparent; }
