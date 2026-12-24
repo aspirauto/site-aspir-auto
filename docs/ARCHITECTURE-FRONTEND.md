@@ -45,3 +45,22 @@ Pour chaque page migrée, comparer avant/après sur au moins un écran desktop e
 
 ## Limite de l'architecture actuelle
 Le site est servi comme un ensemble de fichiers HTML statiques et le déploiement actuel lance directement `npx wrangler deploy`. Une feuille CSS commune peut centraliser les styles, mais elle ne mutualise pas automatiquement le HTML de l'en-tête et du pied de page. Pour partager réellement ces fragments HTML sans copier-coller, il faudra introduire un mécanisme de génération au moment du build (par exemple des templates compilés) et adapter la commande de build. Cette évolution doit être testée à part avant d'être activée en production ; ne pas utiliser une injection JavaScript côté navigateur comme substitut par défaut, car elle peut dégrader l'affichage initial, l'accessibilité et le référencement.
+
+## État de la migration CSS (branche architecture/css-commun)
+- Les 12 pages HTML chargent `/assets/css/common.css`.
+- Les blocs CSS strictement identiques repérés sur plusieurs pages ont été extraits dans `/assets/css/shared/shared-01.css` à `shared-15.css`.
+- Les références aux feuilles partagées sont insérées à l'emplacement des anciens blocs pour préserver l'ordre de cascade existant autant que possible.
+- Les styles spécifiques et les blocs locaux non identiques restent dans chaque page. Ils ne doivent pas être supprimés simplement parce qu'ils se ressemblent.
+- Le fichier `common.css` constitue actuellement une base commune légère (variables de marque et règles neutres), pas encore un remplacement intégral de tous les styles locaux.
+
+## Validation avant fusion obligatoire
+1. Vérifier que les 15 feuilles partagées existent et que chaque référence HTML pointe vers un fichier existant.
+2. Comparer les 12 pages avec la version de `main` sur ordinateur et téléphone.
+3. Vérifier les points de rupture mobiles, en particulier le menu mobile dédié, les grilles, le pied de page et les boutons.
+4. Tester les interactions : navigation, rendez-vous CarnetWash, avis, galerie et comparateur, formulaire/contact, ainsi que l'administration.
+5. Contrôler les erreurs console et les ressources CSS en échec.
+6. Confirmer que les tarifs, avis originaux, textes, URLs et métadonnées n'ont pas changé.
+7. Ne fusionner et ne déployer qu'après ces contrôles. En l'absence de prévisualisation isolée fiable, ne pas annoncer que les tests visuels sont passés.
+
+## Limite de la mutualisation HTML
+Le modèle `templates/page-template.html` sert de guide de structure et de copie de départ. Il ne génère pas automatiquement les pages et ne garantit pas à lui seul un en-tête ou pied de page unique à modifier en un seul endroit. Pour cette mutualisation HTML complète, un système de compilation de templates doit être conçu et testé séparément avant d'être activé. Ne pas introduire une injection JavaScript client pour simuler cette mutualisation.
