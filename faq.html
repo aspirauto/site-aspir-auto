@@ -63,27 +63,7 @@
 <link rel="stylesheet" href="/assets/css/shared/shared-07.css">
 <link rel="stylesheet" href="/assets/css/shared/shared-09.css">
 
-<style id="aspirauto-mobile-nav-single-row">
-@media(max-width:700px){
- .topbar .nav{row-gap:7px!important}
- .topbar nav{
-  display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;
-  grid-template-rows:1fr!important;gap:0!important;
-  width:100%!important;min-width:0!important;
- }
- .topbar nav a{
-  box-sizing:border-box!important;display:flex!important;
-  align-items:center!important;justify-content:center!important;
-  width:100%!important;min-width:0!important;min-height:44px!important;
-  margin:0!important;padding:7px 1px!important;
-  font-size:clamp(10px,3.15vw,13px)!important;
-  letter-spacing:-.6px!important;white-space:nowrap!important;
-  line-height:1.1!important;
- }
- .topbar nav a[aria-current="page"]{padding-left:0!important;padding-right:0!important}
-}
-@media(max-width:360px){.topbar nav a{font-size:10px!important;letter-spacing:-.65px!important}}
-</style>
+<link rel="stylesheet" href="/assets/css/shared/shared-13.css">
 <style id="aspirauto-disable-nav-shine">
 /* Suppression du reflet blanc animé sur le bouton de réservation */
 .topbar .btn:after{content:none!important;display:none!important;animation:none!important}
@@ -99,83 +79,11 @@
 </style>
 
 
-<style id="aspirauto-mobile-nav-refinement">
-/* Navigation mobile : libellés lisibles sur une seule ligne et onglet actif ajusté au texte. */
-@media (max-width:700px){
-  .topbar nav{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;grid-template-columns:none!important;grid-template-rows:none!important;align-items:center!important;justify-content:space-between!important;gap:2px!important;width:100%!important;min-width:0!important;padding:0 0 4px!important;margin:0!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none!important;-webkit-overflow-scrolling:touch!important}
-  .topbar nav::-webkit-scrollbar{display:none!important}
-  .topbar nav a{box-sizing:border-box!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;width:auto!important;min-width:max-content!important;min-height:44px!important;margin:0!important;padding:8px clamp(4px,1.1vw,7px)!important;font-size:clamp(12px,3.2vw,14px)!important;font-weight:700!important;letter-spacing:-.25px!important;line-height:1!important;white-space:nowrap!important;border-radius:10px!important}
-  .topbar nav a[aria-current="page"]{width:auto!important;min-width:max-content!important;padding:8px clamp(4px,1.1vw,7px)!important}
-}
-</style>
-<style id="aspirauto-mobile-drawer-style">
-@media(max-width:700px){
- .topbar .nav{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;min-height:82px!important;padding:9px 0!important}
- .topbar .brand{display:flex!important;align-items:center!important;gap:8px!important;min-width:0!important;flex:1 1 auto!important}
- .topbar .brand img{width:62px!important;height:54px!important;object-fit:contain!important;flex:0 0 auto!important}
- .topbar .brand span{display:inline!important;font-size:clamp(15px,4.2vw,19px)!important;white-space:nowrap!important;letter-spacing:-.4px!important}
- .topbar .nav>nav,.topbar .nav>.btn{display:none!important}
- .aspir-mobile-menu-trigger{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:48px!important;padding:0 13px!important;border:1px solid rgba(22,186,255,.48)!important;border-radius:12px!important;background:linear-gradient(115deg,rgba(22,186,255,.12),rgba(255,54,183,.12))!important;color:var(--white,#f5f7fb)!important;font-size:14px!important;font-weight:850!important;letter-spacing:.5px!important;cursor:pointer!important}
- .aspir-mobile-menu-trigger .aspir-menu-icon{display:flex!important;flex-direction:column!important;gap:5px!important;width:20px!important}
- .aspir-mobile-menu-trigger .aspir-menu-icon i{display:block!important;width:20px!important;height:2px!important;border-radius:2px!important;background:linear-gradient(90deg,#16baff,#ff36b7)!important;transition:transform .2s,opacity .2s}
- .aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:first-child{transform:translateY(7px) rotate(45deg)}.aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:nth-child(2){opacity:0}.aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:last-child{transform:translateY(-7px) rotate(-45deg)}
- .aspir-mobile-drawer{position:fixed!important;inset:0!important;z-index:99999!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important;transition:opacity .22s ease!important}
- .aspir-mobile-drawer.is-open{visibility:visible!important;pointer-events:auto!important;opacity:1!important}
- .aspir-mobile-drawer-backdrop{position:absolute!important;inset:0!important;background:var(--bg,#080a10)!important}
- .aspir-mobile-drawer-panel{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;min-width:0!important;overflow-y:auto!important;overscroll-behavior:contain!important;padding:24px 24px max(34px,env(safe-area-inset-bottom))!important;background:radial-gradient(ellipse at 12% 18%,rgba(22,186,255,.11),transparent 42%),radial-gradient(ellipse at 88% 55%,rgba(255,54,183,.09),transparent 45%),var(--bg,#080a10)!important;border:0!important;box-shadow:none!important;transform:translateX(100%)!important;transition:transform .32s cubic-bezier(.2,.8,.2,1)!important}
- .aspir-mobile-drawer.is-open .aspir-mobile-drawer-panel{transform:translateX(0)!important}
- .aspir-mobile-drawer-heading{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;margin-bottom:30px!important;padding-bottom:20px!important;border-bottom:1px solid rgba(255,255,255,.12)!important;color:var(--white,#f5f7fb)!important;font-weight:900!important;font-size:21px!important;letter-spacing:.5px!important}
- .aspir-mobile-drawer-close{display:grid!important;place-items:center!important;width:48px!important;height:48px!important;border:1px solid rgba(22,186,255,.42)!important;border-radius:13px!important;background:linear-gradient(120deg,rgba(22,186,255,.09),rgba(255,54,183,.09))!important;color:var(--white,#f5f7fb)!important;font-size:28px!important;line-height:1!important}
- .aspir-mobile-drawer-links{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:10px!important;width:100%!important}
- .aspir-mobile-drawer-links a{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:16px!important;width:100%!important;min-height:64px!important;padding:0 20px!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:13px!important;background:rgba(255,255,255,.025)!important;color:var(--white,#f5f7fb)!important;text-align:left!important;text-decoration:none!important;font-size:18px!important;font-weight:800!important;letter-spacing:.1px!important}
- .aspir-mobile-drawer-links a .aspir-nav-icon{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 25px!important;width:25px!important;height:25px!important;color:#16baff!important}
- .aspir-mobile-drawer-links a .aspir-nav-icon svg{width:23px!important;height:23px!important;display:block!important;stroke:currentColor!important;fill:none!important;stroke-width:2!important;stroke-linecap:round!important;stroke-linejoin:round!important}
- .aspir-mobile-drawer-links a[aria-current=page]{border-color:rgba(22,186,255,.58)!important;background:linear-gradient(105deg,rgba(22,186,255,.15),rgba(255,54,183,.11))!important;box-shadow:inset 4px 0 #16baff,0 5px 22px rgba(22,186,255,.08)!important}
- .aspir-mobile-drawer-links a[aria-current=page] .aspir-nav-icon{color:#ff63c2!important}
- .aspir-mobile-drawer-cta{display:flex!important;align-items:center!important;justify-content:center!important;min-height:62px!important;margin-top:24px!important;padding:0 16px!important;border-radius:13px!important;background:linear-gradient(105deg,#16baff,#6878ff,#ff36b7)!important;color:#07111a!important;text-decoration:none!important;font-weight:900!important;font-size:17px!important;box-shadow:0 8px 28px rgba(22,186,255,.16)!important}
- body.aspir-menu-open{overflow:hidden!important}
-}
-@media(min-width:701px){.aspir-mobile-menu-trigger,.aspir-mobile-drawer{display:none!important}}
-@media(prefers-reduced-motion:reduce){.aspir-mobile-drawer,.aspir-mobile-drawer-panel,.aspir-mobile-menu-trigger .aspir-menu-icon i{transition:none!important}}
-</style>
-<style id="aspirauto-nav-cartes-cadeaux-label">
-/* Libellé long du lien Cadeaux & Fidélité : équilibre la navigation sans modifier les autres liens */
-@media (min-width:901px){
-  .topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{
-    flex:0 1 116px!important;
-    width:116px!important;
-    max-width:116px!important;
-    padding:9px 5px!important;
-    font-size:10.5px!important;
-    line-height:1.18!important;
-    text-align:center!important;
-    white-space:normal!important;
-    text-wrap:balance;
-  }
-}
-@media (min-width:1200px){
-  .topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{
-    flex-basis:128px!important;width:128px!important;max-width:128px!important;
-    font-size:11px!important;padding-inline:7px!important;
-  }
-}
-@media (max-width:900px){
-  .aspir-mobile-drawer-links a[href="cartes-cadeaux-fidelite.html"]{font-size:16px!important;letter-spacing:0!important}
-}
-</style>
+<link rel="stylesheet" href="/assets/css/shared/shared-11.css">
+<link rel="stylesheet" href="/assets/css/shared/shared-10.css">
+<link rel="stylesheet" href="/assets/css/shared/shared-12.css">
 
-<style id="aspirauto-desktop-nav-18px-test">
-/* Test : agrandir toute la navigation ordinateur uniquement. Le mobile reste strictement inchangé. */
-@media (min-width:901px){
-  .topbar nav[aria-label="Navigation principale"]{font-size:18px!important;}
-  .topbar nav[aria-label="Navigation principale"] a{font-size:18px!important;}
-  .topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{
-    flex:0 1 150px!important;width:150px!important;max-width:150px!important;
-    padding:9px 6px!important;font-size:18px!important;line-height:1.15!important;
-    text-align:center!important;white-space:normal!important;text-wrap:balance;
-  }
-}
-</style>
+<link rel="stylesheet" href="/assets/css/shared/shared-14.css">
 </head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html" aria-label="ASPIR'AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html">Avis</a><a href="galerie.html">Galerie</a><a href="cartes-cadeaux-fidelite.html">Cadeaux &amp; Fidélité</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
 <main><section class="hero"><span class="eyebrow">Aide & informations</span><h1>CENTRE <em>D’AIDE</em></h1><p class="intro">Des réponses simples à vos questions sur les prestations, les tarifs, les véhicules et les rendez-vous ASPIR’AUTO.</p><div class="search"><label for="faq-search">Une question ?</label><input id="faq-search" type="search" placeholder="Rechercher dans la FAQ…" autocomplete="off"><p class="hint">Recherche instantanée dans les questions et les réponses.</p></div><nav class="pills" aria-label="Accès aux catégories"><a href="#prestations">Prestations & nettoyage</a><a href="#tarifs">Tarifs & véhicules</a><a href="#rendez-vous">Rendez-vous</a><a href="#pratique">Informations pratiques</a><a href="#cartes-cadeaux">Cartes cadeaux</a><a href="#fidelite">Fidélité</a></nav></section>
