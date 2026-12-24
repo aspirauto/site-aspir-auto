@@ -136,101 +136,11 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 @keyframes aspir-nav-shine{0%,55%{left:-35%;opacity:0}65%{opacity:.9}88%,100%{left:130%;opacity:0}}
 @media(prefers-reduced-motion:reduce){.topbar nav a,.topbar .btn{transition:none;animation:none!important}.topbar .btn:after{display:none}}
 
-</style><style>nav a[aria-current="page"]{color:#fff;background:#1b2635;border-radius:8px}.page-main{min-height:55vh}@media(max-width:900px){.page-main{padding-bottom:30px}}</style><style>
-.site-footer{position:relative;margin-top:70px;padding:26px 0 0;background:#080b10;border-top:1px solid #25313d;color:#e8edf4;overflow:hidden}
-.site-footer:before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,#16baff,#5968a5 50%,#ed4bad)}
-.footer-topline{display:flex;align-items:center;justify-content:center;gap:22px;padding:0 16px 30px;color:#eaf4fb;font-size:.78rem;letter-spacing:.13em;text-align:center}
-.footer-topline span{color:#16baff}
-.footer-topline:before,.footer-topline:after{content:"";width:min(13vw,130px);height:1px;background:linear-gradient(90deg,transparent,#53728a)}
-.footer-topline:after{transform:rotate(180deg)}
-.footer-grid{display:grid;grid-template-columns:1.35fr 1fr 1.15fr 1fr;gap:0;padding:8px 0 38px}
-.footer-brand,.footer-column{padding:0 28px}
-.footer-brand{padding-left:0}
-.footer-column{border-left:1px solid #27313b;display:flex;flex-direction:column;gap:12px}
-.footer-logo img{display:block;width:125px;height:50px;object-fit:contain;object-position:left center}
-.footer-brand p{max-width:330px;color:#b8c2ce;font-size:.9rem;line-height:1.8;margin:14px 0 18px}
-.footer-social a{display:grid;place-items:center;width:46px;height:46px;color:#dcecff;text-decoration:none;border:1px solid transparent;border-radius:11px;background:linear-gradient(#101720,#101720) padding-box,linear-gradient(135deg,#16baff,#5968a5 52%,#ed4bad) border-box;box-shadow:0 0 18px #16baff12;transition:.2s}
-.footer-social a:hover{color:#fff;transform:translateY(-2px);box-shadow:0 0 22px #ed4bad30}
-.footer-social svg{width:21px;height:21px;display:block}
-.footer-carnetwash span{font-size:21px;font-weight:800;line-height:1;background:linear-gradient(135deg,#16baff 5%,#8a6de0 55%,#ed4bad 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.footer-column h3{margin:5px 0 7px;color:#eaf4fb;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase}
-.footer-column a{position:relative;color:#c5ced8;text-decoration:none;font-size:.88rem;line-height:1.45;transition:color .2s}
-.footer-column a:before{content:"›";color:#16baff;font-weight:800;margin-right:10px}
-.footer-bottom{border-top:1px solid #26333e;padding:17px 0 20px;display:flex;justify-content:space-between;gap:16px;color:#9daab7;font-size:.76rem}
-@media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr;row-gap:30px}.footer-brand{padding-left:22px}.footer-column:nth-child(3){border-left:0;padding-left:22px}}
-@media(max-width:560px){.site-footer{margin-top:48px}.footer-topline{font-size:.68rem;letter-spacing:.08em;gap:10px;padding-bottom:22px}.footer-grid{grid-template-columns:1fr;gap:24px;padding-bottom:28px}.footer-brand,.footer-column{padding:0 20px;border-left:0}.footer-logo img{width:125px;height:50px}.footer-brand p{max-width:100%}.footer-column{gap:10px}.footer-column h3{margin-bottom:3px}.footer-bottom{padding:15px 20px 20px;flex-direction:column;gap:7px}}
-</style>
-<style>
-/* Navigation principale : onglets plus grands et plus lisibles */
-.topbar nav{gap:clamp(12px,1.7vw,26px)!important;font-size:15px!important;font-weight:800!important;letter-spacing:.35px!important}
-.topbar nav a{display:inline-flex;align-items:center;justify-content:center;padding:14px 17px!important;border-radius:9px;white-space:nowrap}
-@media(max-width:900px){.topbar nav{font-size:14px!important;gap:10px!important}.topbar nav a{padding:12px 14px!important}}
-@media(max-width:560px){.topbar nav{font-size:13px!important;gap:6px!important}.topbar nav a{padding:10px 11px!important}}
-</style>
+</style><style>nav a[aria-current="page"]{color:#fff;background:#1b2635;border-radius:8px}.page-main{min-height:55vh}@media(max-width:900px){.page-main{padding-bottom:30px}}</style><link rel="stylesheet" href="/assets/css/shared/shared-03.css">
+<link rel="stylesheet" href="/assets/css/shared/shared-12.css">
 
-<style id="mobile-header-layout-fix">
-/* Mobile uniquement : logo centré et navigation complète sans défilement horizontal. */
-@media (max-width: 700px) {
-  .topbar .nav { position:relative!important; display:flex!important; flex-wrap:wrap!important; align-items:center!important; justify-content:flex-end!important; row-gap:12px!important; padding:14px 14px 12px!important; }
-  .topbar .brand { position:absolute!important; left:50%!important; top:12px!important; transform:translateX(-50%)!important; margin:0!important; display:flex!important; align-items:center!important; justify-content:center!important; }
-  .topbar .brand img { display:block!important; width:112px!important; height:66px!important; object-fit:contain!important; }
-  .topbar .brand span { display:none!important; }
-  .topbar .btn { margin-left:auto!important; position:relative!important; z-index:1!important; font-size:12px!important; padding:11px 13px!important; white-space:nowrap!important; }
-  .topbar nav { order:3!important; flex:0 0 100%!important; width:100%!important; min-width:0!important; display:grid!important; grid-template-columns:repeat(5,minmax(0,1fr))!important; align-items:stretch!important; justify-content:stretch!important; gap:4px!important; overflow:visible!important; overflow-x:visible!important; padding:78px 0 0!important; margin:0!important; }
-  .topbar nav a { min-width:0!important; width:100%!important; display:flex!important; align-items:center!important; justify-content:center!important; padding:10px 2px!important; font-size:clamp(10px,2.7vw,13px)!important; line-height:1.15!important; letter-spacing:-.25px!important; text-align:center!important; white-space:nowrap!important; }
-}
-@media (max-width:380px) {
-  .topbar .nav { padding-left:9px!important; padding-right:9px!important; }
-  .topbar nav { gap:2px!important; }
-  .topbar nav a { font-size:10px!important; padding-left:0!important; padding-right:0!important; }
-  .topbar .brand img { width:100px!important; }
-  .topbar .btn { font-size:11px!important; padding:10px 10px!important; }
-}
-</style>
-<style id="mobile-header-final-fix">
-/* En-tête mobile compact : logo centré indépendamment du bouton, navigation sur une seule ligne. */
-@media (max-width:700px){
- .topbar .nav{
-  width:94%!important; height:auto!important; min-height:0!important;
-  display:grid!important; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;
-  grid-template-rows:auto auto!important; align-items:center!important;
-  justify-content:stretch!important; column-gap:4px!important; row-gap:9px!important;
-  padding:10px 0 9px!important;
- }
- .topbar .brand{
-  position:static!important; grid-column:2!important; grid-row:1!important;
-  justify-self:center!important; align-self:center!important; transform:none!important;
-  margin:0!important; display:flex!important; width:max-content!important;
- }
- .topbar .brand img{display:block!important;width:100px!important;height:58px!important;object-fit:contain!important}
- .topbar .btn{
-  grid-column:3!important;grid-row:1!important;justify-self:end!important;
-  align-self:center!important;position:static!important;margin:0!important;
-  z-index:1!important;font-size:clamp(10px,2.9vw,12px)!important;
-  line-height:1.15!important;padding:10px 11px!important;white-space:nowrap!important;
- }
- .topbar nav{
-  grid-column:1/-1!important;grid-row:2!important;order:initial!important;
-  display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;
-  flex:none!important;width:100%!important;min-width:0!important;
-  gap:3px!important;padding:0!important;margin:0!important;
-  overflow:visible!important;overflow-x:visible!important;justify-content:stretch!important;
- }
- .topbar nav a{
-  display:flex!important;align-items:center!important;justify-content:center!important;
-  width:100%!important;min-width:0!important;min-height:49px!important;
-  padding:9px 1px!important;font-size:clamp(11px,3.5vw,14px)!important;
-  font-weight:650!important;line-height:1.1!important;letter-spacing:-.2px!important;text-align:center!important;
-  white-space:nowrap!important;border-radius:10px!important;
- }
-}
-@media(max-width:380px){
- .topbar .brand img{width:88px!important;height:54px!important}
- .topbar .btn{font-size:10px!important;padding:9px 8px!important}
- .topbar nav{gap:2px!important}
- .topbar nav a{font-size:11px!important;letter-spacing:-.35px!important}
-}
-</style><style id="mobile-hero-logo-centering">
+<link rel="stylesheet" href="/assets/css/shared/shared-05.css">
+<link rel="stylesheet" href="/assets/css/shared/shared-04.css"><style id="mobile-hero-logo-centering">
 /* Sur téléphone, le visuel principal reste entièrement visible et centré. */
 @media(max-width:700px){
  .hero{padding:18px 5% 34px!important;gap:0!important;overflow:hidden!important}
@@ -245,56 +155,10 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 @media(max-width:380px){
  .hero-logo{max-width:410px!important;max-height:285px!important}
 }
-</style><style id="aspirauto-unified-footer">
-.site-footer{position:relative;margin-top:70px;padding:26px 0 0;background:#080b10;border-top:1px solid #25313d;color:#e8edf4;overflow:hidden}
-.site-footer:before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,#16baff,#5968a5 50%,#ed4bad)}
-.footer-topline{display:flex;align-items:center;justify-content:center;gap:22px;padding:0 16px 30px;color:#eaf4fb;font-size:.78rem;letter-spacing:.13em;text-align:center}
-.footer-topline span{color:#16baff}.footer-topline:before,.footer-topline:after{content:"";width:min(13vw,130px);height:1px;background:linear-gradient(90deg,transparent,#53728a)}.footer-topline:after{transform:rotate(180deg)}
-.footer-grid{display:grid;grid-template-columns:1.35fr 1fr 1.15fr 1fr;gap:0;padding:8px 0 38px}
-.footer-brand,.footer-column{padding:0 28px}.footer-brand{padding-left:0}.footer-column{border-left:1px solid #27313b;display:flex;flex-direction:column;gap:12px}
-.footer-brand-heading{display:flex;align-items:center;gap:13px;min-height:54px}.footer-logo{display:flex;align-items:center}.footer-logo img{display:block;width:62px;height:54px;object-fit:contain;object-position:center}
-.footer-brand-name{color:#f1f5fa;text-decoration:none;font-size:1.35rem;font-weight:900;letter-spacing:.025em;white-space:nowrap}
-.footer-brand p{max-width:330px;color:#b8c2ce;font-size:.9rem;line-height:1.8;margin:14px 0 18px}
-.footer-social a{display:grid;place-items:center;width:46px;height:46px;color:#dcecff;text-decoration:none;border:1px solid transparent;border-radius:11px;background:linear-gradient(#101720,#101720) padding-box,linear-gradient(135deg,#16baff,#5968a5 52%,#ed4bad) border-box;box-shadow:0 0 18px #16baff12;transition:.2s}
-.footer-social a:hover{color:#fff;transform:translateY(-2px);box-shadow:0 0 22px #ed4bad30}.footer-social svg{width:21px;height:21px;display:block}
-.footer-column h3{display:flex;align-items:center;gap:10px;margin:5px 0 7px;color:#eaf4fb;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase}
-.footer-column h3 svg{width:30px;height:30px;flex:0 0 30px;padding:6px;box-sizing:border-box;border:1px solid #327b9b;border-radius:8px;color:#35bdf5;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.footer-column a{position:relative;color:#c5ced8;text-decoration:none;font-size:.88rem;line-height:1.45;transition:color .2s}.footer-column a:before{content:"›";color:#16baff;font-weight:800;margin-right:10px}
-.footer-bottom{border-top:1px solid #26333e;padding:17px 0 20px;display:flex;justify-content:space-between;gap:16px;color:#9daab7;font-size:.76rem}
-@media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr;row-gap:30px}.footer-brand{padding-left:22px}.footer-column:nth-child(3){border-left:0;padding-left:22px}}
-@media(max-width:560px){.site-footer{margin-top:48px}.footer-topline{font-size:.68rem;letter-spacing:.08em;gap:10px;padding-bottom:22px}.footer-grid{grid-template-columns:1fr;gap:24px;padding-bottom:28px}.footer-brand,.footer-column{padding:0 20px;border-left:0}.footer-brand-heading{gap:10px}.footer-logo img{width:58px;height:50px}.footer-brand-name{font-size:1.2rem}.footer-brand p{max-width:100%}.footer-column{gap:10px}.footer-column h3{margin-bottom:3px}.footer-bottom{padding:15px 20px 20px;flex-direction:column;gap:7px}}
-</style>
-<style id="aspirauto-footer-nav-polish">
-/* Pied de page : liens plus lisibles, sans modifier sa structure. */
-.site-footer .footer-column h3{font-size:.92rem;font-weight:850}
-.site-footer .footer-column a{font-size:.96rem;font-weight:650;line-height:1.55}
-.site-footer .footer-brand p{font-size:.94rem;font-weight:500}
-.site-footer .footer-bottom{font-size:.82rem;font-weight:550}
-/* Navigation : mise en évidence premium de la page actuellement ouverte. */
-.topbar nav a[aria-current="page"],
-header nav a[aria-current="page"],
-nav[aria-label="Navigation principale"] a[aria-current="page"]{
-  color:#fff!important;
-  font-weight:900!important;
-  border:1px solid transparent!important;
-  border-radius:12px!important;
-  background:linear-gradient(#111521,#111521) padding-box,
-             linear-gradient(135deg,#16baff 0%,#6574b8 52%,#ed4bad 100%) border-box!important;
-  box-shadow:0 7px 20px rgba(0,0,0,.28),0 0 16px rgba(22,186,255,.12),inset 0 -3px 0 rgba(237,75,173,.22)!important;
-  transform:translateY(-1px);
-}
-@media(max-width:900px){
- .site-footer .footer-column a{font-size:.98rem}
- .site-footer .footer-column h3{font-size:.94rem}
-}
-</style>
+</style><link rel="stylesheet" href="/assets/css/shared/shared-02.css">
+<link rel="stylesheet" href="/assets/css/shared/shared-07.css">
 
-<style id="aspirauto-footer-social-horizontal">
-.site-footer .footer-social{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;flex-wrap:nowrap!important;width:max-content!important;max-width:100%}
-.site-footer .footer-social>a{display:grid!important;flex:0 0 46px!important;width:46px!important;height:46px!important;min-width:46px!important;place-items:center!important;margin:0!important}
-.site-footer .footer-social>a svg{display:block!important;width:21px!important;height:21px!important}
-.site-footer .footer-social .footer-carnetwash svg{width:29px!important;height:29px!important}
-</style>
+<link rel="stylesheet" href="/assets/css/shared/shared-10.css">
 
 <style id="aspirauto-reviews-horizontal">
 #avis .review-carousel{max-width:100%;overflow:hidden;position:relative;margin:0 auto;scrollbar-width:none;mask-image:linear-gradient(90deg,transparent 0,#000 2%,#000 98%,transparent 100%)}
@@ -319,116 +183,20 @@ nav[aria-label="Navigation principale"] a[aria-current="page"]{
 @media(max-width:560px){#avis .review-card{flex-basis:84vw;min-height:330px;padding:19px 16px}#avis .review-track{gap:14px}#avis .review-top{flex-direction:row;align-items:center}#avis .review-summary{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){#avis .review-track{scroll-behavior:auto}}
 </style>
-<style id="aspirauto-global-page-background">
-/* Fond extérieur bleu nuit plus visible ; aucun fond de cadre ou de section n'est ciblé. */
-html,body{background-color:#080b13!important}
-body{background-image:radial-gradient(ellipse 82% 58% at 72% -8%,rgba(22,186,255,.20),transparent 72%),radial-gradient(ellipse 48% 42% at 7% 32%,rgba(237,75,173,.065),transparent 72%)!important;background-attachment:fixed!important}
-</style>
+<link rel="stylesheet" href="/assets/css/shared/shared-13.css">
 
-<style id="aspirauto-mobile-nav-single-row">
-@media(max-width:700px){
- .topbar .nav{row-gap:7px!important}
- .topbar nav{
-  display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;
-  grid-template-rows:1fr!important;gap:0!important;
-  width:100%!important;min-width:0!important;
- }
- .topbar nav a{
-  box-sizing:border-box!important;display:flex!important;
-  align-items:center!important;justify-content:center!important;
-  width:100%!important;min-width:0!important;min-height:44px!important;
-  margin:0!important;padding:7px 1px!important;
-  font-size:clamp(10px,3.15vw,13px)!important;
-  letter-spacing:-.6px!important;white-space:nowrap!important;
-  line-height:1.1!important;
- }
- .topbar nav a[aria-current="page"]{padding-left:0!important;padding-right:0!important}
-}
-@media(max-width:360px){.topbar nav a{font-size:10px!important;letter-spacing:-.65px!important}}
-</style>
+<link rel="stylesheet" href="/assets/css/shared/shared-09.css">
 <style id="aspirauto-disable-nav-shine">
 /* Suppression du reflet blanc animé sur le bouton de réservation */
 .topbar .btn:after{content:none!important;display:none!important;animation:none!important}
 </style><link rel="manifest" href="/site.webmanifest">
 <link rel="apple-touch-icon" href="/assets/aspirauto-logo-transparent-final.png">
 
-<style id="aspirauto-mobile-nav-refinement">
-/* Navigation mobile : libellés lisibles sur une seule ligne et onglet actif ajusté au texte. */
-@media (max-width:700px){
-  .topbar nav{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;grid-template-columns:none!important;grid-template-rows:none!important;align-items:center!important;justify-content:space-between!important;gap:2px!important;width:100%!important;min-width:0!important;padding:0 0 4px!important;margin:0!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none!important;-webkit-overflow-scrolling:touch!important}
-  .topbar nav::-webkit-scrollbar{display:none!important}
-  .topbar nav a{box-sizing:border-box!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;width:auto!important;min-width:max-content!important;min-height:44px!important;margin:0!important;padding:8px clamp(4px,1.1vw,7px)!important;font-size:clamp(12px,3.2vw,14px)!important;font-weight:700!important;letter-spacing:-.25px!important;line-height:1!important;white-space:nowrap!important;border-radius:10px!important}
-  .topbar nav a[aria-current="page"]{width:auto!important;min-width:max-content!important;padding:8px clamp(4px,1.1vw,7px)!important}
-}
-</style>
-<style id="aspirauto-mobile-drawer-style">
-@media(max-width:700px){
- .topbar .nav{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;min-height:82px!important;padding:9px 0!important}
- .topbar .brand{display:flex!important;align-items:center!important;gap:8px!important;min-width:0!important;flex:1 1 auto!important}
- .topbar .brand img{width:62px!important;height:54px!important;object-fit:contain!important;flex:0 0 auto!important}
- .topbar .brand span{display:inline!important;font-size:clamp(15px,4.2vw,19px)!important;white-space:nowrap!important;letter-spacing:-.4px!important}
- .topbar .nav>nav,.topbar .nav>.btn{display:none!important}
- .aspir-mobile-menu-trigger{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:48px!important;padding:0 13px!important;border:1px solid rgba(22,186,255,.48)!important;border-radius:12px!important;background:linear-gradient(115deg,rgba(22,186,255,.12),rgba(255,54,183,.12))!important;color:var(--white,#f5f7fb)!important;font-size:14px!important;font-weight:850!important;letter-spacing:.5px!important;cursor:pointer!important}
- .aspir-mobile-menu-trigger .aspir-menu-icon{display:flex!important;flex-direction:column!important;gap:5px!important;width:20px!important}
- .aspir-mobile-menu-trigger .aspir-menu-icon i{display:block!important;width:20px!important;height:2px!important;border-radius:2px!important;background:linear-gradient(90deg,#16baff,#ff36b7)!important;transition:transform .2s,opacity .2s}
- .aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:first-child{transform:translateY(7px) rotate(45deg)}.aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:nth-child(2){opacity:0}.aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:last-child{transform:translateY(-7px) rotate(-45deg)}
- .aspir-mobile-drawer{position:fixed!important;inset:0!important;z-index:99999!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important;transition:opacity .22s ease!important}
- .aspir-mobile-drawer.is-open{visibility:visible!important;pointer-events:auto!important;opacity:1!important}
- .aspir-mobile-drawer-backdrop{position:absolute!important;inset:0!important;background:var(--bg,#080a10)!important}
- .aspir-mobile-drawer-panel{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;min-width:0!important;overflow-y:auto!important;overscroll-behavior:contain!important;padding:24px 24px max(34px,env(safe-area-inset-bottom))!important;background:radial-gradient(ellipse at 12% 18%,rgba(22,186,255,.11),transparent 42%),radial-gradient(ellipse at 88% 55%,rgba(255,54,183,.09),transparent 45%),var(--bg,#080a10)!important;border:0!important;box-shadow:none!important;transform:translateX(100%)!important;transition:transform .32s cubic-bezier(.2,.8,.2,1)!important}
- .aspir-mobile-drawer.is-open .aspir-mobile-drawer-panel{transform:translateX(0)!important}
- .aspir-mobile-drawer-heading{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;margin-bottom:30px!important;padding-bottom:20px!important;border-bottom:1px solid rgba(255,255,255,.12)!important;color:var(--white,#f5f7fb)!important;font-weight:900!important;font-size:21px!important;letter-spacing:.5px!important}
- .aspir-mobile-drawer-close{display:grid!important;place-items:center!important;width:48px!important;height:48px!important;border:1px solid rgba(22,186,255,.42)!important;border-radius:13px!important;background:linear-gradient(120deg,rgba(22,186,255,.09),rgba(255,54,183,.09))!important;color:var(--white,#f5f7fb)!important;font-size:28px!important;line-height:1!important}
- .aspir-mobile-drawer-links{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:10px!important;width:100%!important}
- .aspir-mobile-drawer-links a{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:16px!important;width:100%!important;min-height:64px!important;padding:0 20px!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:13px!important;background:rgba(255,255,255,.025)!important;color:var(--white,#f5f7fb)!important;text-align:left!important;text-decoration:none!important;font-size:18px!important;font-weight:800!important;letter-spacing:.1px!important}
- .aspir-mobile-drawer-links a .aspir-nav-icon{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 25px!important;width:25px!important;height:25px!important;color:#16baff!important}
- .aspir-mobile-drawer-links a .aspir-nav-icon svg{width:23px!important;height:23px!important;display:block!important;stroke:currentColor!important;fill:none!important;stroke-width:2!important;stroke-linecap:round!important;stroke-linejoin:round!important}
- .aspir-mobile-drawer-links a[aria-current=page]{border-color:rgba(22,186,255,.58)!important;background:linear-gradient(105deg,rgba(22,186,255,.15),rgba(255,54,183,.11))!important;box-shadow:inset 4px 0 #16baff,0 5px 22px rgba(22,186,255,.08)!important}
- .aspir-mobile-drawer-links a[aria-current=page] .aspir-nav-icon{color:#ff63c2!important}
- .aspir-mobile-drawer-cta{display:flex!important;align-items:center!important;justify-content:center!important;min-height:62px!important;margin-top:24px!important;padding:0 16px!important;border-radius:13px!important;background:linear-gradient(105deg,#16baff,#6878ff,#ff36b7)!important;color:#07111a!important;text-decoration:none!important;font-weight:900!important;font-size:17px!important;box-shadow:0 8px 28px rgba(22,186,255,.16)!important}
- body.aspir-menu-open{overflow:hidden!important}
-}
-@media(min-width:701px){.aspir-mobile-menu-trigger,.aspir-mobile-drawer{display:none!important}}
-@media(prefers-reduced-motion:reduce){.aspir-mobile-drawer,.aspir-mobile-drawer-panel,.aspir-mobile-menu-trigger .aspir-menu-icon i{transition:none!important}}
-</style>
-<style id="aspirauto-nav-cartes-cadeaux-label">
-/* Libellé long du lien Cadeaux & Fidélité : équilibre la navigation sans modifier les autres liens */
-@media (min-width:901px){
-  .topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{
-    flex:0 1 116px!important;
-    width:116px!important;
-    max-width:116px!important;
-    padding:9px 5px!important;
-    font-size:10.5px!important;
-    line-height:1.18!important;
-    text-align:center!important;
-    white-space:normal!important;
-    text-wrap:balance;
-  }
-}
-@media (min-width:1200px){
-  .topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{
-    flex-basis:128px!important;width:128px!important;max-width:128px!important;
-    font-size:11px!important;padding-inline:7px!important;
-  }
-}
-@media (max-width:900px){
-  .aspir-mobile-drawer-links a[href="cartes-cadeaux-fidelite.html"]{font-size:16px!important;letter-spacing:0!important}
-}
-</style>
+<link rel="stylesheet" href="/assets/css/shared/shared-06.css">
+<link rel="stylesheet" href="/assets/css/shared/shared-01.css">
+<link rel="stylesheet" href="/assets/css/shared/shared-08.css">
 
-<style id="aspirauto-desktop-nav-18px-test">
-/* Test : agrandir toute la navigation ordinateur uniquement. Le mobile reste strictement inchangé. */
-@media (min-width:901px){
-  .topbar nav[aria-label="Navigation principale"]{font-size:18px!important;}
-  .topbar nav[aria-label="Navigation principale"] a{font-size:18px!important;}
-  .topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{
-    flex:0 1 150px!important;width:150px!important;max-width:150px!important;
-    padding:9px 6px!important;font-size:18px!important;line-height:1.15!important;
-    text-align:center!important;white-space:normal!important;text-wrap:balance;
-  }
-}
-</style>
+<link rel="stylesheet" href="/assets/css/shared/shared-11.css">
 </head><header class="topbar"><div class="wrap nav"><a class="brand" href="#accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO" decoding="async"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html">Avis</a><a href="galerie.html">Galerie</a><a href="cartes-cadeaux-fidelite.html">Cadeaux &amp; Fidélité</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="page-main"><section class="wrap hero" id="accueil"><div><span class="eyebrow">Nettoyage automobile · Escales</span><h1>Votre voiture mérite<br><em>un vrai coup d'éclat.</em></h1><p class="lead">ASPIR'AUTO prend soin de votre véhicule avec des formules de nettoyage adaptées à vos besoins. Retrouvez un intérieur propre, soigné et agréable.</p><div class="actions"><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a><a class="btn secondary" href="tarifs.html">Découvrir les tarifs</a></div></div><div class="hero-visual"><img class="hero-logo" src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo ASPIR'AUTO, nettoyage automobile" decoding="async" fetchpriority="high"><div class="hero-tag">Un intérieur propre, <strong>ça change tout.</strong></div></div></section>
 <section class="home-highlights"><div class="wrap"><div class="home-highlight-grid">
 <article class="home-highlight"><span class="home-highlight-icon">✦</span><div><strong>Un nettoyage soigné</strong><p>Chaque détail compte pour retrouver un intérieur propre et agréable.</p></div></article>
