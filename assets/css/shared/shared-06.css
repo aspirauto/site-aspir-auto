@@ -1,0 +1,22 @@
+/* Pied de page : liens plus lisibles, sans modifier sa structure. */
+.site-footer .footer-column h3{font-size:.92rem;font-weight:850}
+.site-footer .footer-column a{font-size:.96rem;font-weight:650;line-height:1.55}
+.site-footer .footer-brand p{font-size:.94rem;font-weight:500}
+.site-footer .footer-bottom{font-size:.82rem;font-weight:550}
+/* Navigation : mise en évidence premium de la page actuellement ouverte. */
+.topbar nav a[aria-current="page"],
+header nav a[aria-current="page"],
+nav[aria-label="Navigation principale"] a[aria-current="page"]{
+  color:#fff!important;
+  font-weight:900!important;
+  border:1px solid transparent!important;
+  border-radius:12px!important;
+  background:linear-gradient(#111521,#111521) padding-box,
+             linear-gradient(135deg,#16baff 0%,#6574b8 52%,#ed4bad 100%) border-box!important;
+  box-shadow:0 7px 20px rgba(0,0,0,.28),0 0 16px rgba(22,186,255,.12),inset 0 -3px 0 rgba(237,75,173,.22)!important;
+  transform:translateY(-1px);
+}
+@media(max-width:900px){
+ .site-footer .footer-column a{font-size:.98rem}
+ .site-footer .footer-column h3{font-size:.94rem}
+}
