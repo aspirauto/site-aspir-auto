@@ -64,3 +64,6 @@ Le site est servi comme un ensemble de fichiers HTML statiques et le déploiemen
 
 ## Limite de la mutualisation HTML
 Le modèle `templates/page-template.html` sert de guide de structure et de copie de départ. Il ne génère pas automatiquement les pages et ne garantit pas à lui seul un en-tête ou pied de page unique à modifier en un seul endroit. Pour cette mutualisation HTML complète, un système de compilation de templates doit être conçu et testé séparément avant d'être activé. Ne pas introduire une injection JavaScript client pour simuler cette mutualisation.
+
+## Précaution sur le modèle de nouvelle page
+Le modèle vierge charge uniquement `common.css`. Les feuilles `shared-XX.css` sont des extractions historiques utilisées par les pages sources concernées ; certaines contiennent des variantes de navigation, des ajustements desktop/mobile et des règles explicitement marquées comme tests. Ne pas les charger toutes par défaut dans une nouvelle page. Ajouter uniquement les feuilles communes qui auront été validées comme composants génériques.
