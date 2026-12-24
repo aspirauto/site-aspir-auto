@@ -1,0 +1,39 @@
+{
+  "result": {
+    "id": "74394c45-3d01-43c6-a599-05f8766b0ac3",
+    "number": 20,
+    "metadata": {
+      "created_on": "2026-12-23T14:09:03.959679Z",
+      "source": "api",
+      "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+      "author_email": "aspirauto11@gmail.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/triggered_by": "upload"
+    },
+    "resources": {
+      "script": {
+        "etag": "3abe408ed525491022efa0f012da0de372fb262d210ef4daf19e6554d7b9ef78",
+        "handlers": [
+          "fetch"
+        ],
+        "last_deployed_from": "api"
+      },
+      "script_runtime": {
+        "compatibility_date": "2026-12-22",
+        "usage_model": "standard"
+      },
+      "bindings": [
+        {
+          "bucket_name": "aspirauto-galerie",
+          "name": "GALLERY_BUCKET",
+          "type": "r2_bucket"
+        }
+      ]
+    }
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}
