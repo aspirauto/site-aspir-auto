@@ -1,0 +1,1060 @@
+{
+  "worker": "aspirauto-gallery-admin",
+  "captured_at": "2026-12-24",
+  "source": "Cloudflare Workers API live export",
+  "note": "Exact deployed module and non-secret settings. Secret values are intentionally not exported.",
+  "settings": {
+    "result": {
+      "placement": {},
+      "compatibility_date": "",
+      "compatibility_flags": [],
+      "usage_model": "standard",
+      "tags": [],
+      "tail_consumers": [],
+      "logpush": false,
+      "annotations": {
+        "workers/message": "Retrait du comparateur de la page admin",
+        "workers/triggered_by": "version_upload"
+      },
+      "bindings": [
+        {
+          "bucket_name": "aspirauto-galerie",
+          "name": "GALLERY_BUCKET",
+          "type": "r2_bucket"
+        }
+      ]
+    },
+    "success": true,
+    "errors": [],
+    "messages": []
+  },
+  "versions": {
+    "result": {
+      "items": [
+        {
+          "id": "87ba9143-1504-4719-9631-3c8ef23ef580",
+          "number": 30,
+          "metadata": {
+            "created_on": "2026-12-24T10:55:36.630163Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/message": "Retrait du comparateur de la page admin",
+            "workers/triggered_by": "version_upload"
+          }
+        },
+        {
+          "id": "19e01338-da39-4898-99c7-e8ad110515c0",
+          "number": 29,
+          "metadata": {
+            "created_on": "2026-12-23T15:20:20.016912Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "2f9feb23-f34f-43af-9cfc-cabf0524a76b",
+          "number": 28,
+          "metadata": {
+            "created_on": "2026-12-23T15:17:32.552142Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "189d1ead-45c6-4845-848d-50b7ce3627f7",
+          "number": 27,
+          "metadata": {
+            "created_on": "2026-12-23T15:06:17.054969Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "1fecafa7-bfdd-481b-95c3-726e969d3cbc",
+          "number": 26,
+          "metadata": {
+            "created_on": "2026-12-23T15:02:32.161637Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "1976b128-5673-4393-81cc-2e9bea620ab7",
+          "number": 25,
+          "metadata": {
+            "created_on": "2026-12-23T15:00:28.077558Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "0a6581a4-5d8e-434d-b023-d57c85e36ffa",
+          "number": 24,
+          "metadata": {
+            "created_on": "2026-12-23T14:51:22.406657Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "b4ed0802-e937-4f74-8b57-cb9cae20b1b9",
+          "number": 23,
+          "metadata": {
+            "created_on": "2026-12-23T14:48:09.274118Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "943c2310-3822-42ff-baf1-ad8e82e6389f",
+          "number": 22,
+          "metadata": {
+            "created_on": "2026-12-23T14:36:07.68043Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "ae06dc97-136c-4908-b128-0cfeb08acd91",
+          "number": 21,
+          "metadata": {
+            "created_on": "2026-12-23T14:33:31.396961Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "74394c45-3d01-43c6-a599-05f8766b0ac3",
+          "number": 20,
+          "metadata": {
+            "created_on": "2026-12-23T14:09:03.959679Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "0a6fa0dc-3be1-48dd-b10b-d632d8e5c5c4",
+          "number": 19,
+          "metadata": {
+            "created_on": "2026-12-23T14:00:26.042352Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "c32298ea-3a5d-465d-a6bc-b9063d8aa4cd",
+          "number": 18,
+          "metadata": {
+            "created_on": "2026-12-23T13:37:49.458288Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "49a3b570-d0c8-4244-9f54-43d358a455fa",
+          "number": 17,
+          "metadata": {
+            "created_on": "2026-12-23T13:14:18.434108Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "57145673-6df7-4381-a35f-7e1cc07f1528",
+          "number": 16,
+          "metadata": {
+            "created_on": "2026-12-23T13:12:45.812072Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "5181b092-3530-44b3-8aa5-e512144e916d",
+          "number": 15,
+          "metadata": {
+            "created_on": "2026-12-19T16:35:41.513865Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "4ee3abc5-c692-45bd-80c3-71180409654d",
+          "number": 14,
+          "metadata": {
+            "created_on": "2026-12-19T16:24:15.728201Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "5c3b03aa-a749-4dce-b571-6af5cc93c95f",
+          "number": 13,
+          "metadata": {
+            "created_on": "2026-12-19T16:21:50.868601Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "31a2bb82-f9a9-4557-ae27-c85e3d7dca02",
+          "number": 12,
+          "metadata": {
+            "created_on": "2026-12-19T16:05:00.405483Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "02269845-872b-4d98-ac0d-b5170732fcd0",
+          "number": 11,
+          "metadata": {
+            "created_on": "2026-12-19T16:01:08.773016Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "7380631d-2ac8-40b2-8e41-2df84fe57aa1",
+          "number": 10,
+          "metadata": {
+            "created_on": "2026-12-19T15:58:15.799596Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "8bf6ba42-ca39-40c7-9b15-5822061b1289",
+          "number": 9,
+          "metadata": {
+            "created_on": "2026-12-19T15:53:33.048588Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "1225c5ff-b60e-4276-87c4-5dcfdc9df125",
+          "number": 8,
+          "metadata": {
+            "created_on": "2026-12-19T15:51:48.823477Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "c723ec45-a879-47ea-b321-c3f8e82233f8",
+          "number": 7,
+          "metadata": {
+            "created_on": "2026-12-19T14:39:28.430562Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "c21db42e-36a5-4d31-9551-f48d8ef9c733",
+          "number": 6,
+          "metadata": {
+            "created_on": "2026-12-19T14:05:28.791127Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "742643ee-6c41-4087-a8b3-1ef77063e326",
+          "number": 5,
+          "metadata": {
+            "created_on": "2026-12-19T13:57:00.494284Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "e73e0d6b-414d-4187-ad95-5e99b2519dee",
+          "number": 4,
+          "metadata": {
+            "created_on": "2026-12-19T13:51:30.595266Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "8f5acfac-43ed-48ba-9c77-75c70fcb2023",
+          "number": 3,
+          "metadata": {
+            "created_on": "2026-12-19T13:42:25.252046Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "01262327-692b-477c-8b1e-4c7b7460f761",
+          "number": 2,
+          "metadata": {
+            "created_on": "2026-12-18T17:55:46.854482Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        },
+        {
+          "id": "ae59e90a-7d09-42ee-9090-dd6c80620dba",
+          "number": 1,
+          "metadata": {
+            "created_on": "2026-12-18T17:54:06.668759Z",
+            "source": "api",
+            "author_id": "933c3796f9b4a0d70823e208f307e6a6",
+            "author_email": "aspirauto11@gmail.com",
+            "has_preview": true
+          },
+          "annotations": {
+            "workers/triggered_by": "upload"
+          }
+        }
+      ]
+    },
+    "success": true,
+    "errors": null,
+    "messages": null,
+    "result_info": {
+      "page": 1,
+      "per_page": 100,
+      "count": 30,
+      "total_count": 30
+    }
+  },
+  "deployments": {
+    "result": {
+      "deployments": [
+        {
+          "id": "3a723419-c381-4c82-9285-32da4d9babdf",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Retrait du comparateur de la page admin",
+            "workers/triggered_by": "deployment"
+          },
+          "versions": [
+            {
+              "version_id": "87ba9143-1504-4719-9631-3c8ef23ef580",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-24T10:55:37.50086Z"
+        },
+        {
+          "id": "e220d019-64b8-4056-8956-14de3f7d77e3",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/triggered_by": "deployment"
+          },
+          "versions": [
+            {
+              "version_id": "74394c45-3d01-43c6-a599-05f8766b0ac3",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T15:25:21.040515Z"
+        },
+        {
+          "id": "a765dc8b-7db6-4239-a435-e925ee32d488",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Restauration urgente de la version stable 23 de l’administration ASPIR’AUTO.",
+            "workers/triggered_by": "deployment"
+          },
+          "versions": [
+            {
+              "version_id": "b4ed0802-e937-4f74-8b57-cb9cae20b1b9",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T15:21:50.694506Z"
+        },
+        {
+          "id": "2ada7f88-0d82-4584-b456-75e510616467",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "19e01338-da39-4898-99c7-e8ad110515c0",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T15:20:20.016912Z"
+        },
+        {
+          "id": "288a9752-91af-416f-aae7-7e6150075e9f",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "2f9feb23-f34f-43af-9cfc-cabf0524a76b",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T15:17:32.552142Z"
+        },
+        {
+          "id": "354de8b9-3075-4320-b12d-cfa153f63a11",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "189d1ead-45c6-4845-848d-50b7ce3627f7",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T15:06:17.054969Z"
+        },
+        {
+          "id": "e3d84b2b-9010-44fd-bf29-de61924f5355",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "1fecafa7-bfdd-481b-95c3-726e969d3cbc",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T15:02:32.161637Z"
+        },
+        {
+          "id": "47287180-6500-4f71-816c-91611cada16f",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "1976b128-5673-4393-81cc-2e9bea620ab7",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T15:00:28.077558Z"
+        },
+        {
+          "id": "7fc610b8-7b07-491e-9e3f-b762b33f0338",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Restauration de la version 20 de référence, antérieure aux modifications récentes de l’interface comparateur.",
+            "workers/triggered_by": "deployment"
+          },
+          "versions": [
+            {
+              "version_id": "74394c45-3d01-43c6-a599-05f8766b0ac3",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T14:55:49.438096Z"
+        },
+        {
+          "id": "5e7dc169-3396-4c95-ad3c-b01ee0b8d8db",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Restauration immédiate de la version précédente stable de l’administration ASPIR’AUTO.",
+            "workers/triggered_by": "deployment"
+          },
+          "versions": [
+            {
+              "version_id": "b4ed0802-e937-4f74-8b57-cb9cae20b1b9",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T14:54:08.627932Z"
+        },
+        {
+          "id": "d1b02963-3b52-4ee8-b3e9-e08c1bb26697",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "0a6581a4-5d8e-434d-b023-d57c85e36ffa",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T14:51:22.406657Z"
+        },
+        {
+          "id": "2c46d3fa-6226-46a9-b470-ef0ed2c5c579",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "b4ed0802-e937-4f74-8b57-cb9cae20b1b9",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T14:48:09.274118Z"
+        },
+        {
+          "id": "5446dedd-52c2-427f-9206-c4ce997e9837",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "943c2310-3822-42ff-baf1-ad8e82e6389f",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T14:36:07.68043Z"
+        },
+        {
+          "id": "a12ad4a3-f11f-43d2-9aa4-081bbe4fbf07",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "ae06dc97-136c-4908-b128-0cfeb08acd91",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T14:33:31.396961Z"
+        },
+        {
+          "id": "1cb5edd0-d462-4c52-90b2-8f7e3ceebfdd",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "74394c45-3d01-43c6-a599-05f8766b0ac3",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T14:09:03.959679Z"
+        },
+        {
+          "id": "8fffc9da-e402-40cb-9de5-387e433440d7",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "0a6fa0dc-3be1-48dd-b10b-d632d8e5c5c4",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T14:00:26.042352Z"
+        },
+        {
+          "id": "81ee50cd-e051-40df-bed5-cc5af94f7be8",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "c32298ea-3a5d-465d-a6bc-b9063d8aa4cd",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T13:37:49.458288Z"
+        },
+        {
+          "id": "2838359a-cb3f-409f-acf1-10f796541eab",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "49a3b570-d0c8-4244-9f54-43d358a455fa",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T13:14:18.434108Z"
+        },
+        {
+          "id": "397a95b6-e7c8-4a9f-900e-120e2b76986a",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "57145673-6df7-4381-a35f-7e1cc07f1528",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-23T13:12:45.812072Z"
+        },
+        {
+          "id": "d3c3e7ea-f106-4514-87ef-7fc018cc508c",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "5181b092-3530-44b3-8aa5-e512144e916d",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T16:35:41.513865Z"
+        },
+        {
+          "id": "9dba6671-27c3-4fde-9e97-0f6f732df4f0",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "4ee3abc5-c692-45bd-80c3-71180409654d",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T16:24:15.728201Z"
+        },
+        {
+          "id": "7c8f4d8a-5fcd-4d51-aa98-80d40d39305c",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "5c3b03aa-a749-4dce-b571-6af5cc93c95f",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T16:21:50.868601Z"
+        },
+        {
+          "id": "93299b7e-e3dd-48a4-9fd4-3c0c80a757ce",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "31a2bb82-f9a9-4557-ae27-c85e3d7dca02",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T16:05:00.405483Z"
+        },
+        {
+          "id": "82f08410-c663-4ea3-b5d9-818a6381d843",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "02269845-872b-4d98-ac0d-b5170732fcd0",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T16:01:08.773016Z"
+        },
+        {
+          "id": "c80e9558-3ada-4d95-a91e-83a48a64815b",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "7380631d-2ac8-40b2-8e41-2df84fe57aa1",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T15:58:15.799596Z"
+        },
+        {
+          "id": "3e903090-6327-492b-90e1-f7f1d0258ca0",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "8bf6ba42-ca39-40c7-9b15-5822061b1289",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T15:53:33.048588Z"
+        },
+        {
+          "id": "e093e755-b61f-4fed-8490-2d5307b8f47e",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "1225c5ff-b60e-4276-87c4-5dcfdc9df125",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T15:51:48.823477Z"
+        },
+        {
+          "id": "f915c25e-aa4b-4cf3-a5c6-1dbd60209f1d",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "c723ec45-a879-47ea-b321-c3f8e82233f8",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T14:39:28.430562Z"
+        },
+        {
+          "id": "3dab4dd1-7d09-436d-82a3-804fe5db4ee7",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "c21db42e-36a5-4d31-9551-f48d8ef9c733",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T14:05:28.791127Z"
+        },
+        {
+          "id": "9d21a084-a281-4b71-aeac-ac8ed776b38f",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "742643ee-6c41-4087-a8b3-1ef77063e326",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T13:57:00.494284Z"
+        },
+        {
+          "id": "620b6a82-fb61-4f7c-aa1c-2ce96a29a174",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "e73e0d6b-414d-4187-ad95-5e99b2519dee",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T13:51:30.595266Z"
+        },
+        {
+          "id": "487a34f8-e7cd-40bc-bc3d-32d550dd69b4",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "8f5acfac-43ed-48ba-9c77-75c70fcb2023",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-19T13:42:25.252046Z"
+        },
+        {
+          "id": "a4178cc6-70df-487d-8e3f-617650865ddd",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "01262327-692b-477c-8b1e-4c7b7460f761",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-18T17:55:46.854482Z"
+        },
+        {
+          "id": "ac79040e-afb8-420b-be58-a260837018d7",
+          "source": "api",
+          "strategy": "percentage",
+          "author_email": "aspirauto11@gmail.com",
+          "annotations": {
+            "workers/message": "Automatic deployment on upload.",
+            "workers/triggered_by": "upload"
+          },
+          "versions": [
+            {
+              "version_id": "ae59e90a-7d09-42ee-9090-dd6c80620dba",
+              "percentage": 100
+            }
+          ],
+          "created_on": "2026-12-18T17:54:06.668759Z"
+        }
+      ]
+    },
+    "success": true,
+    "errors": [],
+    "messages": [],
+    "result_info": {
+      "page": 1,
+      "per_page": 100,
+      "count": 34,
+      "total_count": 34,
+      "total_pages": 1
+    }
+  }
+}
