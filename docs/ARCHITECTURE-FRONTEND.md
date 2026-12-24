@@ -1,69 +1,110 @@
 # Architecture front-end ASPIR’AUTO
 
-## Référence visuelle
-La page `index.html` est la référence de l'identité visuelle : couleurs, typographies, composants, navigation et pied de page. Les pages spécialisées conservent leurs contenus et composants propres.
+## Objectif et principe
 
-## CSS partagé
-- `/assets/css/common.css` est chargé par les 12 pages HTML.
-- Il définit les variables de marque de référence et les règles de base non intrusives.
-- Les styles spécifiques restent locaux pendant la première phase de migration afin de préserver le rendu.
-- Les variables locales historiques peuvent encore surcharger les valeurs de référence : elles devront être harmonisées après comparaison visuelle page par page.
+Les pages sources restent des fichiers HTML lisibles dans le dépôt. Le menu, l'en-tête, le pied de page et le script du menu mobile sont désormais maintenus dans une source unique, puis intégrés au moment du build.
 
-## Création d'une nouvelle page
-1. Copier `templates/page-template.html`.
-2. Renseigner le titre, la description, l'URL canonique et le H1.
-3. Conserver la navigation et le pied de page issus de la référence.
-4. Ajouter les styles spécifiques uniquement si nécessaire.
-5. Ajouter la page au menu, au pied de page et au sitemap si elle doit être publique.
-6. Tester ordinateur, mobile, liens, accessibilité de base et SEO avant fusion.
+Le navigateur reçoit des fichiers HTML complets et statiques : aucun header/footer n'est injecté après le chargement par JavaScript. Le SEO, les liens, l'accessibilité et le rendu initial restent donc portés par le HTML généré.
 
-## Règles de maintenance
-- Ne pas dupliquer les règles globales si elles existent dans `assets/css/common.css`.
-- Ne pas modifier les tarifs, textes métier, avis, galerie dynamique ou administration sans demande explicite.
-- Toute modification commune doit être testée sur les 12 pages.
-- Garder les scripts fonctionnels existants propres à chaque page.
-- Ne pas publier directement depuis une branche de travail : passer par une Pull Request et vérifier le build Cloudflare.
+## Sources communes
 
-## Portée de cette première étape
-Cette première livraison met en place le point d'entrée CSS commun et un modèle de page standard. Elle ne constitue pas encore une extraction complète des blocs CSS répétés : cette migration doit être réalisée progressivement avec des comparaisons visuelles pour éviter les régressions.
+- `templates/partials/header.html` : en-tête et navigation desktop.
+- `templates/partials/footer.html` : pied de page officiel.
+- `assets/js/mobile-menu.js` : comportement commun du menu mobile.
+- `assets/css/common.css` : variables de marque et règles CSS de base.
+- `assets/css/components/` : styles partagés et variantes de composants.
+- `scripts/site-config.mjs` : liste des pages publiques et correspondance des liens actifs.
+- `scripts/build-site.mjs` : génération des pages statiques dans `dist/`.
+- `scripts/validate-site.mjs` : contrôles bloquants avant déploiement.
+- `package.json` : commande de build et version Wrangler fixée à 4.135.0.
 
-## Règle impérative : ordinateur et téléphone
-Le rendu mobile n'est pas une réduction du rendu ordinateur. Il peut avoir une disposition et une navigation différentes, à condition de conserver la même identité visuelle et les mêmes fonctionnalités.
+Les pages sources contiennent trois marqueurs : `ASPIR:AUTO:HEADER`, `ASPIR:AUTO:FOOTER` et `ASPIR:AUTO:MOBILE-SCRIPT`. Le build les remplace par les fragments officiels. La navigation active est calculée à partir de `NAV_ACTIVE_BY_PAGE`. La page `deposer-un-avis.html` active le lien « Avis ».
 
-### Ordinateur
-- Conserver la disposition desktop de la page de référence : en-tête, navigation, bouton de rendez-vous, grilles et pied de page.
-- Ne pas appliquer les règles mobiles en dehors de leurs points de rupture.
+## Architecture CSS
 
-### Téléphone
-- Conserver le comportement mobile existant et validé, y compris le menu mobile dédié lorsqu'il existe.
-- Vérifier les largeurs 320, 360, 390 et 430 px, les débordements horizontaux, les tailles tactiles, les espacements et la lisibilité.
-- Les grilles peuvent passer en une colonne, les éléments de navigation peuvent changer de disposition et les boutons peuvent prendre toute la largeur si le design actuel le prévoit.
-- Ne jamais supprimer une fonction mobile pour simplifier le CSS desktop.
+- `common.css` reste la base légère : variables, reset et règles neutres.
+- Les styles partagés sont rangés dans `components/` avec des noms explicites.
+- Les styles qui ne sont pas strictement identiques restent propres à leurs pages.
+- Les anciennes feuilles `shared-01.css` à `shared-15.css` ont été renommées selon leur fonction.
+- Les doublons stricts de fond de page et de navigation desktop expérimentale ont été regroupés.
+- Les blocs CSS répétés identiques ont été externalisés en conservant leur position dans l'ordre de chargement.
+- Les variantes mobiles, corrections locales et styles expérimentaux restent séparés : ne pas les charger globalement sans contrôle visuel.
 
-### Validation responsive obligatoire
-Pour chaque page migrée, comparer avant/après sur au moins un écran desktop et un écran mobile, puis contrôler les points de rupture. Une page n'est pas considérée validée si seul le rendu desktop a été contrôlé.
+Le fichier `navigation-desktop-large-experiment.css` conserve explicitement son statut expérimental ; il ne doit pas devenir le style par défaut du modèle.
 
-## Limite de l'architecture actuelle
-Le site est servi comme un ensemble de fichiers HTML statiques et le déploiement actuel lance directement `npx wrangler deploy`. Une feuille CSS commune peut centraliser les styles, mais elle ne mutualise pas automatiquement le HTML de l'en-tête et du pied de page. Pour partager réellement ces fragments HTML sans copier-coller, il faudra introduire un mécanisme de génération au moment du build (par exemple des templates compilés) et adapter la commande de build. Cette évolution doit être testée à part avant d'être activée en production ; ne pas utiliser une injection JavaScript côté navigateur comme substitut par défaut, car elle peut dégrader l'affichage initial, l'accessibilité et le référencement.
+## Build statique et Cloudflare
 
-## État de la migration CSS (branche architecture/css-commun)
-- Les 12 pages HTML chargent `/assets/css/common.css`.
-- Les blocs CSS strictement identiques repérés sur plusieurs pages ont été extraits dans `/assets/css/shared/shared-01.css` à `shared-15.css`.
-- Les références aux feuilles partagées sont insérées à l'emplacement des anciens blocs pour préserver l'ordre de cascade existant autant que possible.
-- Les styles spécifiques et les blocs locaux non identiques restent dans chaque page. Ils ne doivent pas être supprimés simplement parce qu'ils se ressemblent.
-- Le fichier `common.css` constitue actuellement une base commune légère (variables de marque et règles neutres), pas encore un remplacement intégral de tous les styles locaux.
+Le dépôt conserve les sources à la racine, mais Cloudflare Workers Assets doit servir uniquement `./dist`.
 
-## Validation avant fusion obligatoire
-1. Vérifier que les 15 feuilles partagées existent et que chaque référence HTML pointe vers un fichier existant.
-2. Comparer les 12 pages avec la version de `main` sur ordinateur et téléphone.
-3. Vérifier les points de rupture mobiles, en particulier le menu mobile dédié, les grilles, le pied de page et les boutons.
-4. Tester les interactions : navigation, rendez-vous CarnetWash, avis, galerie et comparateur, formulaire/contact, ainsi que l'administration.
-5. Contrôler les erreurs console et les ressources CSS en échec.
-6. Confirmer que les tarifs, avis originaux, textes, URLs et métadonnées n'ont pas changé.
-7. Ne fusionner et ne déployer qu'après ces contrôles. En l'absence de prévisualisation isolée fiable, ne pas annoncer que les tests visuels sont passés.
+Le build copie explicitement :
+- les 12 pages HTML générées ;
+- `robots.txt`, `sitemap.xml` et `site.webmanifest` ;
+- le dossier public `assets/`.
 
-## Limite de la mutualisation HTML
-Le modèle `templates/page-template.html` sert de guide de structure et de copie de départ. Il ne génère pas automatiquement les pages et ne garantit pas à lui seul un en-tête ou pied de page unique à modifier en un seul endroit. Pour cette mutualisation HTML complète, un système de compilation de templates doit être conçu et testé séparément avant d'être activé. Ne pas introduire une injection JavaScript client pour simuler cette mutualisation.
+Il n'inclut pas `archives/`, `docs/`, `templates/`, `scripts/`, `README.md`, `package.json`, `wrangler.jsonc` ou les fichiers de configuration internes. Cela évite de publier les archives et documents de maintenance comme ressources du site.
 
-## Précaution sur le modèle de nouvelle page
-Le modèle vierge charge uniquement `common.css`. Les feuilles `shared-XX.css` sont des extractions historiques utilisées par les pages sources concernées ; certaines contiennent des variantes de navigation, des ajustements desktop/mobile et des règles explicitement marquées comme tests. Ne pas les charger toutes par défaut dans une nouvelle page. Ajouter uniquement les feuilles communes qui auront été validées comme composants génériques.
+Commande à exécuter dans Workers Builds, pour la production et les previews :
+
+```sh
+npm run build
+```
+
+La commande de déploiement reste `npx wrangler deploy`. La commande Preview reste `npx wrangler preview`. Wrangler est fixé à `4.135.0` dans `package.json`, version minimale documentée pour que la commande Preview transmette son URL à Workers Builds.
+
+**Prérequis de publication :** le build command Workers Builds est actuellement vide. Il doit être configuré sur `npm run build` pour la production et les previews avant le premier push de cette architecture. Aucun changement de cette configuration ni aucun déploiement n'est effectué dans la préparation actuelle.
+
+Ne pas définir simultanément un build CI Workers Builds et `build.command` dans Wrangler : Cloudflare précise que cela peut lancer le build deux fois.
+
+Le dossier `dist/` est généré et ignoré par Git. Il ne doit pas être édité manuellement ni commité.
+
+## Ajouter une page
+
+1. Copier `templates/page-template.html` vers un nouveau fichier HTML à la racine.
+2. Remplacer les placeholders de titre, description, canonical, H1 et contenu.
+3. Conserver les trois marqueurs de layout.
+4. Ajouter le nom du fichier à `PAGES` dans `scripts/site-config.mjs`.
+5. Ajouter une entrée à `NAV_ACTIVE_BY_PAGE` uniquement si la page doit activer un lien de navigation.
+6. Ajouter les liens validés au menu/footer si nécessaire.
+7. Ajouter l'URL au sitemap.
+8. Exécuter `npm run build` avant toute publication.
+
+## Validation automatique
+
+Le validateur vérifie :
+- la présence des 12 pages attendues ;
+- un header, un footer et un script mobile générés par page ;
+- l'absence de marqueurs non remplacés et de références vers les anciens CSS ;
+- l'existence des liens et ressources locales ;
+- la présence des titres, descriptions et URL canoniques ;
+- la conservation exacte du contenu de chaque élément `main` entre source et sortie ;
+- les 12 tarifs officiels dans `tarifs.html` ;
+- la présence des pages dans le sitemap et des icônes du manifest ;
+- l'absence de fichiers internes dans `dist/`.
+
+La comparaison du contenu `main` garantit que la génération ne réécrit pas les prestations, tarifs, avis, galerie, formulaires ou contenus métier. Les 12 contenus principaux de cette branche ont également été comparés à `main` : ils sont identiques.
+
+## Contrôles qui restent obligatoires avant fusion
+
+Le validateur est un contrôle structurel, pas un test de navigateur. Il ne certifie pas le rendu visuel.
+
+Après mise à jour de la branche et génération d'une nouvelle Preview isolée, contrôler les 12 pages :
+- desktop ;
+- 320, 360, 390 et 430 px ;
+- menu mobile, header, footer, images, boutons, grilles et débordements ;
+- liens, formulaires, CarnetWash, avis, galerie et scripts propres aux pages.
+
+Contrôler également les erreurs console et réseau. Ne pas toucher aux Workers galerie/admin, au bucket R2, aux secrets, à Access, aux DNS ou à OVH pour ce chantier HTML/CSS.
+
+## État de cette préparation
+
+- Sources et branche de travail inspectées.
+- 12 pages identifiées et contenus principaux comparés à `main`.
+- En-tête, footer et script mobile préparés pour mutualisation.
+- CSS renommés et doublons stricts regroupés.
+- Générateur et validateur ajoutés.
+- `wrangler.jsonc` préparé pour servir `dist/`.
+- Build statique préparé via `npm run build`, avec Wrangler 4.135.0 fixé pour les previews.
+- Tests statiques simulés sur les 12 pages : marqueurs, navigation active, contenu `main`, tarifs et références CSS contrôlés.
+- Build réel, validation Node dans le dépôt, tests visuels Preview, fusion et déploiement restent à effectuer après autorisation de la nouvelle Preview.
+
+La production reste sur sa version actuelle tant que la PR n'est pas fusionnée et que le Worker n'a pas été redéployé.

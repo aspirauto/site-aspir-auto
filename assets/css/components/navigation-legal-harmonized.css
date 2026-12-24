@@ -1,0 +1,11 @@
+/* Navigation harmonisée avec les pages principales ASPIR’AUTO */
+.topbar nav{flex:1!important;justify-content:center!important;align-items:center!important;gap:clamp(12px,1.7vw,26px)!important;font-size:15px!important;font-weight:800!important;letter-spacing:.35px!important}
+.topbar nav a{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:14px 17px!important;font-size:inherit!important;line-height:1.2!important;white-space:nowrap!important}
+@media(max-width:900px){
+ .topbar nav{font-size:14px!important;gap:10px!important}
+ .topbar nav a{padding:12px 14px!important}
+}
+@media(max-width:560px){
+ .topbar nav{font-size:13px!important;gap:6px!important}
+ .topbar nav a{padding:10px 11px!important}
+}

@@ -143,146 +143,26 @@ footer{background:#07090d;border-top:1px solid #37313d;color:#a9a5af;padding:30p
 @media(max-width:560px){.site-footer{margin-top:48px}.footer-topline{font-size:.68rem;letter-spacing:.08em;gap:10px;padding-bottom:22px}.footer-grid{grid-template-columns:1fr;gap:24px;padding-bottom:28px}.footer-brand,.footer-column{padding:0 20px;border-left:0}.footer-logo img{width:125px;height:50px}.footer-brand p{max-width:100%}.footer-column{gap:10px}.footer-column h3{margin-bottom:3px}.footer-bottom{padding:15px 20px 20px;flex-direction:column;gap:7px}}
 </style>
 
-<style>
-/* Navigation principale : onglets plus grands et plus lisibles */
-.topbar nav{gap:clamp(12px,1.7vw,26px)!important;font-size:15px!important;font-weight:800!important;letter-spacing:.35px!important}
-.topbar nav a{display:inline-flex;align-items:center;justify-content:center;padding:14px 17px!important;border-radius:9px;white-space:nowrap}
-@media(max-width:900px){.topbar nav{font-size:14px!important;gap:10px!important}.topbar nav a{padding:12px 14px!important}}
-@media(max-width:560px){.topbar nav{font-size:13px!important;gap:6px!important}.topbar nav a{padding:10px 11px!important}}
-</style>
+<link rel="stylesheet" href="/assets/css/components/navigation-desktop.css">
 
-<style id="mobile-header-final-fix">
-/* En-tête mobile compact : logo centré indépendamment du bouton, navigation sur une seule ligne. */
-@media (max-width:700px){
- .topbar .nav{
-  width:94%!important; height:auto!important; min-height:0!important;
-  display:grid!important; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;
-  grid-template-rows:auto auto!important; align-items:center!important;
-  justify-content:stretch!important; column-gap:4px!important; row-gap:9px!important;
-  padding:10px 0 9px!important;
- }
- .topbar .brand{
-  position:static!important; grid-column:2!important; grid-row:1!important;
-  justify-self:center!important; align-self:center!important; transform:none!important;
-  margin:0!important; display:flex!important; width:max-content!important;
- }
- .topbar .brand img{display:block!important;width:100px!important;height:58px!important;object-fit:contain!important}
- .topbar .btn{
-  grid-column:3!important;grid-row:1!important;justify-self:end!important;
-  align-self:center!important;position:static!important;margin:0!important;
-  z-index:1!important;font-size:clamp(10px,2.9vw,12px)!important;
-  line-height:1.15!important;padding:10px 11px!important;white-space:nowrap!important;
- }
- .topbar nav{
-  grid-column:1/-1!important;grid-row:2!important;order:initial!important;
-  display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;
-  flex:none!important;width:100%!important;min-width:0!important;
-  gap:3px!important;padding:0!important;margin:0!important;
-  overflow:visible!important;overflow-x:visible!important;justify-content:stretch!important;
- }
- .topbar nav a{
-  display:flex!important;align-items:center!important;justify-content:center!important;
-  width:100%!important;min-width:0!important;min-height:49px!important;
-  padding:9px 1px!important;font-size:clamp(11px,3.5vw,14px)!important;
-  font-weight:650!important;line-height:1.1!important;letter-spacing:-.2px!important;text-align:center!important;
-  white-space:nowrap!important;border-radius:10px!important;
- }
-}
-@media(max-width:380px){
- .topbar .brand img{width:88px!important;height:54px!important}
- .topbar .btn{font-size:10px!important;padding:9px 8px!important}
- .topbar nav{gap:2px!important}
- .topbar nav a{font-size:11px!important;letter-spacing:-.35px!important}
-}
-</style>
-<style id="aspirauto-unified-footer">
-.site-footer{position:relative;margin-top:70px;padding:26px 0 0;background:#080b10;border-top:1px solid #25313d;color:#e8edf4;overflow:hidden}
-.site-footer:before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,#16baff,#5968a5 50%,#ed4bad)}
-.footer-topline{display:flex;align-items:center;justify-content:center;gap:22px;padding:0 16px 30px;color:#eaf4fb;font-size:.78rem;letter-spacing:.13em;text-align:center}
-.footer-topline span{color:#16baff}.footer-topline:before,.footer-topline:after{content:"";width:min(13vw,130px);height:1px;background:linear-gradient(90deg,transparent,#53728a)}.footer-topline:after{transform:rotate(180deg)}
-.footer-grid{display:grid;grid-template-columns:1.35fr 1fr 1.15fr 1fr;gap:0;padding:8px 0 38px}
-.footer-brand,.footer-column{padding:0 28px}.footer-brand{padding-left:0}.footer-column{border-left:1px solid #27313b;display:flex;flex-direction:column;gap:12px}
-.footer-brand-heading{display:flex;align-items:center;gap:13px;min-height:54px}.footer-logo{display:flex;align-items:center}.footer-logo img{display:block;width:62px;height:54px;object-fit:contain;object-position:center}
-.footer-brand-name{color:#f1f5fa;text-decoration:none;font-size:1.35rem;font-weight:900;letter-spacing:.025em;white-space:nowrap}
-.footer-brand p{max-width:330px;color:#b8c2ce;font-size:.9rem;line-height:1.8;margin:14px 0 18px}
-.footer-social a{display:grid;place-items:center;width:46px;height:46px;color:#dcecff;text-decoration:none;border:1px solid transparent;border-radius:11px;background:linear-gradient(#101720,#101720) padding-box,linear-gradient(135deg,#16baff,#5968a5 52%,#ed4bad) border-box;box-shadow:0 0 18px #16baff12;transition:.2s}
-.footer-social a:hover{color:#fff;transform:translateY(-2px);box-shadow:0 0 22px #ed4bad30}.footer-social svg{width:21px;height:21px;display:block}
-.footer-column h3{display:flex;align-items:center;gap:10px;margin:5px 0 7px;color:#eaf4fb;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase}
-.footer-column h3 svg{width:30px;height:30px;flex:0 0 30px;padding:6px;box-sizing:border-box;border:1px solid #327b9b;border-radius:8px;color:#35bdf5;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.footer-column a{position:relative;color:#c5ced8;text-decoration:none;font-size:.88rem;line-height:1.45;transition:color .2s}.footer-column a:before{content:"›";color:#16baff;font-weight:800;margin-right:10px}
-.footer-bottom{border-top:1px solid #26333e;padding:17px 0 20px;display:flex;justify-content:space-between;gap:16px;color:#9daab7;font-size:.76rem}
-@media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr;row-gap:30px}.footer-brand{padding-left:22px}.footer-column:nth-child(3){border-left:0;padding-left:22px}}
-@media(max-width:560px){.site-footer{margin-top:48px}.footer-topline{font-size:.68rem;letter-spacing:.08em;gap:10px;padding-bottom:22px}.footer-grid{grid-template-columns:1fr;gap:24px;padding-bottom:28px}.footer-brand,.footer-column{padding:0 20px;border-left:0}.footer-brand-heading{gap:10px}.footer-logo img{width:58px;height:50px}.footer-brand-name{font-size:1.2rem}.footer-brand p{max-width:100%}.footer-column{gap:10px}.footer-column h3{margin-bottom:3px}.footer-bottom{padding:15px 20px 20px;flex-direction:column;gap:7px}}
-</style>
-<style id="aspirauto-footer-nav-polish">
-/* Pied de page : liens plus lisibles, sans modifier sa structure. */
-.site-footer .footer-column h3{font-size:.92rem;font-weight:850}
-.site-footer .footer-column a{font-size:.96rem;font-weight:650;line-height:1.55}
-.site-footer .footer-brand p{font-size:.94rem;font-weight:500}
-.site-footer .footer-bottom{font-size:.82rem;font-weight:550}
-/* Navigation : mise en évidence premium de la page actuellement ouverte. */
-.topbar nav a[aria-current="page"],
-header nav a[aria-current="page"],
-nav[aria-label="Navigation principale"] a[aria-current="page"]{
-  color:#fff!important;
-  font-weight:900!important;
-  border:1px solid transparent!important;
-  border-radius:12px!important;
-  background:linear-gradient(#111521,#111521) padding-box,
-             linear-gradient(135deg,#16baff 0%,#6574b8 52%,#ed4bad 100%) border-box!important;
-  box-shadow:0 7px 20px rgba(0,0,0,.28),0 0 16px rgba(22,186,255,.12),inset 0 -3px 0 rgba(237,75,173,.22)!important;
-  transform:translateY(-1px);
-}
-@media(max-width:900px){
- .site-footer .footer-column a{font-size:.98rem}
- .site-footer .footer-column h3{font-size:.94rem}
-}
-</style>
+<link rel="stylesheet" href="/assets/css/components/navigation-mobile-compact.css">
+<link rel="stylesheet" href="/assets/css/components/footer-brand-layout.css">
+<link rel="stylesheet" href="/assets/css/components/footer-typography-active-nav.css">
 
-<style id="aspirauto-footer-social-horizontal">
-.site-footer .footer-social{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;flex-wrap:nowrap!important;width:max-content!important;max-width:100%}
-.site-footer .footer-social>a{display:grid!important;flex:0 0 46px!important;width:46px!important;height:46px!important;min-width:46px!important;place-items:center!important;margin:0!important}
-.site-footer .footer-social>a svg{display:block!important;width:21px!important;height:21px!important}
-.site-footer .footer-social .footer-carnetwash svg{width:29px!important;height:29px!important}
-</style>
-<style>
-/* Navigation harmonisée avec les pages principales ASPIR’AUTO */
-.topbar nav{flex:1!important;justify-content:center!important;align-items:center!important;gap:clamp(12px,1.7vw,26px)!important;font-size:15px!important;font-weight:800!important;letter-spacing:.35px!important}
-.topbar nav a{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:14px 17px!important;font-size:inherit!important;line-height:1.2!important;white-space:nowrap!important}
-@media(max-width:900px){
- .topbar nav{font-size:14px!important;gap:10px!important}
- .topbar nav a{padding:12px 14px!important}
-}
-@media(max-width:560px){
- .topbar nav{font-size:13px!important;gap:6px!important}
- .topbar nav a{padding:10px 11px!important}
-}</style>
-<style id="aspirauto-global-page-background">
-/* Fond extérieur bleu nuit plus visible ; aucun fond de cadre ou de section n'est ciblé. */
-html,body{background-color:#080b13!important}
-body{background-image:radial-gradient(ellipse 82% 58% at 72% -8%,rgba(22,186,255,.20),transparent 72%),radial-gradient(ellipse 48% 42% at 7% 32%,rgba(237,75,173,.065),transparent 72%)!important;background-attachment:fixed!important}
-</style>
+<link rel="stylesheet" href="/assets/css/components/footer-social.css">
+<link rel="stylesheet" href="/assets/css/components/navigation-legal-harmonized.css">
+<link rel="stylesheet" href="/assets/css/components/site-background.css">
 
-<link rel="stylesheet" href="/assets/css/shared/shared-13.css">
-<style id="aspirauto-disable-nav-shine">
-/* Suppression du reflet blanc animé sur le bouton de réservation */
-.topbar .btn:after{content:none!important;display:none!important;animation:none!important}
-</style><link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/components/navigation-mobile-grid.css">
+<link rel="stylesheet" href="/assets/css/components/navigation-disable-shine.css"><link rel="manifest" href="/site.webmanifest">
 <link rel="apple-touch-icon" href="/assets/aspirauto-logo-transparent-final.png">
 
-<style id="aspirauto-mobile-nav-refinement">
-@media (max-width:700px){
-.topbar nav{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;grid-template-columns:none!important;grid-template-rows:none!important;align-items:center!important;justify-content:space-between!important;gap:2px!important;width:100%!important;min-width:0!important;padding:0 0 4px!important;margin:0!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none!important;-webkit-overflow-scrolling:touch!important}
-.topbar nav::-webkit-scrollbar{display:none!important}
-.topbar nav a{box-sizing:border-box!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;width:auto!important;min-width:max-content!important;min-height:44px!important;margin:0!important;padding:8px clamp(4px,1.1vw,7px)!important;font-size:clamp(12px,3.2vw,14px)!important;font-weight:700!important;letter-spacing:-.25px!important;line-height:1!important;white-space:nowrap!important;border-radius:10px!important}
-.topbar nav a[aria-current="page"]{width:auto!important;min-width:max-content!important;padding:8px clamp(4px,1.1vw,7px)!important}
-}
-</style>
-<style id="aspirauto-mobile-drawer-style">@media(max-width:700px){.topbar .nav{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;min-height:82px!important;padding:9px 0!important}.topbar .brand{display:flex!important;align-items:center!important;gap:8px!important;min-width:0!important;flex:1 1 auto!important}.topbar .brand img{width:62px!important;height:54px!important;object-fit:contain!important;flex:0 0 auto!important}.topbar .brand span{display:inline!important;font-size:clamp(15px,4.2vw,19px)!important;white-space:nowrap!important;letter-spacing:-.4px!important}.topbar .nav>nav,.topbar .nav>.btn{display:none!important}.aspir-mobile-menu-trigger{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:48px!important;padding:0 12px!important;border:1px solid rgba(153,151,255,.55)!important;border-radius:12px!important;background:linear-gradient(120deg,rgba(40,197,255,.10),rgba(241,109,189,.12))!important;color:#f5f3f1!important;font-size:14px!important;font-weight:850!important;letter-spacing:.5px!important;cursor:pointer!important}.aspir-mobile-menu-trigger .aspir-menu-icon{display:flex!important;flex-direction:column!important;gap:5px!important;width:20px!important}.aspir-mobile-menu-trigger .aspir-menu-icon i{display:block!important;width:20px!important;height:2px!important;border-radius:2px!important;background:linear-gradient(90deg,#28c5ff,#f16dbd)!important;transition:transform .2s,opacity .2s}.aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:first-child{transform:translateY(7px) rotate(45deg)}.aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:nth-child(2){opacity:0}.aspir-mobile-menu-trigger[aria-expanded=true] .aspir-menu-icon i:last-child{transform:translateY(-7px) rotate(-45deg)}.aspir-mobile-drawer{position:fixed!important;inset:0!important;z-index:9998!important;visibility:hidden!important;pointer-events:none!important}.aspir-mobile-drawer.is-open{visibility:visible!important;pointer-events:auto!important}.aspir-mobile-drawer-backdrop{position:absolute!important;inset:0!important;background:rgba(2,7,13,.72)!important;opacity:0!important;transition:opacity .28s ease!important}.aspir-mobile-drawer.is-open .aspir-mobile-drawer-backdrop{opacity:1!important}.aspir-mobile-drawer-panel{position:absolute!important;top:0!important;right:0!important;bottom:0!important;width:80vw!important;max-width:390px!important;min-width:270px!important;overflow-y:auto!important;padding:28px 20px 30px!important;background:linear-gradient(155deg,#10151e 0%,#0b1018 58%,#17121d 100%)!important;border-left:1px solid rgba(40,197,255,.35)!important;box-shadow:-18px 0 55px rgba(0,0,0,.45),inset 1px 0 rgba(241,109,189,.14)!important;transform:translateX(102%)!important;transition:transform .3s cubic-bezier(.2,.8,.2,1)!important}.aspir-mobile-drawer.is-open .aspir-mobile-drawer-panel{transform:translateX(0)!important}.aspir-mobile-drawer-heading{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;margin-bottom:26px!important;padding-bottom:18px!important;border-bottom:1px solid rgba(150,150,170,.2)!important;color:#f5f3f1!important;font-weight:900!important;font-size:17px!important;letter-spacing:.7px!important}.aspir-mobile-drawer-close{display:grid!important;place-items:center!important;width:42px!important;height:42px!important;border:1px solid rgba(153,151,255,.45)!important;border-radius:11px!important;background:rgba(255,255,255,.04)!important;color:#fff!important;font-size:25px!important;line-height:1!important}.aspir-mobile-drawer-links{display:flex!important;flex-direction:column!important;gap:10px!important}.aspir-mobile-drawer-links a{display:flex!important;align-items:center!important;min-height:54px!important;padding:0 17px!important;border:1px solid rgba(130,145,165,.22)!important;border-radius:12px!important;background:rgba(255,255,255,.025)!important;color:#f4f3f5!important;text-decoration:none!important;font-size:16px!important;font-weight:750!important}.aspir-mobile-drawer-links a[aria-current=page]{border-color:rgba(40,197,255,.55)!important;background:linear-gradient(110deg,rgba(40,197,255,.13),rgba(241,109,189,.12))!important;box-shadow:inset 3px 0 #28c5ff,0 0 18px rgba(40,197,255,.08)!important}.aspir-mobile-drawer-cta{display:flex!important;align-items:center!important;justify-content:center!important;min-height:54px!important;margin-top:22px!important;padding:0 14px!important;border-radius:12px!important;background:linear-gradient(105deg,#24c5ff,#7778ff,#ed68b8)!important;color:#07111d!important;text-decoration:none!important;font-weight:900!important;font-size:15px!important}body.aspir-menu-open{overflow:hidden!important}}@media(min-width:701px){.aspir-mobile-menu-trigger,.aspir-mobile-drawer{display:none!important}}@media(prefers-reduced-motion:reduce){.aspir-mobile-drawer-panel,.aspir-mobile-drawer-backdrop,.aspir-mobile-menu-trigger .aspir-menu-icon i{transition:none!important}}</style>
-<link rel="stylesheet" href="/assets/css/shared/shared-12.css">
+<link rel="stylesheet" href="/assets/css/components/navigation-mobile-legal-variant.css">
+<link rel="stylesheet" href="/assets/css/components/mobile-drawer.css">
+<link rel="stylesheet" href="/assets/css/components/navigation-gift-label.css">
 
-<link rel="stylesheet" href="/assets/css/shared/shared-15.css">
-</head><body><header class="topbar"><div class="wrap nav"><a class="brand" href="index.html"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html">Avis</a><a href="galerie.html">Galerie</a><a href="cartes-cadeaux-fidelite.html">Cadeaux &amp; Fidélité</a><a href="contact.html">Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header><main class="legal-main">
+<link rel="stylesheet" href="/assets/css/components/navigation-desktop-large-experiment.css">
+</head><body><!-- ASPIR:AUTO:HEADER --><main class="legal-main">
 <section class="legal-hero">
   <div class="legal-kicker">AIDE &amp; INFORMATIONS <span>✦</span> CADRE DU SITE</div>
   <div class="legal-hero-star" aria-hidden="true">✦</div>
@@ -321,24 +201,4 @@ body{background-image:radial-gradient(ellipse 82% 58% at 72% -8%,rgba(22,186,255
 <p>Pour les informations relatives aux données personnelles traitées dans ce cadre, consultez la <a href="confidentialite.html#avis">rubrique Avis clients de la politique de confidentialité</a>.</p>
 </section>
 <section id="references" class="legal-section"><span class="legal-eyebrow">DROIT APPLICABLE</span><h2>RÉFÉRENCES &amp; MISES À JOUR</h2><p>Les présentes mentions peuvent être modifiées afin de tenir compte des évolutions légales, techniques ou de l'activité d'ASPIR'AUTO. Elles sont soumises au droit français.</p><p>Pour toute question concernant le site ou son contenu, tu peux contacter ASPIR'AUTO à l'adresse <a href="mailto:contact@aspirauto11.fr">contact@aspirauto11.fr</a>.</p></section>
-</article></div></main><footer class="site-footer">
-  <div class="footer-topline"><span>✦</span><strong>LE SOIN DE VOTRE VÉHICULE, NOTRE PRIORITÉ</strong><span>✦</span></div>
-  <div class="wrap footer-grid">
-    <div class="footer-brand">
-      <div class="footer-brand-heading">
-        <a class="footer-logo" href="index.html"><img src="/assets/aspirauto-logo-transparent-final.png" alt="Logo officiel ASPIR'AUTO"></a>
-        <a class="footer-brand-name" href="index.html">ASPIR'AUTO</a>
-      </div>
-      <p>Le soin et le nettoyage de votre véhicule avec des prestations adaptées à vos besoins. Retrouvez nos services et prenez rendez-vous en toute simplicité.</p>
-      <div class="footer-social">
-        <a class="footer-social-icon" href="https://www.facebook.com/profile.php?id=61595589878680" target="_blank" rel="noopener noreferrer" aria-label="Facebook ASPIR'AUTO"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4z"/></svg></a>
-        <a class="footer-social-icon footer-google" href="https://www.google.com/maps/place/aspir'auto/@43.2240263,2.6972025,17z/data=!3m1!4b1!4m6!3m5!1s0x12b1cf686bea5521:0xc037e24b9964203e!8m2!3d43.2240263!4d2.6972025!16s%2Fg%2F11z2xq47p7?entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="Google Maps et avis ASPIR'AUTO"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.8 3-4.3 3-7.3Z" fill="#16baff"/><path d="M12 22c2.7 0 5-.9 6.6-2.5l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22Z" fill="#ed4bad"/><path d="M6.4 13.9a6 6 0 0 1 0-3.8V7.5H3.1a10 10 0 0 0 0 9Z" fill="#5968a5"/><path d="M12 6c1.5 0 2.8.5 3.8 1.5l2.8-2.8A9.5 9.5 0 0 0 12 2a10 10 0 0 0-8.9 5.5l3.3 2.6C7.2 7.8 9.4 6 12 6Z" fill="#8bdcff"/></svg></a>
-        <a class="footer-social-icon footer-carnetwash" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer" aria-label="Réserver sur CarnetWash"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><linearGradient id="cwGradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16baff"/><stop offset=".52" stop-color="#6574b8"/><stop offset="1" stop-color="#ed4bad"/></linearGradient></defs><path d="M23.8 7.1A12.2 12.2 0 1 0 23.8 24.9l-3.1-3.2a7.7 7.7 0 1 1 0-11.4z" fill="url(#cwGradient)"/><path d="M25.8 10.1 27.1 13l3 1.3-3 1.3-1.3 3-1.3-3-3-1.3 3-1.3z" fill="#f5f3f1"/></svg></a>
-      </div>
-    </div>
-    <div class="footer-column"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5.5 9v11h13V9M9 20v-6h6v6"/></svg>Découvrir</h3><a href="index.html">Accueil</a><a href="prestations.html">Prestations</a><a href="tarifs.html">Tarifs</a><a href="avis.html">Avis</a><a href="galerie.html">Galerie photos</a><a href="cartes-cadeaux-fidelite.html">Cadeaux &amp; Fidélité</a></div>
-    <div class="footer-column"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM17 11a3.5 3.5 0 0 0 0-7M22 20v-1.5a4 4 0 0 0-3-3.87"/></svg>Contact &amp; rendez-vous</h3><a href="contact.html">Nous contacter</a><a href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a><a href="avis.html">Avis clients</a></div>
-    <div class="footer-column"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.4 1.6c-1.1 1.1-2 1.4-2 3M12 17.5v.1"/></svg>Informations</h3><a href="faq.html">Centre d'aide &amp; FAQ</a><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="https://aspirauto-gallery-admin.aspirauto11.workers.dev">Espace administration</a></div>
-  </div>
-  <div class="wrap footer-bottom"><span>© <span class="footer-year">2026</span> ASPIR'AUTO · Tous droits réservés.</span><span>3 avenue du Minervois, 11200 Escales</span></div>
-</footer><script>document.querySelectorAll('.footer-year').forEach(e=>e.textContent=new Date().getFullYear());</script><script id="aspirauto-mobile-drawer-script">(()=>{const init=()=>{const h=document.querySelector('.topbar'),n=h?.querySelector('.nav'),s=h?.querySelector('nav[aria-label="Navigation principale"]');if(!h||!n||!s||document.querySelector('.aspir-mobile-drawer'))return;const t=document.createElement('button');t.type='button';t.className='aspir-mobile-menu-trigger';t.setAttribute('aria-label','Ouvrir le menu');t.setAttribute('aria-expanded','false');t.setAttribute('aria-controls','aspir-mobile-drawer');t.innerHTML='<span>MENU</span><span class="aspir-menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>';n.appendChild(t);const d=document.createElement('div');d.className='aspir-mobile-drawer';d.id='aspir-mobile-drawer';d.innerHTML='<div class="aspir-mobile-drawer-backdrop" data-close></div><aside class="aspir-mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu de navigation"><div class="aspir-mobile-drawer-heading"><span>ASPIR’AUTO</span><button class="aspir-mobile-drawer-close" type="button" aria-label="Fermer le menu">×</button></div><nav class="aspir-mobile-drawer-links" aria-label="Navigation mobile"></nav><a class="aspir-mobile-drawer-cta" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></aside>';document.body.appendChild(d);const l=d.querySelector('.aspir-mobile-drawer-links');[...s.querySelectorAll('a')].forEach(a=>l.appendChild(a.cloneNode(true)));const cb=d.querySelector('.aspir-mobile-drawer-close'),close=()=>{d.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Ouvrir le menu');document.body.classList.remove('aspir-menu-open')},open=()=>{d.classList.add('is-open');t.setAttribute('aria-expanded','true');t.setAttribute('aria-label','Fermer le menu');document.body.classList.add('aspir-menu-open');cb.focus()};t.addEventListener('click',()=>d.classList.contains('is-open')?close():open());cb.addEventListener('click',close);d.querySelector('[data-close]').addEventListener('click',close);l.addEventListener('click',e=>{if(e.target.closest('a'))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.classList.contains('is-open')){close();t.focus()}})};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();</script></body></html>
+</article></div></main><!-- ASPIR:AUTO:FOOTER --><script>document.querySelectorAll('.footer-year').forEach(e=>e.textContent=new Date().getFullYear());</script><!-- ASPIR:AUTO:MOBILE-SCRIPT --></body></html>

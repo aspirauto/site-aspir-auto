@@ -1,0 +1,12 @@
+{
+  "name": "aspirauto-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs && node scripts/validate-site.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.135.0"
+  }
+}
