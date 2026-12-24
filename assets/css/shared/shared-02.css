@@ -1,0 +1,5 @@
+/* Navigation principale : onglets plus grands et plus lisibles */
+.topbar nav{gap:clamp(12px,1.7vw,26px)!important;font-size:15px!important;font-weight:800!important;letter-spacing:.35px!important}
+.topbar nav a{display:inline-flex;align-items:center;justify-content:center;padding:14px 17px!important;border-radius:9px;white-space:nowrap}
+@media(max-width:900px){.topbar nav{font-size:14px!important;gap:10px!important}.topbar nav a{padding:12px 14px!important}}
+@media(max-width:560px){.topbar nav{font-size:13px!important;gap:6px!important}.topbar nav a{padding:10px 11px!important}}
