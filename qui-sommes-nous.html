@@ -45,55 +45,9 @@ nav a{display:inline-flex;padding:11px 13px;border-radius:8px;color:#c9cbd4}nav 
 
 
 <!-- Pied de page identique à celui de la page d'accueil -->
-<style id="aspirauto-unified-footer">
-.site-footer{position:relative;margin-top:70px;padding:26px 0 0;background:#080b10;border-top:1px solid #25313d;color:#e8edf4;overflow:hidden}
-.site-footer:before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,#16baff,#5968a5 50%,#ed4bad)}
-.footer-topline{display:flex;align-items:center;justify-content:center;gap:22px;padding:0 16px 30px;color:#eaf4fb;font-size:.78rem;letter-spacing:.13em;text-align:center}
-.footer-topline span{color:#16baff}.footer-topline:before,.footer-topline:after{content:"";width:min(13vw,130px);height:1px;background:linear-gradient(90deg,transparent,#53728a)}.footer-topline:after{transform:rotate(180deg)}
-.footer-grid{display:grid;grid-template-columns:1.35fr 1fr 1.15fr 1fr;gap:0;padding:8px 0 38px}
-.footer-brand,.footer-column{padding:0 28px}.footer-brand{padding-left:0}.footer-column{border-left:1px solid #27313b;display:flex;flex-direction:column;gap:12px}
-.footer-brand-heading{display:flex;align-items:center;gap:13px;min-height:54px}.footer-logo{display:flex;align-items:center}.footer-logo img{display:block;width:62px;height:54px;object-fit:contain;object-position:center}
-.footer-brand-name{color:#f1f5fa;text-decoration:none;font-size:1.35rem;font-weight:900;letter-spacing:.025em;white-space:nowrap}
-.footer-brand p{max-width:330px;color:#b8c2ce;font-size:.9rem;line-height:1.8;margin:14px 0 18px}
-.footer-social a{display:grid;place-items:center;width:46px;height:46px;color:#dcecff;text-decoration:none;border:1px solid transparent;border-radius:11px;background:linear-gradient(#101720,#101720) padding-box,linear-gradient(135deg,#16baff,#5968a5 52%,#ed4bad) border-box;box-shadow:0 0 18px #16baff12;transition:.2s}
-.footer-social a:hover{color:#fff;transform:translateY(-2px);box-shadow:0 0 22px #ed4bad30}.footer-social svg{width:21px;height:21px;display:block}
-.footer-column h3{display:flex;align-items:center;gap:10px;margin:5px 0 7px;color:#eaf4fb;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase}
-.footer-column h3 svg{width:30px;height:30px;flex:0 0 30px;padding:6px;box-sizing:border-box;border:1px solid #327b9b;border-radius:8px;color:#35bdf5;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.footer-column a{position:relative;color:#c5ced8;text-decoration:none;font-size:.88rem;line-height:1.45;transition:color .2s}.footer-column a:before{content:"›";color:#16baff;font-weight:800;margin-right:10px}
-.footer-bottom{border-top:1px solid #26333e;padding:17px 0 20px;display:flex;justify-content:space-between;gap:16px;color:#9daab7;font-size:.76rem}
-@media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr;row-gap:30px}.footer-brand{padding-left:22px}.footer-column:nth-child(3){border-left:0;padding-left:22px}}
-@media(max-width:560px){.site-footer{margin-top:48px}.footer-topline{font-size:.68rem;letter-spacing:.08em;gap:10px;padding-bottom:22px}.footer-grid{grid-template-columns:1fr;gap:24px;padding-bottom:28px}.footer-brand,.footer-column{padding:0 20px;border-left:0}.footer-brand-heading{gap:10px}.footer-logo img{width:58px;height:50px}.footer-brand-name{font-size:1.2rem}.footer-brand p{max-width:100%}.footer-column{gap:10px}.footer-column h3{margin-bottom:3px}.footer-bottom{padding:15px 20px 20px;flex-direction:column;gap:7px}}
-</style>
-<style id="aspirauto-footer-nav-polish">
-/* Pied de page : liens plus lisibles, sans modifier sa structure. */
-.site-footer .footer-column h3{font-size:.92rem;font-weight:850}
-.site-footer .footer-column a{font-size:.96rem;font-weight:650;line-height:1.55}
-.site-footer .footer-brand p{font-size:.94rem;font-weight:500}
-.site-footer .footer-bottom{font-size:.82rem;font-weight:550}
-/* Navigation : mise en évidence premium de la page actuellement ouverte. */
-.topbar nav a[aria-current="page"],
-header nav a[aria-current="page"],
-nav[aria-label="Navigation principale"] a[aria-current="page"]{
-  color:#fff!important;
-  font-weight:900!important;
-  border:1px solid transparent!important;
-  border-radius:12px!important;
-  background:linear-gradient(#111521,#111521) padding-box,
-             linear-gradient(135deg,#16baff 0%,#6574b8 52%,#ed4bad 100%) border-box!important;
-  box-shadow:0 7px 20px rgba(0,0,0,.28),0 0 16px rgba(22,186,255,.12),inset 0 -3px 0 rgba(237,75,173,.22)!important;
-  transform:translateY(-1px);
-}
-@media(max-width:900px){
- .site-footer .footer-column a{font-size:.98rem}
- .site-footer .footer-column h3{font-size:.94rem}
-}
-</style>
-<style id="aspirauto-footer-social-horizontal">
-.site-footer .footer-social{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;flex-wrap:nowrap!important;width:max-content!important;max-width:100%}
-.site-footer .footer-social>a{display:grid!important;flex:0 0 46px!important;width:46px!important;height:46px!important;min-width:46px!important;place-items:center!important;margin:0!important}
-.site-footer .footer-social>a svg{display:block!important;width:21px!important;height:21px!important}
-.site-footer .footer-social .footer-carnetwash svg{width:29px!important;height:29px!important}
-</style>
+<link rel="stylesheet" href="/assets/css/shared/shared-05.css">
+<link rel="stylesheet" href="/assets/css/shared/shared-06.css">
+<link rel="stylesheet" href="/assets/css/shared/shared-07.css">
 
 <style id="aspirauto-about-header-match-home">
 /* En-tête Qui sommes-nous : mêmes dimensions et interactions que l'accueil */
