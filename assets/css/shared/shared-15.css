@@ -1,0 +1,6 @@
+/* Test : agrandir toute la navigation ordinateur uniquement. Le mobile reste strictement inchangé. */
+@media (min-width:901px){
+  .topbar nav[aria-label="Navigation principale"]{font-size:18px!important;}
+  .topbar nav[aria-label="Navigation principale"] a{font-size:18px!important;}
+  .topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{flex:0 1 150px!important;width:150px!important;max-width:150px!important;padding:9px 6px!important;font-size:18px!important;line-height:1.15!important;text-align:center!important;white-space:normal!important;text-wrap:balance;}
+}
