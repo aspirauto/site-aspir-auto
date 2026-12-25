@@ -1,1 +1,18 @@
 <header class="topbar"><div class="wrap nav"><a class="brand" href="/" aria-label="ASPIR’AUTO - Accueil"><img src="/assets/aspirauto-logo-transparent-final.png?v=20261218-2" alt="Logo officiel ASPIR'AUTO" decoding="async"><span>ASPIR'<b>AUTO</b></span></a><nav aria-label="Navigation principale"><a href="index.html"{{ACTIVE_INDEX}}>Accueil</a><a href="prestations.html"{{ACTIVE_PRESTATIONS}}>Prestations</a><a href="tarifs.html"{{ACTIVE_TARIFS}}>Tarifs</a><a href="avis.html"{{ACTIVE_AVIS}}>Avis</a><a href="galerie.html"{{ACTIVE_GALERIE}}>Galerie</a><a href="cartes-cadeaux-fidelite.html"{{ACTIVE_CADEAUX}}>Cadeaux &amp; Fidélité</a><a href="contact.html"{{ACTIVE_CONTACT}}>Contact</a></nav><a class="btn" href="https://carnetwash.fr/pro/aspir-auto" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a></div></header>
+<style>
+/* En-tête partagé : typographie identique sur toutes les pages publiques. */
+.topbar .nav > nav {
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  line-height: 1.25 !important;
+}
+.topbar .nav > nav > a {
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .topbar .nav > nav { font-size: 12px !important; }
+}
+</style>
