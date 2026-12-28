@@ -1,6 +1,6 @@
 /* Libellé long du lien Cadeaux & Fidélité : largeur adaptée, typographie commune à tous les liens. */
 @media (min-width:901px){
-  .topbar nav[aria-label="Navigation principale"] a[href="cartes-cadeaux-fidelite.html"]{
+  .topbar nav[aria-label="Navigation principale"] a[href="/cartes-cadeaux-fidelite"]{
     flex:0 1 128px!important;
     width:128px!important;
     max-width:128px!important;
@@ -12,7 +12,7 @@
   }
 }
 @media (max-width:900px){
-  .aspir-mobile-drawer-links a[href="cartes-cadeaux-fidelite.html"]{
+  .aspir-mobile-drawer-links a[href="/cartes-cadeaux-fidelite"]{
     letter-spacing:0!important;
   }
 }

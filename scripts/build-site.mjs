@@ -78,7 +78,7 @@ for (const page of PAGES) {
     /\{\{ACTIVE_([A-Z_]+)\}\}/g,
     (_match, key) => (activeKey === key ? ' aria-current="page"' : ""),
   );
-  const footer = footerTemplate.replaceAll("{{CONTACT_LINK}}", "contact.html");
+  const footer = footerTemplate.replaceAll("{{CONTACT_LINK}}", "/contact");
 
   if (header.includes("{{") || footer.includes("{{")) {
     throw new Error(`${page}: unresolved layout placeholder.`);
