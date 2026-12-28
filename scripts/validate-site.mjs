@@ -29,6 +29,7 @@ function assertLocalReference(url, page) {
 
   let relativePath = clean.startsWith("/") ? clean.slice(1) : clean;
   if (relativePath === "" || relativePath === ".") relativePath = "index.html";
+  else if (!relativePath.includes(".") && !relativePath.endsWith("/")) relativePath += ".html";
   if (relativePath.endsWith("/")) relativePath += "index.html";
 
   const target = join(dist, relativePath);
@@ -92,6 +93,9 @@ for (const page of PAGES) {
   assert.ok(title, `${page}: title is missing.`);
   assert.ok(description, `${page}: meta description is missing.`);
   assert.ok(canonical, `${page}: canonical URL is missing.`);
+  const expectedCanonical = page === "index.html" ? "https://www.aspirauto11.fr/" : `https://www.aspirauto11.fr/${page.slice(0, -5)}`;
+  assert.ok(canonical.includes(`href="${expectedCanonical}"`), `${page}: canonical URL must be ${expectedCanonical}`);
+  assert.ok(!/<a\\b[^>]*\\bhref=["\"][^"\"]+\\.html(?:[#?][^"\"]*)?["\"]/i.test(output), `${page}: internal links must use extensionless canonical URLs.`);
 
   for (const match of output.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)) {
     assertLocalReference(match[1], page);
@@ -100,7 +104,8 @@ for (const page of PAGES) {
 
 const sitemap = readFileSync(join(dist, "sitemap.xml"), "utf8");
 for (const page of PAGES.filter((value) => value !== "index.html")) {
-  assert.ok(sitemap.includes(page), `sitemap.xml is missing ${page}`);
+  const canonicalPath = page === "index.html" ? "https://www.aspirauto11.fr/" : `https://www.aspirauto11.fr/${page.slice(0, -5)}`;
+  assert.ok(sitemap.includes(`<loc>${canonicalPath}</loc>`), `sitemap.xml is missing canonical URL ${canonicalPath}`);
 }
 
 const tariffs = readFileSync(join(dist, "tarifs.html"), "utf8");
