@@ -95,7 +95,7 @@ for (const page of PAGES) {
   assert.ok(canonical, `${page}: canonical URL is missing.`);
   const expectedCanonical = page === "index.html" ? "https://www.aspirauto11.fr/" : `https://www.aspirauto11.fr/${page.slice(0, -5)}`;
   assert.ok(canonical.includes(`href="${expectedCanonical}"`), `${page}: canonical URL must be ${expectedCanonical}`);
-  assert.ok(!/<a\\b[^>]*\\bhref=["\"][^"\"]+\\.html(?:[#?][^"\"]*)?["\"]/i.test(output), `${page}: internal links must use extensionless canonical URLs.`);
+  assert.ok(!/\bhref=["'][^"']+\.html(?:[#?][^"']*)?["']/i.test(output), page + ": internal links must use extensionless canonical URLs.");
 
   for (const match of output.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)) {
     assertLocalReference(match[1], page);
