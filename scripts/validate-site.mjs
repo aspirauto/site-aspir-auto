@@ -75,8 +75,8 @@ for (const page of PAGES) {
   assert.ok(footer, `${page}: generated footer is missing.`);
   assert.equal(count(output, '<script src="/assets/js/mobile-menu.js" defer></script>'), 1);
   assert.equal(count(header, 'aria-current="page"'), NAV_ACTIVE_BY_PAGE[page] ? 1 : 0);
-  assert.equal(count(footer, 'href="qui-sommes-nous.html"'), 1);
-  assert.ok(!footer.includes('href="cartes-cadeaux-fidelite.html"'));
+  assert.equal(count(footer, 'href="/qui-sommes-nous"'), 1);
+  assert.ok(!footer.includes('href="/cartes-cadeaux-fidelite"'));
   assert.ok(output.includes('/assets/css/common.css'));
   assert.ok(!output.includes('/assets/css/shared/'));
   assert.ok(!output.includes("ASPIR:AUTO:"));
